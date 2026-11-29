@@ -387,6 +387,21 @@ div.mk{display:block;min-width:0;margin-right:0;font-weight:inherit;text-align:l
 .mk .kinds>div{background:var(--chip);border-radius:10px;padding:10px 14px}.mk .kinds b{display:block;margin:2px 0}
 .mk .kinds p{margin:2px 0 0;font-size:13px;color:var(--sub)}.mk .kinds .kd{font-size:13px}
 
+.zk-big{margin:16px 0 4px;padding:18px 18px 12px;border-radius:14px;background:var(--chip)}
+.zk-big .bb-h{margin:0;font-size:14px;color:var(--sub);font-weight:600}
+.zk-big .bb-v{margin:0 0 12px;font-size:clamp(40px,10vw,60px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.zk-big .bb-v small{font-size:.4em;margin-left:4px;font-weight:700}
+.bb-r{display:grid;grid-template-columns:5.5em 1fr auto;align-items:center;gap:10px;margin:6px 0;font-size:13.5px}
+.bb-l{color:var(--sub)}.bb-r b{font-variant-numeric:tabular-nums}
+.bb-t{height:14px;background:transparent;border-radius:7px;overflow:hidden}
+.bb-t i{display:block;height:100%;border-radius:7px;background:var(--accent);animation:bbg 1s ease-out both}
+.bb-t i.nk{background:#9aa3af}
+@keyframes bbg{from{width:0}}
+.zk-big .bb-n{margin:8px 0 0;font-size:11.5px;color:var(--sub)}
+.zk-share{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:8px 14px;border-radius:999px;
+background:var(--ink);color:var(--bg);text-decoration:none;font-size:13px;font-weight:700}
+.zk-share:hover{opacity:.85}
+.zk-term{margin:-4px 0 8px;font-size:13px;color:var(--sub)}
 /* トップのヒーロー（2026-11-29） */
 .hero{background:radial-gradient(120% 90% at 80% 0%,#1d3a63 0%,var(--band) 55%,var(--band2) 100%);color:#e9eef7;
 margin:0 calc(50% - 50vw) 20px;padding:26px 16px 30px;overflow:hidden}
@@ -469,7 +484,7 @@ background:var(--accent);color:var(--bg);font-size:13px}
 <p class="zk-crumb"><a href="zukan.html">投資手法図鑑</a> › No.01</p>
 <div class="zk-head st-bench"><div class="zk-top"><span class="zk-no">No.01</span><span class='mk mk-bench' title='ほかの手法と比べる基準'>基準</span><span class='mk-l'>ほかの手法と比べる基準</span>
 <span class="chip">スイング（数日〜数週間持つ）</span></div>
-<h1>日経225放置</h1><p class="zk-one big">何もせず日経平均に連動するETFを持ち続ける</p><div class='zk-keys'><div><span class='k'>過去10年で100万円が</span><b class='pos'>368万円</b><small></small></div><div><span class='k'>いちばん大きな下げ</span><b class=''>-30%</b><small>10年のうちで</small></div><div><span class='k'>毎日の記録（11月〜）</span><b class='pos'>+1.0%</b><small>仮想資金100万円</small></div></div></div>
+<h1>日経225放置</h1><p class="zk-one big">何もせず日経平均に連動するETFを持ち続ける</p><div class='zk-keys'><div><span class='k'>過去10年で100万円が</span><b class='pos'>368万円</b><small></small></div><div><span class='k'>いちばん大きな下げ</span><b class=''>-30%</b><small>10年のうちで</small></div><div><span class='k'>毎日の記録（11月〜）</span><b class='pos'>+1.0%</b><small>仮想資金100万円</small></div></div><a class='zk-share' target='_blank' rel='noopener' href='https://x.com/intent/post?text=%E3%80%8C%E6%97%A5%E7%B5%8C225%E6%94%BE%E7%BD%AE%E3%80%8D%E3%82%9210%E5%B9%B4%E7%B6%9A%E3%81%91%E3%81%A6%E3%81%84%E3%81%9F%E3%82%89%E3%80%81100%E4%B8%87%E5%86%86%E3%81%AF368%E4%B8%87%E5%86%86%E3%81%AB%EF%BC%88%E4%BB%AE%E6%83%B3%E8%B3%87%E9%87%91%E3%81%AE%E6%A4%9C%E8%A8%BC%EF%BC%89%20%23%E6%8A%95%E8%B3%87%E6%89%8B%E6%B3%95%E5%9B%B3%E9%91%91&url=https%3A//toushi-zukan.github.io/m1.html'><svg viewBox='0 0 24 24' width='15' height='15' aria-hidden='true'><path fill='currentColor' d='M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L5 22H2.2l7-8L2 2h7l4.3 5.7L18.2 2zm-1.2 18h1.9L7.1 4H5.1l11.9 16z'/></svg>この結果をXで共有</a></div>
 
 <div class='zk-sec'><h2>解説動画</h2><video class='zk-video' src='videos/m1.mp4?v=1698547' controls playsinline preload='none' poster='videos/m1.jpg?v=1698547'></video></div>
 <div class="zk-sec"><h2>どんな手法？</h2><p>日経225に連動するETFを最初に買い、あとは何もしません。ほかの手法がこれより増えるかどうかを見る「基準」です。</p>
@@ -485,7 +500,7 @@ background:var(--accent);color:var(--bg);font-size:13px}
 配当は受け取り、税金は考えていません。過去の成績は将来の成績を約束しません。</p></div>
 <div class='zk-sec'><h2>いま持っている銘柄（仮想資金）</h2><div class='tbl'><table class=mini><tr><th class=l>銘柄</th><th>買った日</th><th>買ってからの増減</th></tr><tr><td class=l>日経225連動型上場投信<small class='tk'>1321</small></td><td>11/09</td><td class='pos'>+1.0%</td></tr></table></div><p class='note'>2026-11-27 の大引け時点。この手法のルールで仮想資金100万円を動かした記録で、実際の売買はしていません。特定の銘柄の売買をすすめるものではありません。ルールに沿って、明日以降に入れ替わることがあります。</p></div>
 
-<div class='zk-pager'><span></span><a href='zukan.html'>図鑑のトップ</a><a href='m2.html'>No.02 ゴールデンクロス ›</a></div>
+<div class='zk-pager'><span></span><a href='zukan.html'>図鑑のトップ</a><a href='m2.html'>No.02 流れが上向いたら買う ›</a></div>
 
 <footer><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p style="font-size:11px;opacity:.7">解説動画の音声：VOICEVOX:青山龍星</p></footer>
 </div><nav class="tabbar"><a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg>順位</a><a href="zukan.html" class=on><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>図鑑</a><a href="videos.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>動画</a><a href="market.html"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>相場</a><a href="records.html"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg>記録</a><a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>ルール</a></nav>
