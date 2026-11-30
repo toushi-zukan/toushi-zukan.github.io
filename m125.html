@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>5分足の買われすぎを空売り（5分足RSI買われすぎ（空売り））｜投資手法図鑑</title>
-<meta name="description" content="5分足の買われすぎを空売り：5分足で買われすぎたところを空売り（RSI）">
-<meta property="og:title" content="5分足の買われすぎを空売り（5分足RSI買われすぎ（空売り））｜投資手法図鑑">
-<meta property="og:description" content="5分足の買われすぎを空売り：5分足で買われすぎたところを空売り（RSI）">
+<title>5分足のRSIが75を超えたら空売り（5分足RSI買われすぎ（空売り））｜投資手法図鑑</title>
+<meta name="description" content="5分足のRSIが75を超えたら空売り：5分足で買われすぎたところを空売り（RSI）">
+<meta property="og:title" content="5分足のRSIが75を超えたら空売り（5分足RSI買われすぎ（空売り））｜投資手法図鑑">
+<meta property="og:description" content="5分足のRSIが75を超えたら空売り：5分足で買われすぎたところを空売り（RSI）">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toushi-zukan.github.io/m125.html">
 <meta property="og:image" content="https://toushi-zukan.github.io/og/m125.png">
@@ -47,6 +47,7 @@ th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;whit
 th{font-size:12px;color:var(--sub);font-weight:600;background:var(--chip)}
 td.l,th.l{text-align:left}td.name{white-space:normal;min-width:9em}
 .pos{color:var(--pos)}.neg{color:var(--neg)}
+.rk .mv{display:block;font-size:10px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}.mv.up{color:var(--pos)}.mv.dn{color:var(--neg)}.mv.eq{color:var(--sub)}.mv.nw{color:var(--accent)}
 .grade{display:inline-block;min-width:1.8em;text-align:center;font-weight:700;border-radius:4px;color:#fff;
 padding:0 4px;font-size:13px}
 .gS{background:var(--gS)}.gA{background:var(--gA)}.gB{background:var(--gB)}.gC{background:var(--gC)}.gD{background:var(--gD)}
@@ -339,6 +340,19 @@ transition:border-color .15s,transform .15s}
 .zk-gl{margin:4px 0}.zk-gl dt{font-weight:700;margin-top:10px}.zk-gl dd{margin:2px 0 0;line-height:1.7;color:var(--ink)}
 .zk-rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .zk-rel a{display:block;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+.zk-nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.zk-nums>div{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px}
+.zk-nums .k{display:block;font-size:12px;color:var(--sub)}.zk-nums b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.zk-nums small{font-size:11px;color:var(--sub)}
+.zk-qa details{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.zk-qa summary{font-weight:700;cursor:pointer}.zk-qa p{margin:8px 0 0}
+.zk-rc{display:flex;flex-direction:column}
+.zk-band .status{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.zk-band .status .stat{min-width:0;border:0!important;padding:0!important}
+.zk-cnt{font-size:13px;color:var(--sub);margin:10px 0}.zk-cnt #zk-n{color:var(--ink);font-size:16px}.zk-lg{margin-left:6px}.zk-lg .mk{margin:0 2px 0 8px}
+.zk-head .zk-top{flex-wrap:wrap;row-gap:4px}
+@media (max-width:640px){body{font-size:16px}.zk-sec p,.zk-sec li{line-height:1.8}}.zk-rc>a:first-child{flex:1}
+.zk-rel a.cp{border:0;background:none;padding:6px 4px 0;font-size:12px;color:var(--accent)}
+.zk-rel .r{display:block;margin-top:6px;font-size:12px;color:var(--sub)}.zk-rel .r b{font-size:14px}
 .zk-rel small{display:block;font-size:11px;color:var(--sub)}.zk-rel span{display:block;font-weight:700;margin:2px 0}.zk-rel em{display:block;font-style:normal;font-size:12px;color:var(--sub);line-height:1.5}
 .zk-reason{border-left:4px solid var(--sub);padding-left:14px}.zk-reason .lead{font-size:16px;font-weight:600;line-height:1.7}
 .more-rows{margin:10px 0 16px}.more-rows>summary{cursor:pointer;color:var(--accent);font-size:14px;padding:10px 0;list-style:none}
@@ -438,8 +452,19 @@ border:1px solid rgba(255,255,255,.3);color:#fff}
 border-top:1px solid rgba(255,255,255,.12);text-decoration:none;color:#dbe4f1;font-size:13.5px}
 .hero-today span{color:#9fb3d1;font-size:12px}.hero-today em{font-style:normal;font-weight:700}
 .hero-today em.pos{color:#5fd39b}.hero-today em.neg{color:#ff8a7d}
-@media (max-width:560px){.hero-cards{grid-template-columns:1fr}.hc{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
-.hc .hk{width:100%}.hc .hs{display:none}.hero-ch{height:120px}.hero-leg .x{margin-left:0}}
+.hero-chw{position:relative;margin:10px 0 4px;padding-right:92px}
+.hero-chw .hero-ch{margin:0;height:230px}
+.he{position:absolute;right:0;transform:translateY(-50%);font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums;
+opacity:0;animation:hfade .5s ease 2.1s forwards}
+.he.g{color:#5fd39b;font-size:19px}.he.b{color:#c9d3e3}.he.w{color:#ff8a7d}
+@keyframes hfade{to{opacity:1}}
+.hero-leg .x{margin-left:0}
+@media (max-width:560px){.hero-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.hc{padding:10px 8px!important}.hc .hk{font-size:11px}.hc .hv b{font-size:22px!important}.hc .hv{font-size:11px}
+.hc .hn{font-size:10.5px;line-height:1.35;white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hc .hs{display:none}.hero-chw .hero-ch{height:200px}.hero-chw{padding-right:78px}.he{font-size:13px}.he.g{font-size:16px}
+.hero-go a{padding:11px 14px;font-size:13.5px}.hero-go a.p{width:100%;text-align:center;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.he{animation:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.hero-ch{animation:none;clip-path:none}}
 
 .zk-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px 16px;margin:0 0 14px;
@@ -479,12 +504,12 @@ background:var(--accent);color:var(--bg);font-size:13px}
 </style></head>
 <body><div class="wrap">
 <header class="site"><a class="logo" href="index.html">投資手法図鑑</a>
-<span class="tag">日本株の投資手法を仮想資金で毎日検証。勝ちも負けも全部記録</span><nav><a href="index.html">今日の順位</a><a href="zukan.html" class=on>図鑑</a><a href="videos.html">解説動画</a><a href="market.html">週刊レポート</a><a href="records.html">全取引の記録</a><a href="about.html">検証のルール</a></nav></header>
+<span class="tag">日本株の投資手法を仮想資金で毎日検証。勝ちも負けも全部記録</span><nav><a href="index.html">今日の順位</a><a href="zukan.html" class=on>図鑑</a><a href="find.html">手法さがし</a><a href="videos.html">解説動画</a><a href="market.html">週刊レポート</a><a href="records.html">全取引の記録</a><a href="about.html">検証のルール</a></nav></header>
 
 <p class="zk-crumb"><a href="zukan.html">投資手法図鑑</a> › No.125</p>
 <div class="zk-head st-active"><div class="zk-top"><span class="zk-no">No.125</span><span class='mk mk-plus' title='直近60日でプラス'>○</span><span class='mk-l'>直近60日でプラス</span>
-<span class="chip">デイトレ（その日のうちに売る）</span></div>
-<h1>5分足の買われすぎを空売り</h1><p class="zk-term">よく知られた呼び名：5分足RSI買われすぎ（空売り）</p><p class="zk-one big">5分足で買われすぎたところを空売り（RSI）</p><div class='zk-big'><p class='bb-h'>この60日で、100万円が</p><p class='bb-v pos'>103.4<small>万円</small></p><div class='bb-r'><span class='bb-l'>この手法</span><span class='bb-t'><i class='me' style='width:100.0%'></i></span><b>103.4万円</b></div><div class='bb-r'><span class='bb-l'>何もしない</span><span class='bb-t'><i class='nk' style='width:86.4%'></i></span><b>89.4万円</b></div><p class='bb-n'>何もしない＝日経平均をただ持ち続けた場合。仮想資金での検証です</p></div><a class='zk-share' target='_blank' rel='noopener' href='https://x.com/intent/post?text=%E3%80%8C5%E5%88%86%E8%B6%B3%E3%81%AE%E8%B2%B7%E3%82%8F%E3%82%8C%E3%81%99%E3%81%8E%E3%82%92%E7%A9%BA%E5%A3%B2%E3%82%8A%E3%80%8D%E3%82%92%E3%81%93%E3%81%AE60%E6%97%A5%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%82%89%E3%80%81100%E4%B8%87%E5%86%86%E3%81%AF103.4%E4%B8%87%E5%86%86%E3%81%AB%EF%BC%88%E4%BB%AE%E6%83%B3%E8%B3%87%E9%87%91%E3%81%AE%E6%A4%9C%E8%A8%BC%EF%BC%89%20%23%E6%8A%95%E8%B3%87%E6%89%8B%E6%B3%95%E5%9B%B3%E9%91%91&url=https%3A//toushi-zukan.github.io/m125.html'><svg viewBox='0 0 24 24' width='15' height='15' aria-hidden='true'><path fill='currentColor' d='M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L5 22H2.2l7-8L2 2h7l4.3 5.7L18.2 2zm-1.2 18h1.9L7.1 4H5.1l11.9 16z'/></svg>この結果をXで共有</a></div>
+<span class="chip">デイトレ</span></div>
+<h1>5分足のRSIが75を超えたら空売り</h1><p class="zk-term">よく知られた呼び名：5分足RSI買われすぎ（空売り）</p><p class="zk-one big">5分足で買われすぎたところを空売り（RSI）</p><div class='zk-big'><p class='bb-h'>この60日で、100万円が</p><p class='bb-v pos'>103.4<small>万円</small></p><div class='bb-r'><span class='bb-l'>この手法</span><span class='bb-t'><i class='me' style='width:100.0%'></i></span><b>103.4万円</b></div><div class='bb-r'><span class='bb-l'>何もしない</span><span class='bb-t'><i class='nk' style='width:86.4%'></i></span><b>89.4万円</b></div><p class='bb-n'>何もしない＝日経平均をただ持ち続けた場合。仮想資金での検証です</p></div><a class='zk-share' target='_blank' rel='noopener' href='https://x.com/intent/post?text=%E3%80%8C5%E5%88%86%E8%B6%B3%E3%81%AERSI%E3%81%8C75%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E3%82%89%E7%A9%BA%E5%A3%B2%E3%82%8A%E3%80%8D%E3%82%92%E3%81%93%E3%81%AE60%E6%97%A5%E3%82%84%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%82%89%E3%80%81100%E4%B8%87%E5%86%86%E3%81%AF103.4%E4%B8%87%E5%86%86%E3%81%AB%EF%BC%88%E4%BB%AE%E6%83%B3%E8%B3%87%E9%87%91%E3%81%AE%E6%A4%9C%E8%A8%BC%EF%BC%89%20%23%E6%8A%95%E8%B3%87%E6%89%8B%E6%B3%95%E5%9B%B3%E9%91%91&url=https%3A//toushi-zukan.github.io/m125.html'><svg viewBox='0 0 24 24' width='15' height='15' aria-hidden='true'><path fill='currentColor' d='M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L5 22H2.2l7-8L2 2h7l4.3 5.7L18.2 2zm-1.2 18h1.9L7.1 4H5.1l11.9 16z'/></svg>この結果をXで共有</a></div>
 
 <div class='zk-sec'><h2>解説動画</h2><video class='zk-video' src='videos/m125.mp4?v=995162' controls playsinline preload='none' poster='videos/m125.jpg?v=995162'></video></div>
 <div class="zk-sec"><h2>どんな手法？</h2><p>5分足でRSIが75を上回ったら「買われすぎ」とみて空売りし、50まで下がったら買い戻します。No.108 の逆向きです。</p>
@@ -493,14 +518,15 @@ background:var(--accent);color:var(--bg);font-size:13px}
 <div class="zk-sec"><h2>売買のルール（順番に）</h2><ol class="zk-steps"><li>10:00以降、5分足のRSI(14)が75を上回ったら次の足で空売り</li><li>RSIが50を下回ったら次の足で買い戻し</li><li>売値+1.5%で損切り</li><li>大引けで買い戻し</li></ol>
 <p class="zk-money"><span class="k">100万円の場合</span>買う合図が出た銘柄を、1銘柄あたり資金の5分の1（100万円なら20万円）までで買い、その日のうちに売ります。損切りまで下がったときの損が資金の1%になるように、買う株数を減らすことがあります。</p>
 <p class="note">ルールは検証を始める前に決めたもので、成績を見て途中で変えることはしません。合図はその時点で分かっている値段だけで判断し、売買はそのあとの値段で行う前提です。売買のたびに、値段を少し不利にして計算しています（手数料などのかわり）。</p></div>
+<div class='zk-sec'><h2>数字で見る</h2><div class='zk-nums'><div><span class='k'>勝率</span><b>60%</b><small>利益が出た取引の割合</small></div><div><span class='k'>売買の回数</span><b>551回</b><small>60日で</small></div><div><span class='k'>勝ったときの平均</span><b>+0.5%</b><small>1回の取引で</small></div><div><span class='k'>負けたときの平均</span><b>-0.7%</b><small>1回の取引で</small></div></div><p class='note'>過去の検証で終わった取引だけを数えています（スイングは過去10年、デイトレは直近60日）。勝率が低くても、勝つときに大きく勝つ手法は増えることがあります。</p></div><div class='zk-sec'><h2>よくある疑問</h2><div class='zk-qa'><details open><summary>5分足RSI買われすぎ（空売り）は、本当に増えるの？</summary><p>直近60日の5分足での検証では、100万円が103.4万円になりました。60日は短いので、たまたまの影響が大きい点に注意が必要です。</p></details><details open><summary>5分足RSI買われすぎ（空売り）の勝率は？</summary><p>60日の検証で551回売買して、利益が出たのは60%でした。</p></details><details open><summary>5分足RSI買われすぎ（空売り）が苦手なのは、どんな相場？</summary><p>考え方の上では、一方向に上げ続ける日が苦手です。得意なのは、上げ下げを繰り返す日です。</p></details></div></div>
 <div class='zk-sec'><h2>ことばの説明</h2><dl class='zk-gl'><dt>RSI</dt><dd>最近の値上がりと値下がりの大きさを比べ、0〜100で表した指標。低いほど売られすぎ、高いほど買われすぎとされます。RSI(2)は直近2日、RSI(14)は直近14日で計算します。</dd><dt>上抜け・下抜け（割れ）</dt><dd>線や値段を、下から上に超えるのが「上抜け」、上から下に割り込むのが「下抜け（割れ）」です。</dd><dt>損切り</dt><dd>買った株が決めた値段まで下がったら、損を受け入れて売ること。損が大きくなりすぎるのを防ぎます。</dd><dt>寄り・引け・大引け</dt><dd>「寄り（寄り付き）」はその日最初の売買、「引け」はその日最後の売買。「大引け」は午後の取引の終わり（15時30分）です。</dd></dl></div>
 
 <div class="zk-sec"><h2>成績</h2><div class='tbl'><table class=mini><tr><th class=l>期間</th><th>格付け</th><th>増減</th><th>最大の下げ</th></tr><tr><td class=l>直近60日</td><td>-</td><td class='pos'>+3.4%</td><td>-3.8%</td></tr></table></div>
 <p class="note">過去の成績は、その時点で日経225に採用されていた銘柄で計算しています。上場廃止になった一部の銘柄は株価が手に入らず含まれていません。
 配当は受け取り、税金は考えていません。過去の成績は将来の成績を約束しません。</p></div>
 <div class='zk-sec'><h2>その日に取引した銘柄（仮想資金）</h2><p>この手法の毎日の記録は、次の平日の大引け後から始まります。そこから、その日に取引した銘柄をここに載せます。</p></div>
-<div class='zk-sec'><h2>あわせて見たい手法</h2><div class='zk-rel'><a href='m108.html'><small>反対の考え方</small><span>No.108 5分足の売られすぎを買う</span><em>5分足で売られすぎたところを買う（RSI）</em></a><a href='m124.html'><small>似た手法</small><span>No.124 大きく上げた翌日に寄りで空売り</span><em>前日に大きく上げた株を、寄りで空売りして引けで買い戻す</em></a><a href='m123.html'><small>似た手法</small><span>No.123 平均値まで戻った弱い株を空売り</span><em>弱い株が平均値まで戻ったところを空売り</em></a><a href='m122.html'><small>似た手法</small><span>No.122 その日上げた株を引け前に空売り</span><em>その日に大きく上げた株を、引け前の30分だけ空売り</em></a></div></div>
-<div class='zk-pager'><a href='m124.html'>‹ No.124 大きく上げた翌日に寄りで空売り</a><a href='zukan.html'>図鑑のトップ</a><span></span></div>
+<div class='zk-sec'><h2>あわせて見たい手法</h2><div class='zk-rel'><div class='zk-rc'><a href='m108.html'><small>反対の考え方</small><span>No.108 5分足のRSIが25を割ったら買う</span><em>5分足で売られすぎたところを買う（RSI）</em><span class='r'><span class='mk mk-minus' title='直近60日でマイナス'>△</span> 60日で100万円が <b class='neg'>86.1万円</b></span></a></div><div class='zk-rc'><a href='m124.html'><small>似た手法</small><span>No.124 前日4%上げた株を朝空売り</span><em>前日に大きく上げた株を、寄りで空売りして引けで買い戻す</em><span class='r'><span class='mk mk-minus' title='直近60日でマイナス'>△</span> 60日で100万円が <b class='neg'>98.3万円</b></span></a></div><div class='zk-rc'><a href='m123.html'><small>似た手法</small><span>No.123 VWAPまで戻して押し返されたら空売り</span><em>弱い株が平均値まで戻ったところを空売り</em><span class='r'><span class='mk mk-minus' title='直近60日でマイナス'>△</span> 60日で100万円が <b class='neg'>99.3万円</b></span></a></div><div class='zk-rc'><a href='m122.html'><small>似た手法</small><span>No.122 15時に3%上げている株を空売り</span><em>その日に大きく上げた株を、引け前の30分だけ空売り</em><span class='r'><span class='mk mk-minus' title='直近60日でマイナス'>△</span> 60日で100万円が <b class='neg'>99.9万円</b></span></a></div></div></div>
+<div class='zk-pager'><a href='m124.html'>‹ No.124 前日4%上げた株を朝空売り</a><a href='zukan.html'>図鑑のトップ</a><span></span></div>
 
 <footer><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p style="font-size:11px;opacity:.7">解説動画の音声：VOICEVOX:青山龍星</p></footer>
 </div><nav class="tabbar"><a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg>順位</a><a href="zukan.html" class=on><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>図鑑</a><a href="videos.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>動画</a><a href="market.html"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>相場</a><a href="records.html"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg>記録</a><a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>ルール</a></nav>
