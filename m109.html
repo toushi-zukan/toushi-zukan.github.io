@@ -544,6 +544,17 @@ background:var(--accent);color:var(--bg);font-size:13px}
  .mk .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
  .mk .kpi{padding:8px 10px}.mk .kpi .v{font-size:16px}.mk .kpi .k{font-size:11px;line-height:1.4}
 }
+
+/* 2026-12-04 ユーザー「サイトの色とかもじとかみえずらい」：小さい文字を大きく、薄い灰色を濃く */
+:root{--sub:#4a5260;--bandsub:#c3cddd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sub:#b0b9c7;--bandsub:#c3cddd}}
+:root[data-theme="dark"]{--sub:#b0b9c7}
+body{font-size:16px;line-height:1.75}
+.asof,.fc-ak,.fc-d,.fc-g .k,.gb .k,.kd,.mk .kpi .k,.mk-bench,.rk .mv,.row .nm .chip,.row .rv small,.rp-n,.rx span,.spk .k,.tabbar a,.tk,.vd-card small,.zk-f button small,.zk-nums small,.zk-rel small,.zk-src .k,.zk-st,.zk-v small,svg.lc text,svg.lc text.evn,td.name .chip{font-size:12.5px!important}
+.chartbox .cs,.chartbox .lg button,.chartbox .tip,.chartbox ol.evl,.chip,.eyebrow,.fc-cf,.fc-m,.fc-n,.hero-leg,.hero-today span,.hint,.hr .hk,.kpi .k,.mk .tell span,.mk-l,.row .nm .s,.rp-k,.rp-q,.stat .k,.stat .s,.trow .s,.wkb-k,.zk-big .bb-n,.zk-keys .k,.zk-keys small,.zk-money .k,.zk-no,.zk-nums .k,.zk-rel .r,.zk-rel a.cp,.zk-rel em,footer,td .sub,th{font-size:13.5px!important}
+.bb-r,.fc-as,.fc-c,.fc-cf b,.fc-more,.fc-res,.filters button,.gb,.grade,.he,.hero-go a,.hero-today,.hg-r,.hg-t,.hr,.hub span,.meth .rule,.mini,.mk .kinds .kd,.mk .kinds p,.mk .pts .q,.mk-legend,.note,.row .body p,.row .rk.top,.rp-more,.steps b,.tabs button,.toc a,.vd-card a,.wkb-s,.zk-cnt,.zk-crumb,.zk-one,.zk-pager,.zk-share,.zk-term,details.intro summary,header.site .tag{font-size:14.5px!important}
+[style*="font-size:12px"]{font-size:13.5px!important}[style*="font-size:13px"]{font-size:14.5px!important}[style*="font-size:11px"]{font-size:12.5px!important}
+svg text{font-size:max(12px,1em)}
 </style></head>
 <body><div class="wrap">
 <header class="site"><a class="logo" href="index.html">投資手法図鑑</a>
