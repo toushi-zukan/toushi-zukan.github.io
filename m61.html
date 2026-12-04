@@ -545,6 +545,29 @@ background:var(--accent);color:var(--bg);font-size:13px}
  .mk .kpi{padding:8px 10px}.mk .kpi .v{font-size:16px}.mk .kpi .k{font-size:11px;line-height:1.4}
 }
 
+/* トップの独自AI運用（2026-12-04 ユーザー「囲いちゃんと作って色変えたりして」） */
+.aitop{background:linear-gradient(135deg,#0e3b33 0%,#12493f 55%,#0b2f2a 100%);color:#eaf6f2;border-radius:18px;
+padding:20px 20px 18px;margin:6px 0 22px;border:1px solid #1f6b5c;box-shadow:0 6px 22px rgba(8,40,34,.25)}
+.aitop .ai-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.aitop .ai-tag{display:inline-block;background:#ffd166;color:#1d1a0f;font-weight:800;font-size:15px;padding:4px 12px;border-radius:999px}
+.aitop .ai-d{font-size:13px;color:#b8d9cf}
+.aitop .ai-lead{margin:10px 0 14px;color:#dcefe9}
+.aitop .ai-g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.aitop .ai-c{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#fff;background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px}
+.aitop a.ai-c:hover{background:rgba(255,255,255,.14)}
+.aitop .ai-c.main{background:rgba(255,209,102,.14);border-color:#ffd166}
+.aitop .ai-c.bench{background:transparent;border-style:dashed}
+.aitop .ai-c .k{font-size:13px;color:#c5e2d9}
+.aitop .ai-c b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.aitop .ai-c.main b{font-size:26px}
+.aitop .ai-c .r{font-weight:700;font-variant-numeric:tabular-nums}
+.aitop .ai-c .r.up{color:#6ee7a8}.aitop .ai-c .r.dn{color:#ff9b8f}
+.aitop .ai-btn{display:inline-block;margin-top:14px;background:#ffd166;color:#1d1a0f;font-weight:800;text-decoration:none;
+padding:9px 16px;border-radius:999px;font-size:14px}
+.aitop .ai-btn:hover{opacity:.9}
+@media (max-width:720px){.aitop{padding:16px 14px}.aitop .ai-g{grid-template-columns:1fr 1fr}.aitop .ai-c b{font-size:19px}.aitop .ai-c.main b{font-size:22px}}
+
 /* 2026-12-04 ユーザー「サイトの色とかもじとかみえずらい」：小さい文字を大きく、薄い灰色を濃く */
 :root{--sub:#4a5260;--bandsub:#c3cddd}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sub:#b0b9c7;--bandsub:#c3cddd}}
