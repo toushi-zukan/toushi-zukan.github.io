@@ -552,7 +552,7 @@ padding:20px 20px 18px;margin:6px 0 22px;border:1px solid #1f6b5c;box-shadow:0 6
 .aitop .ai-tag{display:inline-block;background:#ffd166;color:#1d1a0f;font-weight:800;font-size:15px;padding:4px 12px;border-radius:999px}
 .aitop .ai-d{font-size:13px;color:#b8d9cf}
 .aitop .ai-lead{margin:10px 0 14px;color:#dcefe9}
-.aitop .ai-g{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.aitop .ai-g{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .aitop .ai-c{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#fff;background:rgba(255,255,255,.08);
 border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px}
 .aitop a.ai-c:hover{background:rgba(255,255,255,.14)}
@@ -566,7 +566,7 @@ border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px}
 .aitop .ai-btn{display:inline-block;margin-top:14px;background:#ffd166;color:#1d1a0f;font-weight:800;text-decoration:none;
 padding:9px 16px;border-radius:999px;font-size:14px}
 .aitop .ai-btn:hover{opacity:.9}
-@media (max-width:720px){.aitop{padding:16px 14px}.aitop .ai-g{grid-template-columns:1fr 1fr}.aitop .ai-c b{font-size:19px}.aitop .ai-c.main b{font-size:22px}}
+@media (max-width:720px){.aitop{padding:16px 14px}.aitop .ai-g{grid-template-columns:1fr 1fr}.aitop .ai-c.bench{grid-column:1/-1}.aitop .ai-c b{font-size:19px}.aitop .ai-c.main b{font-size:22px}}
 
 /* 2026-12-04 ユーザー「サイトの色とかもじとかみえずらい」：小さい文字を大きく、薄い灰色を濃く */
 :root{--sub:#4a5260;--bandsub:#c3cddd}
@@ -692,7 +692,7 @@ document.querySelectorAll('.filters').forEach(function(f){
 var NS='http://www.w3.org/2000/svg';
 function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
 function nice(r){var p=Math.pow(10,Math.floor(Math.log10(r))),f=r/p;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p;}
-function fv(d,v){if(v==null)return '-';if(d.mode==='log')return Math.round(v).toLocaleString()+'万円';
+function fv(d,v){if(v==null)return '-';if(d.mode==='log'||d.mode==='yen')return Math.round(v).toLocaleString()+'万円';
   if(d.mode==='lvl')return Math.round(v)+'%';if(d.mode==='num')return v.toFixed(0);
   return (v>0?'+':v<0?'-':'')+Math.abs(v).toFixed(1)+'%';}
 function draw(box){
@@ -703,6 +703,7 @@ function draw(box){
   var lo=Math.min.apply(null,all),hi=Math.max.apply(null,all),ticks=[];
   if(log){lo*=0.85;hi*=1.15;[10,20,50,100,200,500,1000,2000,5000,10000,20000].forEach(function(t){if(t>=lo&&t<=hi)ticks.push(t)});}
   else if(d.mode==='lvl'){lo=0;hi=100;ticks=[0,25,50,75,100];}
+  else if(d.mode==='yen'){var st=nice(hi/4||1);lo=0;hi=Math.ceil(hi/st)*st;for(var t=0;t<=hi+1e-9;t+=st)ticks.push(Math.round(t));}
   else if(d.mode==='num'){var st=nice((hi-lo)/4||1);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
     for(var t=lo;t<=hi+1e-9;t+=st)ticks.push(Math.round(t*100)/100);}
   else{lo=Math.min(lo,0);hi=Math.max(hi,0);var st=nice((hi-lo)/4||1);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
@@ -712,13 +713,14 @@ function draw(box){
   var y=function(v){return m.t+(H-m.t-m.b)*(1-(f(v)-f(lo))/(f(hi)-f(lo)))};
   var svg=el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,'class':'lc',role:'img','aria-label':d.title});
   plot.insertBefore(svg,plot.firstChild);
-  var base=log?100:d.mode==='lvl'?50:d.mode==='num'?(d.base==null?null:d.base):0;
+  var yen=d.mode==='yen';
+  var base=log?100:yen?0:d.mode==='lvl'?50:d.mode==='num'?(d.base==null?null:d.base):0;
   ticks.forEach(function(t){var yy=y(t);
     el('line',{x1:m.l,x2:W-m.r,y1:yy,y2:yy,'class':t===base?'g0':'g'},svg);
     var tx=el('text',{x:m.l-8,y:yy+4,'text-anchor':'end'},svg);
-    tx.textContent=log?(t>=10000?(t/10000)+'億':t+'万'):d.mode==='lvl'?t+'%':d.mode==='num'?t:(t>0?'+':'')+t+'%';});
+    tx.textContent=(log||yen)?(t>=10000?(t/10000)+'億':t===0?'0':t.toLocaleString()+'万'):d.mode==='lvl'?t+'%':d.mode==='num'?t:(t>0?'+':'')+t+'%';});
   var k=Math.min(n,W<520?4:6),seen={};
-  if(log){var yb=[];for(var i=1;i<n;i++)if(d.xl[i]!==d.xl[i-1])yb.push(i);var stp=Math.ceil(yb.length/(W<520?5:10))||1;
+  if(log||yen){var yb=[];for(var i=1;i<n;i++)if(d.xl[i]!==d.xl[i-1])yb.push(i);var stp=Math.ceil(yb.length/(W<520?5:10))||1;
     yb.forEach(function(i,q){if(q%stp)return;var xx=x(i);el('line',{x1:xx,x2:xx,y1:H-m.b,y2:H-m.b+4,'class':'g0'},svg);
       var tx=el('text',{x:xx,y:H-6,'text-anchor':'middle'},svg);tx.textContent=d.xl[i];});k=0;}
   for(var j=0;j<k;j++){var i=Math.round(j*(n-1)/Math.max(k-1,1));if(seen[d.xl[i]])continue;seen[d.xl[i]]=1;
