@@ -594,10 +594,14 @@ body{font-size:16px;line-height:1.75}
 [style*="font-size:12px"]{font-size:13.5px!important}[style*="font-size:13px"]{font-size:14.5px!important}[style*="font-size:11px"]{font-size:12.5px!important}
 svg text{font-size:max(12px,1em)}
 
-:root[data-theme="dark"]{--bg:#07090c;--card:#131922;--ink:#ececec;--sub:#a3acbb;--line:#3a4352;--accent:#ffb000;
+:root[data-theme="dark"]{--bg:#07090c;--card:#131922;--ink:#ececec;--sub:#a3acbb;--line:#4a5568;--accent:#ffb000;
 --pos:#3ddc84;--neg:#ff5c5c;--chip:#1d2430;--band:#07090c;--band2:#131922;--bandink:#ffb000;--bandsub:#9aa3b2;
 --gS:#ffb000;--gA:#3ddc84;--gB:#8f98a8;--gC:#ffb86b;--gD:#ff5c5c}
 body{background:var(--bg)}
+/* 2026-12-11 ユーザー「サイトも囲いわかりやすくして」：囲いの線を太く・明るく、カードの上に少し光 */
+:root[data-theme="dark"] .card,:root[data-theme="dark"] .fc,:root[data-theme="dark"] .rg-c,:root[data-theme="dark"] .hero,:root[data-theme="dark"] [class*="zk-card"],:root[data-theme="dark"] .aitop{border:1.5px solid var(--line)!important;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 6px 18px rgba(0,0,0,.35)}
+:root[data-theme="dark"] .rg-c{border-color:#3a4352!important}
+
 header.site{background:#ffb000;border-bottom:0}
 header.site .logo,header.site .logo:hover{color:#000;font-family:ui-monospace,Consolas,"Noto Sans JP",monospace;letter-spacing:.06em}
 header.site .tag{color:#3b2c00}
