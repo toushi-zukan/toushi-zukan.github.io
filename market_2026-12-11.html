@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="ja" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>週刊レポート｜投資手法図鑑</title>
+<meta name="description" content="2026-12-11までの相場の週刊レポート">
+<meta property="og:title" content="週刊レポート｜投資手法図鑑">
+<meta property="og:description" content="2026-12-11までの相場の週刊レポート">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://toushi-zukan.github.io/market_2026-12-11.html">
+<meta property="og:image" content="https://toushi-zukan.github.io/og/index.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f6f2;--card:#ffffff;--ink:#1d1f23;--sub:#5d636e;--line:#e3e1da;--accent:#1f4e79;
+--pos:#0f7a4a;--neg:#b3261e;--gS:#1f4e79;--gA:#2e7d6b;--gB:#7a7f87;--gC:#b7791f;--gD:#a33a3a;--chip:#eeece6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171b;--card:#1d2026;--ink:#e8e6e1;
+--sub:#a2a7b0;--line:#30343c;--accent:#8db8e3;--pos:#4cc38a;--neg:#f07b72;--chip:#272b32;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15171b;--card:#1d2026;--ink:#e8e6e1;--sub:#a2a7b0;--line:#30343c;--accent:#8db8e3;
+--pos:#4cc38a;--neg:#f07b72;--chip:#272b32;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Hiragino Sans","Yu Gothic UI","Yu Gothic",
+Meiryo,system-ui,sans-serif;padding:0 16px}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding-block:8px 48px}
+header.site{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;padding:18px 0 12px;
+border-bottom:1px solid var(--line);margin-bottom:20px}
+header.site .logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+header.site .tag{color:var(--sub);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-left:auto}
+nav a{color:var(--sub);text-decoration:none;font-size:14px;padding:2px 0;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+h1{font-size:24px;margin:8px 0 4px}h2{font-size:18px;margin:32px 0 10px}h3{font-size:16px;margin:20px 0 6px}
+p.lead{color:var(--sub);margin:0 0 16px}
+.note{background:var(--chip);border-radius:8px;padding:10px 14px;font-size:13px;color:var(--sub);margin:12px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.kpi .k{font-size:12px;color:var(--sub)}.kpi .v{font-size:20px;font-weight:700}
+.tabs{display:flex;gap:6px;margin:8px 0 0;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--sub);
+border-radius:999px;padding:4px 12px;cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.tbl{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:12px;color:var(--sub);font-weight:600;background:var(--chip)}
+td.l,th.l{text-align:left}td.name{white-space:normal;min-width:9em}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.rk .mv{display:block;font-size:10px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}.mv.up{color:var(--pos)}.mv.dn{color:var(--neg)}.mv.eq{color:var(--sub)}.mv.nw{color:var(--accent)}
+.grade{display:inline-block;min-width:1.8em;text-align:center;font-weight:700;border-radius:4px;color:#fff;
+padding:0 4px;font-size:13px}
+.gS{background:var(--gS)}.gA{background:var(--gA)}.gB{background:var(--gB)}.gC{background:var(--gC)}.gD{background:var(--gD)}
+.bench{font-weight:700}
+img.chart{width:100%;max-width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
+.meth{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.meth .card{margin:0}.meth .rule{font-size:13px;color:var(--sub);margin:4px 0 10px}
+.chip{display:inline-block;font-size:12px;background:var(--chip);border-radius:999px;padding:1px 10px;color:var(--sub)}
+.chip.day{background:#fdeee0;color:#9a4a0b}.chip.swing{background:#e4eef7;color:#1f4e79}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.day{background:#3a2a1c;color:#f0b27a}
+:root:not([data-theme="light"]) .chip.swing{background:#1f2f40;color:#8db8e3}}
+:root[data-theme="dark"] .chip.day{background:#3a2a1c;color:#f0b27a}:root[data-theme="dark"] .chip.swing{background:#1f2f40;color:#8db8e3}
+td.name .chip{font-size:11px;padding:0 7px;margin-right:2px}
+.mini{width:100%;font-size:13px}.mini td,.mini th{padding:4px 6px}
+dl.gl dt{font-weight:700;margin-top:10px}dl.gl dd{margin:2px 0 0 0;color:var(--sub)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+[hidden]{display:none!important}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;margin:4px 0 16px}
+.hero h1{font-size:26px;line-height:1.45;margin:0 0 10px}.hero p{margin:0 0 14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.steps div{background:var(--chip);border-radius:10px;padding:10px 12px;font-size:14px}
+.steps b{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--bg);
+align-items:center;justify-content:center;font-size:13px;margin-right:8px}
+ul.sum{margin:0;padding-left:1.2em}ul.sum li{margin:4px 0}
+table.easy td{vertical-align:middle}td .sub{font-size:12px;color:var(--sub);white-space:normal;line-height:1.4}
+tr.bench td{background:var(--chip)}
+td.ret{min-width:120px}.bar{position:relative;height:6px;background:var(--chip);border-radius:3px;margin-top:4px}
+.bar span{position:absolute;top:0;bottom:0;border-radius:3px}.bar span.pos{background:var(--pos)}.bar span.neg{background:var(--neg)}
+details.guide{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+details summary{cursor:pointer;color:var(--accent);font-size:14px}
+.glist{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:14px}
+svg.spark{display:block;max-width:100%;height:auto}svg.spark .base{stroke:var(--sub);stroke-dasharray:3 3;stroke-width:1;opacity:.6}
+svg.spark .ln{fill:none;stroke-width:1.6}svg.spark .ln.pos{stroke:var(--pos)}svg.spark .ln.neg{stroke:var(--neg)}
+.meth p{margin:6px 0;font-size:14px}.meth p.one{font-weight:700;color:var(--accent)}
+.gb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0;font-size:13px}
+.gb div{background:var(--chip);border-radius:8px;padding:6px 10px}.gb .k{display:block;font-size:11px;color:var(--sub)}
+.spk{margin:8px 0}.spk .k{font-size:11px;color:var(--sub)}
+/* ---- アプリ風の見た目 ---- */
+html,body{overflow-x:hidden}
+header.site{position:sticky;top:0;z-index:20;background:var(--bg);margin:0 -16px 12px;padding:12px 16px;
+align-items:center}
+.tabbar{display:none}
+.status{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+.stat .k{font-size:11px;color:var(--sub);line-height:1.4}.stat .v{font-size:19px;font-weight:700;line-height:1.35}
+.stat .v.sm{font-size:15px}.stat .s{font-size:11px;color:var(--sub);line-height:1.4}
+details.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 12px}
+details.intro summary{font-weight:700;color:var(--ink);font-size:14px}
+details.intro p{font-size:14px;margin:10px 0}
+.seg{position:sticky;top:58px;z-index:15;display:flex;gap:4px;background:var(--chip);border-radius:12px;padding:4px;
+margin:8px 0 14px;box-shadow:0 0 0 6px var(--bg)}
+.seg button{flex:1;font:inherit;font-size:14px;font-weight:600;border:0;background:transparent;color:var(--sub);
+border-radius:9px;padding:8px 2px;cursor:pointer;white-space:nowrap}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:4px 0 10px}
+.ctl .tabs{margin:0}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--sub);
+border-radius:999px;padding:4px 12px;cursor:pointer}
+.filters button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.list{display:flex;flex-direction:column;gap:8px;margin:6px 0}
+.row{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row.bench{box-shadow:inset 4px 0 0 var(--sub)}
+.row summary,.row .line{list-style:none;display:grid;grid-template-columns:24px 28px minmax(0,1fr) auto;align-items:center;
+gap:2px 10px;padding:11px 12px;cursor:pointer;color:inherit}
+.row summary::-webkit-details-marker{display:none}
+.row .rk{font-weight:700;color:var(--sub);text-align:center;font-size:15px}
+.row .nm{min-width:0}.row .nm .t{display:block;font-weight:700;line-height:1.4;font-size:15px}
+.row .nm .s{display:block;font-size:12px;color:var(--sub);line-height:1.45}
+.row .rv{text-align:right;white-space:nowrap}.row .rv b{display:block;font-size:19px;line-height:1.25}
+.row .rv small{font-size:11px;color:var(--sub)}
+.row summary .bar{grid-column:3/5;margin-top:4px}
+.row summary .sp{grid-column:3/5}
+.row[open]{border-color:var(--accent)}
+.row .body{padding:2px 12px 12px;border-top:1px dashed var(--line)}
+.row .body p{font-size:13px;margin:8px 0}
+.rx{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:6px;margin:10px 0 6px}
+.rx div{background:var(--chip);border-radius:9px;padding:6px 9px}
+.rx span{display:block;font-size:11px;color:var(--sub);line-height:1.4}.rx b{font-size:15px}
+a.more{display:inline-block;font-size:14px;font-weight:600;text-decoration:none;margin-top:2px}
+.row .nm .chip{font-size:11px;padding:0 7px;margin-right:4px;vertical-align:1px}
+.hint{font-size:12px;color:var(--sub);margin:2px 0 8px}
+@media (max-width:720px){
+ body{font-size:15px;padding-bottom:76px}
+ header.site{padding:10px 16px}
+ header.site nav,header.site .tag{display:none}
+ header.site .logo{font-size:18px}
+ .status{grid-template-columns:1fr 1fr}
+ .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);
+  border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;color:var(--sub);
+  text-decoration:none;padding:2px 0}
+ .tabbar a.on{color:var(--accent);font-weight:700}
+ .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ .seg{top:50px}
+ .meth{grid-template-columns:minmax(0,1fr)}
+ h2{font-size:17px;margin:24px 0 8px}
+ .mini{font-size:12px}.mini td,.mini th{padding:4px 3px}
+}
+
+:root{--bg:#f5f6f8;--card:#ffffff;--ink:#0e1117;--sub:#6b7280;--line:#e7e9ee;--accent:#0f3d6e;
+--pos:#0a7a4b;--neg:#c0392b;--chip:#f0f2f5;--band:#0b1424;--band2:#13213a;--bandink:#f4f6fa;--bandsub:#9aa7bd;
+--gS:#0f3d6e;--gA:#1f7a63;--gB:#6b7280;--gC:#b26b12;--gD:#b0302a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e13;--card:#12161d;--ink:#e9ecf1;--sub:#8b95a5;
+--line:#232a35;--accent:#8fb6e8;--pos:#3fbf86;--neg:#f0776b;--chip:#1a1f28;--band:#0f1622;--band2:#162033;
+--gS:#8fb6e8;--gA:#4fc3a1;--gB:#8b95a5;--gC:#e3a046;--gD:#f0776b}}
+:root[data-theme="dark"]{--bg:#0b0e13;--card:#12161d;--ink:#e9ecf1;--sub:#8b95a5;--line:#232a35;--accent:#8fb6e8;
+--pos:#3fbf86;--neg:#f0776b;--chip:#1a1f28;--band:#0f1622;--band2:#162033;
+--gS:#8fb6e8;--gA:#4fc3a1;--gB:#8b95a5;--gC:#e3a046;--gD:#f0776b}
+body{font-family:"Inter","Noto Sans JP","Hiragino Sans","Yu Gothic UI",sans-serif;font-feature-settings:"palt";
+letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+b,.v,.rv,.rk,.grade,td{font-variant-numeric:tabular-nums}
+/* ヘッダーと帯 */
+header.site{background:var(--band);border-bottom:0;margin:0 calc(50% - 50vw);padding:14px max(16px,calc(50vw - 490px))}
+.wrap{padding-top:0}
+header.site .logo{color:var(--bandink);font-weight:700;letter-spacing:.08em;font-size:17px}
+header.site .tag{color:var(--bandsub)}
+header.site nav a{color:var(--bandsub)}header.site nav a.on,header.site nav a:hover{color:var(--bandink);border-bottom-color:var(--bandink)}
+.band{background:linear-gradient(180deg,var(--band),var(--band2));margin:0 calc(50% - 50vw) 18px;padding:6px 16px 26px}
+.band-in{max-width:980px;margin:0 auto}
+.eyebrow{font-size:12px;color:var(--bandsub);letter-spacing:.12em;margin:6px 0 14px}
+.status{gap:0;margin:0}
+.stat{background:transparent;border:0;border-radius:0;padding:2px 18px;border-left:1px solid rgba(255,255,255,.1)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .k{color:var(--bandsub);font-size:11.5px;letter-spacing:.04em}
+.stat .v{color:var(--bandink);font-size:26px;font-weight:600;letter-spacing:-.01em;line-height:1.3;margin-top:2px}
+.stat .v.sm{font-size:16px;line-height:1.45;margin-top:4px}
+.stat .s{color:var(--bandsub);font-size:11.5px}
+.stat .v.pos,.stat .s.pos{color:#5fd39b}.stat .v.neg,.stat .s.neg{color:#ff8a7d}
+/* 説明 */
+details.intro{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 12px}
+details.intro summary{font-weight:500;color:var(--sub);font-size:13px}
+/* 大きな切り替え：下線タブ */
+.seg{background:var(--bg);border-radius:0;padding:0;gap:22px;box-shadow:none;border-bottom:1px solid var(--line);margin:4px 0 16px}
+.seg button{flex:0 0 auto;border-radius:0;padding:12px 0 11px;font-weight:600;color:var(--sub);
+border-bottom:2px solid transparent;margin-bottom:-1px}
+.seg button.on{background:transparent;box-shadow:none;color:var(--ink);border-bottom-color:var(--ink)}
+/* 小さな切り替え */
+.tabs{gap:2px;background:var(--chip);border-radius:9px;padding:3px;display:inline-flex}
+.tabs[data-group=trial]{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.tabs[data-group=trial] button{white-space:nowrap;flex:0 0 auto}
+.tabs button{border:0;background:transparent;border-radius:7px;padding:4px 12px;color:var(--sub);font-weight:500}
+.tabs button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(16,24,40,.12)}
+.filters{gap:14px}
+.filters button{border:0;background:transparent;padding:4px 0;border-radius:0;color:var(--sub);font-weight:500;
+border-bottom:1.5px solid transparent}
+.filters button.on{background:transparent;color:var(--ink);border-bottom-color:var(--ink)}
+.hint{display:none}
+/* 一覧：1枚の面に細い線で区切る */
+.list{gap:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.row{border:0;border-radius:0;border-top:1px solid var(--line);background:transparent}
+.row:first-child{border-top:0}
+.row:not([hidden]) ~ .row{}
+.row.bench{box-shadow:none;background:var(--chip)}
+.row[open]{border-color:var(--line);background:color-mix(in srgb,var(--chip) 60%,transparent)}
+.row summary,.row .line{padding:14px 16px;gap:2px 14px;grid-template-columns:22px 26px minmax(0,1fr) auto}
+.row summary:hover{background:color-mix(in srgb,var(--chip) 70%,transparent)}
+.row .rk{font-size:14px;font-weight:600;color:var(--sub)}
+.row .nm .t{font-weight:600;font-size:15px;letter-spacing:.01em}
+.row .nm .s{font-size:12px}
+.row .rv b{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.row .body{border-top:0;padding:0 16px 14px 78px}
+.rx div{background:var(--card);border:1px solid var(--line)}
+.rx b{font-weight:600}
+/* 格付け：枠だけの文字 */
+.grade{background:transparent!important;border:1.5px solid currentColor;border-radius:6px;min-width:24px;height:24px;
+line-height:21px;padding:0;font-size:12.5px;font-weight:700}
+.grade.gS{color:var(--gS)}.grade.gA{color:var(--gA)}.grade.gB{color:var(--gB)}.grade.gC{color:var(--gC)}.grade.gD{color:var(--gD)}
+/* 種類：色の点＋文字 */
+.kd{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--sub);margin-right:8px;
+vertical-align:1px;letter-spacing:.04em}
+.kd::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.kd.day{color:#c46a1b}.kd.swing{color:var(--accent)}
+.chip{background:transparent;border:1px solid var(--line);color:var(--sub);font-size:11px;padding:0 8px}
+.row .nm .chip{font-size:10.5px}
+/* 横棒：細く */
+.bar{height:3px;background:var(--line);border-radius:2px;margin-top:8px}
+.bar span{border-radius:2px}
+/* その他 */
+h2{font-weight:700;letter-spacing:.02em}
+.card{border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.note{background:transparent;border-left:2px solid var(--line);border-radius:0;padding:4px 0 4px 12px}
+img.chart{border-radius:14px}
+footer{border-top:1px solid var(--line)}
+@media (max-width:720px){
+ header.site{padding:12px 16px}
+ .row .nm .s .kd{display:flex;margin:2px 0 1px}
+ .status{grid-template-columns:1fr 1fr;row-gap:16px}
+ .stat:nth-child(3){border-left:0;padding-left:0}
+ .stat .v{font-size:22px}
+ .seg{top:47px;gap:0;justify-content:space-between}
+ .seg button{flex:1}
+ .row .body{padding-left:16px}
+ .tabbar{background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:saturate(1.6) blur(14px);
+  -webkit-backdrop-filter:saturate(1.6) blur(14px)}
+ .tabbar svg{stroke-width:1.6}
+}
+
+.chartbox{--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;--s5:#e87ba4;--sb:var(--ink);
+background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 12px;margin:10px 0 18px;
+box-shadow:0 1px 2px rgba(16,24,40,.04)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chartbox{--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#d55181}}
+:root[data-theme="dark"] .chartbox{--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--s5:#d55181}
+.chartbox .ct{font-weight:700;font-size:15px}.chartbox .cs{font-size:12px;color:var(--sub);margin:2px 0 10px}
+.chartbox .plot{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+svg.lc{display:block;overflow:visible}
+svg.lc .g{stroke:var(--line);stroke-width:1}svg.lc .g0{stroke:var(--sub);stroke-width:1;opacity:.55}
+svg.lc text{fill:var(--sub);font-size:11px;font-family:inherit;font-variant-numeric:tabular-nums}
+svg.lc path.s{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;transition:opacity .15s}
+svg.lc path.s.b{stroke-width:2.5;stroke-dasharray:5 4}
+svg.lc.hl path.s:not(.on){opacity:.12}
+svg.lc path.duel{stroke:none;opacity:.16}svg.lc path.duel.up{fill:#1baf7a}svg.lc path.duel.dn{fill:#e5484d}
+svg.lc line.evl{stroke:var(--sub);stroke-width:1;stroke-dasharray:2 3;opacity:.55}
+svg.lc circle.evc{fill:var(--card);stroke:var(--sub);stroke-width:1}
+svg.lc text.evn{fill:var(--ink);font-size:10px;font-weight:700}
+.chartbox .tip .ev{font-weight:700;margin-bottom:4px;white-space:nowrap}
+.chartbox ol.evl{margin:10px 0 0;padding:10px 0 0 1.6em;border-top:1px solid var(--line);font-size:12px;columns:2 320px;column-gap:24px}
+.chartbox ol.evl li{margin:0 0 6px;break-inside:avoid;line-height:1.55}
+.chartbox ol.evl b{display:block;font-weight:700}.chartbox ol.evl span{color:var(--sub)}
+svg.lc .xh{stroke:var(--sub);stroke-width:1;opacity:.6}
+svg.lc circle.d{stroke:var(--card);stroke-width:2}
+.chartbox .tip{position:absolute;top:0;pointer-events:none;background:var(--card);border:1px solid var(--line);
+border-radius:10px;padding:8px 10px;font-size:12px;box-shadow:0 6px 20px rgba(16,24,40,.14);min-width:150px;z-index:2}
+.chartbox .tip .h{color:var(--sub);margin-bottom:4px}
+.chartbox .tip .r{display:flex;align-items:center;gap:8px;line-height:1.7;white-space:nowrap}
+.chartbox .tip .r i,.chartbox .lg i{display:inline-block;width:14px;height:0;border-top:2.5px solid;border-radius:2px;flex:none}
+.chartbox .tip .r i.b,.chartbox .lg i.b{border-top-style:dashed}
+.chartbox .tip .r b{min-width:54px;text-align:right;font-variant-numeric:tabular-nums}
+.chartbox .tip .r span{color:var(--sub)}
+.chartbox .lg{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:10px}
+.chartbox .lg button{font:inherit;font-size:12px;display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;
+background:transparent;color:var(--ink);border-radius:8px;padding:3px 8px;cursor:pointer}
+.chartbox .lg button:hover,.chartbox .lg button.on{border-color:var(--line);background:var(--chip)}
+.chartbox .lg button b{font-weight:600;font-variant-numeric:tabular-nums}
+
+.wkb{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;background:var(--card);border:1px solid var(--line);
+ border-left:4px solid var(--accent);border-radius:12px;padding:12px 16px;margin:16px 0;color:var(--ink);text-decoration:none}
+.wkb:hover{border-color:var(--accent)}.wkb-k{font-size:12px;font-weight:700;color:var(--accent)}
+.wkb-t{grid-column:1;font-weight:700;font-size:16px}.wkb-s{grid-column:1;font-size:13px;color:var(--sub)}
+.wkb-go{grid-column:2;grid-row:1/4;font-weight:700;color:var(--accent);white-space:nowrap}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:16px 0 4px}
+.fc-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.fc-t{font-weight:700;font-size:16px}.fc-m{font-size:12px;color:var(--sub)}
+.fc-c{font-size:13px;color:var(--sub);margin:4px 0 8px}
+.fc-cf{font-size:12px;color:var(--sub);margin:0 0 8px;line-height:1.6}.fc-cf b{display:inline-block;margin-right:8px;padding:1px 10px;border-radius:999px;font-size:13px}
+.fc-cf .cf-h{background:#1baf7a;color:#fff}.fc-cf .cf-m{background:var(--chip);color:var(--ink)}.fc-cf .cf-l{background:var(--chip);color:var(--sub)}
+.fc-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fc-g div{background:var(--chip);border-radius:10px;padding:8px 12px;font-size:14px}
+.fc-g a{display:block;color:var(--ink);text-decoration:none;font-weight:600;line-height:1.7}
+.fc-g .k{display:block;font-size:11px;color:var(--sub)}
+.fc-res{margin:8px 0 0;font-size:13px}.fc-more{display:inline-block;margin-top:10px;font-size:13px;font-weight:600}
+.fc-g a{display:flex!important;justify-content:space-between;gap:8px}.fc-g a b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.fc-ans{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.fc-ak{display:block;font-size:11px;color:var(--sub)}
+.fc-v{display:inline-block;font-size:22px;margin:2px 0 4px}.fc-v.hit{color:var(--pos)}.fc-v.miss{color:var(--neg)}.fc-v.wait{color:var(--ink);font-size:18px}
+.fc-as{display:block;font-size:12.5px;color:var(--sub);line-height:1.7}
+.fc-hist{margin-top:10px}.fc-hist>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.fc-d{display:inline-flex;flex-direction:column;align-items:center;font-size:10.5px;color:var(--sub);border:1px solid var(--line);border-radius:8px;padding:3px 6px;min-width:38px}
+.fc-d i{font-style:normal;font-weight:700;font-size:14px}.fc-d.hit i{color:var(--pos)}.fc-d.miss i{color:var(--neg)}.fc-n{margin:6px 0 0;font-size:11.5px;color:var(--sub)}
+@media (max-width:720px){.fc-g{grid-template-columns:1fr}}
+.zk-band{padding-top:10px}
+.zk-h{color:var(--bandink);font-size:30px;letter-spacing:.06em;margin:0 0 8px}
+.zk-lead{color:var(--bandsub);max-width:44em;margin:0 0 18px;font-size:14px}
+.zk-ctl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;margin:18px 0 4px}
+.zk-f button small{margin-left:5px;font-size:11px;color:var(--sub);font-weight:500}
+.zk-cnt{color:var(--sub);font-size:13px;margin:6px 0 12px}
+.zk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:12px}
+.zk{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;
+padding:14px 16px 12px;color:var(--ink);text-decoration:none;box-shadow:0 1px 2px rgba(16,24,40,.04);
+transition:border-color .15s,transform .15s}
+.zk:hover{border-color:var(--accent);transform:translateY(-1px)}
+.zk[hidden]{display:none}
+.zk-top{display:flex;align-items:center;gap:8px}
+.zk-no{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.zk-st{font-size:11px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:auto}
+.st-active .zk-st{color:var(--gA)}.st-lab .zk-st{color:var(--accent)}.st-retired .zk-st{color:var(--gC)}
+.st-rejected .zk-st{color:var(--sub)}.st-bench .zk-st{color:var(--ink)}
+.zk-head .zk-st{margin-left:0}
+.zk-name{font-weight:700;font-size:16px;line-height:1.45;margin:8px 0 2px}
+.zk-kd{min-height:18px}
+.zk-one{font-size:13px;color:var(--sub);margin:4px 0 8px;line-height:1.6;flex:1}
+.zk.st-retired,.zk.st-rejected{background:color-mix(in srgb,var(--card) 70%,var(--bg))}
+.zk.st-retired .zk-name,.zk.st-rejected .zk-name{color:var(--sub)}
+.zk-sp svg{width:100%;height:40px}
+.zk-v{display:flex;gap:16px;border-top:1px solid var(--line);padding-top:8px;margin-top:6px}
+.zk-v span{display:flex;flex-direction:column}
+.zk-v small{font-size:11px;color:var(--sub)}.zk-v b{font-size:16px;font-weight:600}
+.zk-crumb{font-size:13px;color:var(--sub);margin:4px 0 10px}.zk-crumb a{color:var(--sub)}
+.zk-head{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px}
+.zk-head h1{font-size:26px;margin:10px 0 4px}
+.zk-one.big{font-size:15px;color:var(--accent);font-weight:600;margin:4px 0}
+.zk-why{margin:10px 0 0;font-size:14px;color:var(--gC)}
+.zk-sec{margin:8px 0 22px}.zk-sec h2{margin:18px 0 8px}
+.vd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,40vw),1fr));gap:12px;margin:12px 0}
+.vd-card video{display:block;width:100%;aspect-ratio:9/16;border-radius:10px;background:#000}
+.vd-card a{display:block;margin-top:6px;font-size:13px;line-height:1.4;text-decoration:none;color:inherit}
+.vd-card small{display:block;opacity:.65;font-size:11px}
+.vd-card{min-width:0}
+@media(max-width:520px){.vd-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}}
+.zk-steps{margin:4px 0 8px;padding-left:1.4em}.zk-steps li{margin:6px 0;line-height:1.7}
+.zk-money{background:var(--bg);border-radius:10px;padding:10px 12px;line-height:1.7}.zk-money .k{display:block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.zk-gl{margin:4px 0}.zk-gl dt{font-weight:700;margin-top:10px}.zk-gl dd{margin:2px 0 0;line-height:1.7;color:var(--ink)}
+.zk-rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.zk-rel a{display:block;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink)}
+.zk-nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.zk-nums>div{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px}
+.zk-nums .k{display:block;font-size:12px;color:var(--sub)}.zk-nums b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.zk-nums small{font-size:11px;color:var(--sub)}
+.zk-qa details{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.zk-qa summary{font-weight:700;cursor:pointer}.zk-qa p{margin:8px 0 0}
+.rp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 14px;margin:0 0 16px}
+.rp-k{margin:0;font-size:12px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.rp-h{margin:2px 0 10px;font-size:20px;border:0;padding:0}
+.rp-h:before{display:none}
+.rp-pt{padding:10px 0;border-top:1px solid var(--line)}
+.rp-q{display:block;font-size:12px;color:var(--sub)}
+.rp-a{display:block;font-size:16px;line-height:1.5;margin-top:2px}
+.rp-go{display:block;margin-top:10px;padding:11px 14px;border-radius:999px;background:var(--ink);color:var(--bg);text-align:center;
+font-weight:700;font-size:14px;text-decoration:none}
+.rp-n{margin:8px 0 0;font-size:11px;color:var(--sub)}
+.row .nm .t .kd{margin-left:6px;vertical-align:middle}.asof{margin-left:6px;font-size:11px;color:var(--sub);font-weight:500}
+.rp-list{display:flex;flex-direction:column}
+.rp-r{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.rp-rk{font-weight:700;color:var(--sub);text-align:center}.rp-nm{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp-r b{font-variant-numeric:tabular-nums}.rp-more{display:block;margin-top:8px;font-size:13px}
+@media (min-width:960px){.top2 .rp-col{display:flex;flex-direction:column;gap:14px}.top2 .rp-col .wkb{margin:0}
+.top2 .rp-col .rp{display:flex;flex-direction:column;flex:1;margin:0}.top2 .wkb-s{display:none}.top2 .rp-col .fc{margin:0;flex:1}.top2 .fc-g{grid-template-columns:1fr}.top2 .hero-today{display:none}.top2 .rp-more{margin-top:auto;padding-top:8px}}
+
+@media (min-width:960px){
+.top2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:stretch;margin:4px 0 16px}
+.top2 .hero{margin:0!important;padding:22px 24px 18px!important}
+.top2 .hero-h{font-size:30px!important;margin-bottom:8px}
+.top2 .hero-chw .hero-ch{height:150px}
+
+.top2 .hero-n{display:none}.top2 .hero-go{margin-top:14px}
+.top2 .hero-today{margin-top:12px;padding-top:10px}
+.top2 .rp{margin:0;display:flex;flex-direction:column}
+.top2 .rp-go{margin-top:auto}
+}
+.zk-rc{display:flex;flex-direction:column}
+.band{background:transparent!important;margin:0 0 14px!important;padding:6px 0 4px!important;border-bottom:1px solid var(--line)}
+.band .eyebrow{color:var(--accent)}.band .zk-h{color:var(--ink)}.band .zk-lead{color:var(--sub)}
+.band .stat .k{color:var(--sub)}.band .stat .v{color:var(--ink)}
+.band .stat{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:12px!important;padding:8px 12px!important}
+.zk-band .status{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.zk-band .status .stat{min-width:0;border:0!important;padding:0!important}
+.zk-cnt{font-size:13px;color:var(--sub);margin:10px 0}.zk-cnt #zk-n{color:var(--ink);font-size:16px}.zk-lg{margin-left:6px}.zk-lg .mk{margin:0 2px 0 8px}
+.zk-head .zk-top{flex-wrap:wrap;row-gap:4px}
+@media (max-width:640px){body{font-size:16px}.zk-sec p,.zk-sec li{line-height:1.8}}.zk-rc>a:first-child{flex:1}
+.zk-rel a.cp{border:0;background:none;padding:6px 4px 0;font-size:12px;color:var(--accent)}
+.zk-rel .r{display:block;margin-top:6px;font-size:12px;color:var(--sub)}.zk-rel .r b{font-size:14px}
+.zk-rel small{display:block;font-size:11px;color:var(--sub)}.zk-rel span{display:block;font-weight:700;margin:2px 0}.zk-rel em{display:block;font-style:normal;font-size:12px;color:var(--sub);line-height:1.5}
+.zk-reason{border-left:4px solid var(--sub);padding-left:14px}.zk-reason .lead{font-size:16px;font-weight:600;line-height:1.7}
+.more-rows{margin:10px 0 16px}.more-rows>summary{cursor:pointer;color:var(--accent);font-size:14px;padding:10px 0;list-style:none}
+.more-rows>summary::before{content:'＋ '}.more-rows[open]>summary::before{content:'－ '}
+.trow{display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line);position:relative}
+.trow .nm{flex:1;min-width:0}.trow .t a{color:var(--ink);text-decoration:none;font-weight:600}.trow .s{display:block;font-size:12px;color:var(--sub)}
+.trow .s .chip{margin-right:6px}.trow .rv{min-width:70px;text-align:right}
+.more-detail{margin:28px 0 10px;border-top:1px solid var(--line);padding-top:8px}.more-detail>summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--accent);list-style:none}
+.more-detail>summary::before{content:'＋ '}.more-detail[open]>summary::before{content:'－ '}
+.mk{display:inline-block;min-width:1.3em;margin-right:6px;font-weight:700;text-align:center}.mk-win{color:var(--gA,#1a7f4b)}.mk-plus{color:var(--accent)}.mk-minus{color:var(--sub)}.mk-bench{font-size:11px;border:1px solid currentColor;border-radius:999px;padding:0 6px}.zk-top .mk{margin-left:auto;font-size:18px}.zk-head .zk-top .mk{margin-left:0}.mk-l{font-size:12px;color:var(--sub)}
+.mk-legend{font-size:13px;line-height:1.9;color:var(--sub);margin:4px 0 10px}
+.hg{margin:14px 0 4px}.hg-t{font-size:13px;font-weight:700;margin:0 0 6px}
+.hg-r{display:grid;grid-template-columns:7.5em 1fr 6.5em;align-items:center;gap:8px;font-size:12.5px;line-height:1.9}
+.hg-l{color:var(--sub);text-align:right;white-space:nowrap}.hg-b{height:12px;background:var(--chip);border-radius:3px;overflow:hidden}
+.hg-b i{display:block;height:100%;border-radius:3px}.hg-b i.pos{background:#1baf7a}.hg-b i.neg{background:#e5484d}
+.hg-n{font-variant-numeric:tabular-nums;white-space:nowrap}.hg-n small{color:var(--sub);margin-left:6px}
+.mk-legend span{display:inline-block;margin-right:14px;color:var(--ink)}
+.tk{display:inline-block;margin-left:6px;font-size:11px;color:var(--sub)}
+.zk-video{display:block;width:100%;max-width:320px;aspect-ratio:9/16;margin:4px auto 0;border-radius:12px;background:#000}
+.zk-caution{margin:4px 0;padding-left:1.2em}.zk-caution li{margin:4px 0;font-size:14px}
+.zk-src{font-size:14px;margin:10px 0}.zk-src .k{display:block;font-size:11px;color:var(--sub)}
+.zk-pager{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px;
+margin-top:24px;font-size:13px}
+.zk-pager a{text-decoration:none}
+@media (max-width:720px){
+ .zk-h{font-size:24px}
+ .zk-grid{grid-template-columns:1fr 1fr;gap:8px}
+ .zk{padding:12px 12px 10px}
+ .zk-name{font-size:14.5px}
+ .zk .zk-one{display:none}
+ .zk-v{gap:10px}.zk-v b{font-size:14px}
+ .zk-ctl{flex-direction:column}
+ .zk-pager{flex-wrap:wrap}
+}
+
+div.mk{display:block;min-width:0;margin-right:0;font-weight:inherit;text-align:left;max-width:100%}/* 週刊レポートの外枠。◎○△の印（span.mk）と同じ名前なので、印の設定を打ち消す。保存済みのレポートの中身は書き換えない */
+.mk .card,.mk .card td,.mk .card th{text-align:left}.mk .card h2,.mk .card h3{text-align:center}
+.mk h2{margin-top:6px}.mk .sum{margin:6px 0 0;padding-left:1.3em;line-height:1.85}
+.mk .rg{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}.mk .rg b{font-size:22px}
+.mk table td.c,.mk table th.c{text-align:right;white-space:nowrap}.mk th.now,.mk td.now{background:var(--chip)}
+.mk .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:700px){.mk .two{grid-template-columns:1fr}}
+.mk .two h3{font-size:14px;margin:4px 0}
+.mk .tell{background:var(--chip);border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin:10px 0 12px;line-height:1.8}
+.mk .tell span{display:block;font-size:12px;font-weight:700;color:var(--accent)}
+.mk .pts .pt{padding:12px 0;border-bottom:1px solid var(--line)}.mk .pts .pt:last-of-type{border-bottom:0}
+.mk .pts .q{display:block;font-size:13px;color:var(--sub);font-weight:600}
+.mk .pts .a{display:block;font-size:20px;margin:2px 0 6px;line-height:1.4}.mk .pts p{margin:0;line-height:1.8}
+.mk h1 .mk-d{display:block;font-size:15px;color:var(--sub);font-weight:600;margin-top:4px}
+.mk .mk-more{margin:28px 0 4px;text-align:center;font-size:17px;color:var(--sub)}
+.mk .kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}@media(max-width:700px){.mk .kinds{grid-template-columns:1fr}}
+.mk .kinds>div{background:var(--chip);border-radius:10px;padding:10px 14px}.mk .kinds b{display:block;margin:2px 0}
+.mk .kinds p{margin:2px 0 0;font-size:13px;color:var(--sub)}.mk .kinds .kd{font-size:13px}
+
+.zk-big{margin:16px 0 4px;padding:18px 18px 12px;border-radius:14px;background:var(--chip)}
+.zk-big .bb-h{margin:0;font-size:14px;color:var(--sub);font-weight:600}
+.zk-big .bb-v{margin:0 0 12px;font-size:clamp(40px,10vw,60px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.zk-big .bb-v small{font-size:.4em;margin-left:4px;font-weight:700}
+.bb-r{display:grid;grid-template-columns:5.5em 1fr auto;align-items:center;gap:10px;margin:6px 0;font-size:13.5px}
+.bb-l{color:var(--sub)}.bb-r b{font-variant-numeric:tabular-nums}
+.bb-t{height:14px;background:transparent;border-radius:7px;overflow:hidden}
+.bb-t i{display:block;height:100%;border-radius:7px;background:var(--accent);animation:bbg 1s ease-out both}
+.bb-t i.nk{background:#9aa3af}
+@keyframes bbg{from{width:0}}
+.zk-big .bb-n{margin:8px 0 0;font-size:11.5px;color:var(--sub)}
+.zk-share{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:8px 14px;border-radius:999px;
+background:var(--ink);color:var(--bg);text-decoration:none;font-size:13px;font-weight:700}
+.zk-share:hover{opacity:.85}
+.zk-term{margin:-4px 0 8px;font-size:13px;color:var(--sub)}
+/* トップのヒーロー（2026-11-29） */
+.hero{background:radial-gradient(120% 90% at 80% 0%,#1d3a63 0%,var(--band) 55%,var(--band2) 100%);color:#e9eef7;
+margin:0 calc(50% - 50vw) 20px;padding:26px 16px 30px;overflow:hidden}
+.hero-in{max-width:980px;margin:0 auto}
+.hero-h{font-size:clamp(26px,6.4vw,46px);line-height:1.25;margin:0 0 18px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.hero-h em{font-style:normal;color:#ffd166;white-space:nowrap}
+.hero-rows{margin:12px 0 0;border-top:1px solid rgba(255,255,255,.12)}
+.hr{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid rgba(255,255,255,.12);color:#e9eef7;text-decoration:none;font-size:14px}
+.hr i{flex:none;width:16px;height:3px;border-radius:2px}.hr.g i{background:#5fd39b}.hr.b i{background:#c9d3e3}.hr.w i{background:#ff8a7d}
+.hr .hk{flex:none;width:7.5em;font-size:12px;color:#9fb3d1}
+.hr .hn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hr b{flex:none;font-variant-numeric:tabular-nums}.hr.g b{color:#5fd39b}.hr.w b{color:#ff8a7d}
+.hr:hover .hn{text-decoration:underline}
+.hero-ch{display:block;width:100%;height:170px;margin:16px 0 4px}
+.hero-ch .h100{stroke:rgba(255,255,255,.18);stroke-dasharray:4 5;stroke-width:1}
+.hero-ch{clip-path:inset(0 100% 0 0);animation:hdraw 2.2s cubic-bezier(.3,.6,.2,1) .2s forwards}
+.hero-ch .hl{fill:none;stroke-width:2.4;vector-effect:non-scaling-stroke}
+.hero-ch .hl.g{stroke:#5fd39b;stroke-width:3.2}.hero-ch .hl.b{stroke:#c9d3e3}.hero-ch .hl.w{stroke:#ff8a7d}
+@keyframes hdraw{to{clip-path:inset(0 0 0 0)}}
+.hero-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:#9fb3d1}
+.hero-leg span:before{content:"";display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.hero-leg .g:before{background:#5fd39b}.hero-leg .b:before{background:#c9d3e3}.hero-leg .w:before{background:#ff8a7d}
+.hero-leg .x{margin-left:auto}.hero-leg .x:before{display:none}
+.hero-n{margin:16px 0 12px;font-size:15px;color:#dbe4f1}.hero-n b{color:#ffd166;font-size:20px}
+.hero-go{display:flex;flex-wrap:wrap;gap:10px}
+.hero-go a{display:inline-block;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;
+border:1px solid rgba(255,255,255,.3);color:#fff}
+.hero-go a.p{background:#ffd166;border-color:#ffd166;color:#14213a}
+.hero-today{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:16px;padding-top:14px;
+border-top:1px solid rgba(255,255,255,.12);text-decoration:none;color:#dbe4f1;font-size:13.5px}
+.hero-today span{color:#9fb3d1;font-size:12px}.hero-today em{font-style:normal;font-weight:700}
+.hero-today em.pos{color:#5fd39b}.hero-today em.neg{color:#ff8a7d}
+.hero-chw{position:relative;margin:10px 0 4px;padding-right:92px}
+.hero-chw .hero-ch{margin:0;height:230px}
+.he{position:absolute;right:0;transform:translateY(-50%);font-weight:800;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums;
+opacity:0;animation:hfade .5s ease 2.1s forwards}
+.he.g{color:#5fd39b;font-size:19px}.he.b{color:#c9d3e3}.he.w{color:#ff8a7d}
+@keyframes hfade{to{opacity:1}}
+.hero-leg .x{margin-left:0}
+@media (max-width:560px){.hr{font-size:13px;gap:8px}.hr .hk{width:6.2em;font-size:11px}
+.hero-chw .hero-ch{height:200px}.hero-chw{padding-right:78px}.he{font-size:13px}.he.g{font-size:16px}
+.hero-go a{padding:11px 14px;font-size:13.5px}.hero-go a.p{width:100%;text-align:center;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.he{animation:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.hero-ch{animation:none;clip-path:none}}
+
+.zk-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px 16px;margin:0 0 14px;
+box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.zk-sec>h2,.mk .card>h2,.wrap>h2,.wrap>section>h2{display:flex;align-items:center;gap:10px;text-align:left!important}
+.zk-sec>h2::before,.mk .card>h2::before,.wrap>h2::before,.wrap>section>h2::before{content:"";flex:none;width:4px;height:1.05em;
+border-radius:2px;background:var(--accent)}
+.zk-sec p,.zk-sec li,.zk-sec dd,.mk .tell,.mk .card>p,.zk-lead{max-width:46em}
+.zk-sec .note{margin-top:14px}
+.zk-video{max-width:260px}
+.zk-keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:14px 0 2px;
+border-top:1px solid var(--line);padding-top:12px}
+.zk-keys>div{padding:0 16px;border-left:1px solid var(--line);min-width:0}
+.zk-keys>div:first-child{border-left:0;padding-left:0}
+.zk-keys .k{display:block;font-size:12px;color:var(--sub)}
+.zk-keys b{display:block;font-size:24px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.zk-keys small{display:block;font-size:11.5px;color:var(--sub)}
+.toc{position:sticky;z-index:12;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;background:var(--bg);
+margin:0 -16px 12px;padding:8px 16px;border-bottom:1px solid var(--line)}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-size:13px;color:var(--sub);text-decoration:none;background:var(--card);border:1px solid var(--line);
+border-radius:999px;padding:4px 12px;white-space:nowrap}
+.toc a.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+h2[id]{scroll-margin-top:120px}
+.row .rk.top{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;
+background:var(--accent);color:var(--bg);font-size:13px}
+.mk .kpis{grid-template-columns:repeat(6,minmax(0,1fr))}
+.kpi .v{font-size:19px}
+@media (max-width:720px){
+ .zk-sec{padding:2px 14px 12px;border-radius:12px}
+ .zk-keys{grid-template-columns:1fr 1fr;row-gap:12px}
+ .zk-keys>div:nth-child(3){border-left:0;padding-left:0}
+ .zk-keys b{font-size:21px}
+ .mk .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .mk .kpi{padding:8px 10px}.mk .kpi .v{font-size:16px}.mk .kpi .k{font-size:11px;line-height:1.4}
+}
+
+/* トップの独自AI運用（2026-12-04 ユーザー「囲いちゃんと作って色変えたりして」） */
+.aitop{background:linear-gradient(135deg,#0e3b33 0%,#12493f 55%,#0b2f2a 100%);color:#eaf6f2;border-radius:18px;
+padding:20px 20px 18px;margin:6px 0 22px;border:1px solid #1f6b5c;box-shadow:0 6px 22px rgba(8,40,34,.25)}
+.aitop .ai-h{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.aitop .ai-tag{display:inline-block;background:#ffd166;color:#1d1a0f;font-weight:800;font-size:15px;padding:4px 12px;border-radius:999px}
+.aitop .ai-d{font-size:13px;color:#b8d9cf}
+.aitop .ai-lead{margin:10px 0 14px;color:#dcefe9}
+.aitop .ai-g{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.aitop .ai-c{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#fff;background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px}
+.aitop a.ai-c:hover{background:rgba(255,255,255,.14)}
+.aitop .ai-c.main{background:rgba(255,209,102,.14);border-color:#ffd166}
+.aitop .ai-c.bench{background:transparent;border-style:dashed}
+.aitop .ai-c .k{font-size:13px;color:#c5e2d9}
+.aitop .ai-c b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.aitop .ai-c.main b{font-size:26px}
+.aitop .ai-c .r{font-weight:700;font-variant-numeric:tabular-nums}
+.aitop .ai-c .r.up{color:#6ee7a8}.aitop .ai-c .r.dn{color:#ff9b8f}
+.aitop .ai-btn{display:inline-block;margin-top:14px;background:#ffd166;color:#1d1a0f;font-weight:800;text-decoration:none;
+padding:9px 16px;border-radius:999px;font-size:14px}
+.aitop .ai-btn:hover{opacity:.9}
+@media (max-width:720px){.aitop{padding:16px 14px}.aitop .ai-g{grid-template-columns:1fr 1fr}.aitop .ai-c.bench{grid-column:1/-1}.aitop .ai-c b{font-size:19px}.aitop .ai-c.main b{font-size:22px}}
+
+/* 2026-12-04 ユーザー「サイトの色とかもじとかみえずらい」：小さい文字を大きく、薄い灰色を濃く */
+:root{--sub:#4a5260;--bandsub:#c3cddd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sub:#b0b9c7;--bandsub:#c3cddd}}
+:root[data-theme="dark"]{--sub:#b0b9c7}
+body{font-size:16px;line-height:1.75}
+.asof,.fc-ak,.fc-d,.fc-g .k,.gb .k,.kd,.mk .kpi .k,.mk-bench,.rk .mv,.row .nm .chip,.row .rv small,.rp-n,.rx span,.spk .k,.tabbar a,.tk,.vd-card small,.zk-f button small,.zk-nums small,.zk-rel small,.zk-src .k,.zk-st,.zk-v small,svg.lc text,svg.lc text.evn,td.name .chip{font-size:12.5px!important}
+.chartbox .cs,.chartbox .lg button,.chartbox .tip,.chartbox ol.evl,.chip,.eyebrow,.fc-cf,.fc-m,.fc-n,.hero-leg,.hero-today span,.hint,.hr .hk,.kpi .k,.mk .tell span,.mk-l,.row .nm .s,.rp-k,.rp-q,.stat .k,.stat .s,.trow .s,.wkb-k,.zk-big .bb-n,.zk-keys .k,.zk-keys small,.zk-money .k,.zk-no,.zk-nums .k,.zk-rel .r,.zk-rel a.cp,.zk-rel em,footer,td .sub,th{font-size:13.5px!important}
+.bb-r,.fc-as,.fc-c,.fc-cf b,.fc-more,.fc-res,.filters button,.gb,.grade,.he,.hero-go a,.hero-today,.hg-r,.hg-t,.hr,.hub span,.meth .rule,.mini,.mk .kinds .kd,.mk .kinds p,.mk .pts .q,.mk-legend,.note,.row .body p,.row .rk.top,.rp-more,.steps b,.tabs button,.toc a,.vd-card a,.wkb-s,.zk-cnt,.zk-crumb,.zk-one,.zk-pager,.zk-share,.zk-term,details.intro summary,header.site .tag{font-size:14.5px!important}
+[style*="font-size:12px"]{font-size:13.5px!important}[style*="font-size:13px"]{font-size:14.5px!important}[style*="font-size:11px"]{font-size:12.5px!important}
+svg text{font-size:max(12px,1em)}
+
+:root[data-theme="dark"]{--bg:#07090c;--card:#0c1016;--ink:#e8e8e8;--sub:#8f98a8;--line:#262c36;--accent:#ffb000;
+--pos:#3ddc84;--neg:#ff5c5c;--chip:#141a22;--band:#07090c;--band2:#0c1016;--bandink:#ffb000;--bandsub:#9aa3b2;
+--gS:#ffb000;--gA:#3ddc84;--gB:#8f98a8;--gC:#ffb86b;--gD:#ff5c5c}
+body{background:var(--bg)}
+header.site{background:#ffb000;border-bottom:0}
+header.site .logo,header.site .logo:hover{color:#000;font-family:ui-monospace,Consolas,"Noto Sans JP",monospace;letter-spacing:.06em}
+header.site .tag{color:#3b2c00}
+header.site nav a{color:#3b2c00}header.site nav a.on,header.site nav a:hover{color:#000;border-bottom-color:#000}
+h1,h2,h3,.eyebrow,.stat .v,.v,.rv,.rk,th{font-family:ui-monospace,"SFMono-Regular",Consolas,"Noto Sans JP",monospace}
+h1{color:#ffb000;letter-spacing:.02em}h2,h3{color:#ffb000}
+a{color:#ffd27a}
+.band{background:linear-gradient(180deg,#07090c,#0c1016);border-bottom:1px solid var(--line)}
+nav.tabbar{background:#0c1016;border-top:1px solid var(--line)}
+nav.tabbar a.on{color:#ffb000}
+footer p{color:var(--sub)}
+/* トップの独自AI運用の枠もターミナル風に（2026-12-10 ユーザー「aiも」） */
+.aitop{background:#0b0e13!important;border:1px solid #2a2f38!important;border-radius:6px!important;color:#e8e8e8;
+font-family:ui-monospace,"SFMono-Regular",Consolas,"Noto Sans JP",monospace}
+.aitop .ai-tag{background:#ffb000;color:#000;border-radius:3px;letter-spacing:.04em}
+.aitop .ai-d{color:#8f98a8}.aitop .ai-lead{color:#c9ced8}
+.aitop .ai-c{background:#11161d!important;border:1px solid #262c36!important;border-radius:4px!important}
+.aitop a.ai-c:hover{background:#18202a!important;border-color:#ffb000!important}
+.aitop .ai-c.main{background:#1a1505!important;border-color:#ffb000!important}
+.aitop .ai-c.bench{background:transparent!important;border-style:dashed!important}
+.aitop .ai-c .k{color:#ffb000}
+.aitop .ai-c .r.up{color:#3ddc84}.aitop .ai-c .r.dn{color:#ff5c5c}
+.aitop .ai-btn{background:#ffb000;color:#000;border-radius:3px}
+</style></head>
+<body><div class="wrap">
+<header class="site"><a class="logo" href="index.html">投資手法図鑑</a>
+<span class="tag">日本株の投資手法を仮想資金で毎日検証。勝ちも負けも全部記録</span><nav><a href="ai.html">独自AI運用</a><a href="index.html">今日の順位</a><a href="zukan.html">図鑑</a><a href="market.html" class=on>週刊レポート</a><a href="about.html">ルールと記録</a></nav></header>
+<div class='mk'><h1>週刊レポート <span class='mk-d'>2026年12月11日までの相場</span></h1><p class='lead'>週に1回、その週の最後の大引け後に作る相場分析です。数字は手元のデータと検証の記録から計算したもので、「このデータの読み方」と「いまの相場のポイント」は、その数字の読み方を言葉にしたものです。これからの値動きの予想や、売買のすすめではありません。</p><section class='card pts'><h2>いまの相場のポイント</h2><div class='pt'><span class='q'>1. いまはどんな相場？</span><b class='a'>下向きで、値動きの荒い相場</b><p>日経平均はこの1か月で<b class='neg'>-6.0%</b>、直近1年の高値から<b class='neg'>-21.0%</b>の位置です。日々の値動きは、ふだんの<b>約1.6倍</b>の大きさです。この状態が25営業日つづいています。</p></div><div class='pt'><span class='q'>2. 下げているのは全体？一部？</span><b class='a'>多くの銘柄が下げている。業種で明暗が分かれている</b><p>日経225の銘柄のうち、25日移動平均より上にあるのは<b>36%</b>です。この1か月で「情報通信」は<b class='pos'>+4.7%</b>、「金融」は<b class='neg'>-7.6%</b>でした。業種で見ると、上げたのは情報通信・ガス、下げたのは非鉄・金属・銀行などです。</p></div><div class='pt'><span class='q'>3. 手法にとってはどうだった？</span><b class='a'>日経225をそのまま持つのに勝つのが難しい相場だった</b><p>過去10年で、いまと同じ型だった489日を調べると、日経225を上回ったスイング手法は<b>169手法中30手法</b>でした。成績がよかったのは<a href='m180.html'>3年でいちばん上がった5社を毎月持つ</a>、<a href='m83.html'>6か月でいちばん上がった5社を毎月持つ</a>、<a href='m140.html'>1年でいちばん上がった5社（直近1か月を除く）を毎月持つ</a>、よくなかったのは<a href='m143.html'>上昇中の株が3日続けて下げたら買う</a>、<a href='m157.html'>前日から計算した目安（R1）を超えたら買う</a>、<a href='m142.html'>RCIが-80から上向いたら買う</a>です。デイトレでは、直近60日でプラスだったのは空売りの9手法のうち4手法、買いの21手法のうち6手法でした。</p></div><p class='note'>過去に同じような相場だったときの数字で、これからも同じになるとは限りません。手法についての記録で、銘柄の売買をすすめるものではありません。下の「くわしい数字」に、もとになった数字をすべて載せています。</p></section><h2 class='mk-more'>くわしい数字</h2><section class='card'><h2>日経平均</h2><p class='tell'><span>このデータの読み方</span>1年で見ると上げていますが、ここ1週間〜3か月は下げています。上げてきた相場が、いったん大きく下げている途中です。</p><div class='kpis'><div class='kpi'><div class='k'>1日</div><div class='v neg'>-3.0%</div></div><div class='kpi'><div class='k'>1週間</div><div class='v neg'>-6.5%</div></div><div class='kpi'><div class='k'>1か月</div><div class='v neg'>-6.0%</div></div><div class='kpi'><div class='k'>3か月</div><div class='v neg'>-12.7%</div></div><div class='kpi'><div class='k'>年初から</div><div class='v pos'>+14.7%</div></div><div class='kpi'><div class='k'>1年</div><div class='v pos'>+16.6%</div></div></div><div class='kpis'><div class='kpi'><div class='k'>25日移動平均から</div><div class='v neg'>-3.1%</div></div><div class='kpi'><div class='k'>75日移動平均から</div><div class='v neg'>-9.0%</div></div><div class='kpi'><div class='k'>200日移動平均から</div><div class='v neg'>-7.7%</div></div><div class='kpi'><div class='k'>直近1年の高値から</div><div class='v neg'>-21.0%</div></div><div class='kpi'><div class='k'>200日移動平均の向き（1か月）</div><div class='v pos'>+0.89%</div></div></div><p class='tell'><span>このデータの読み方</span>株価は25日・75日・200日のどの移動平均よりも下にあります。短い目で見ても長い目で見ても、最近の平均より安い位置です。</p><div class="chartbox"><div class="ct">日経平均と移動平均（直近1年）</div><div class="cs">1年前の終値からの増減。移動平均＝その日までの○日の終値の平均。触るとその日の値が出ます</div><div class="plot"><div class="tip" hidden></div></div><div class="lg"></div><script type="application/json">{"title": "日経平均と移動平均（直近1年）", "dates": ["2025/11/27", "2025/11/28", "2025/12/01", "2025/12/02", "2025/12/03", "2025/12/04", "2025/12/05", "2025/12/08", "2025/12/09", "2025/12/10", "2025/12/11", "2025/12/12", "2025/12/15", "2025/12/16", "2025/12/17", "2025/12/18", "2025/12/19", "2025/12/22", "2025/12/23", "2025/12/24", "2025/12/25", "2025/12/26", "2025/12/29", "2025/12/30", "2026/01/05", "2026/01/06", "2026/01/07", "2026/01/08", "2026/01/09", "2026/01/13", "2026/01/14", "2026/01/15", "2026/01/16", "2026/01/19", "2026/01/20", "2026/01/21", "2026/01/22", "2026/01/23", "2026/01/26", "2026/01/27", "2026/01/28", "2026/01/29", "2026/01/30", "2026/02/02", "2026/02/03", "2026/02/04", "2026/02/05", "2026/02/06", "2026/02/09", "2026/02/10", "2026/02/12", "2026/02/13", "2026/02/16", "2026/02/17", "2026/02/18", "2026/02/19", "2026/02/20", "2026/02/24", "2026/02/25", "2026/02/26", "2026/02/27", "2026/03/02", "2026/03/03", "2026/03/04", "2026/03/05", "2026/03/06", "2026/03/09", "2026/03/10", "2026/03/11", "2026/03/12", "2026/03/13", "2026/03/16", "2026/03/17", "2026/03/18", "2026/03/19", "2026/03/23", "2026/03/24", "2026/03/25", "2026/03/26", "2026/03/27", "2026/03/30", "2026/03/31", "2026/04/01", "2026/04/02", "2026/04/03", "2026/04/06", "2026/04/07", "2026/04/08", "2026/04/09", "2026/04/10", "2026/04/13", "2026/04/14", "2026/04/15", "2026/04/16", "2026/04/17", "2026/04/20", "2026/04/21", "2026/04/22", "2026/04/23", "2026/04/24", "2026/04/27", "2026/04/28", "2026/04/30", "2026/05/01", "2026/05/07", "2026/05/08", "2026/05/11", "2026/05/12", "2026/05/13", "2026/05/14", "2026/05/15", "2026/05/18", "2026/05/19", "2026/05/20", "2026/05/21", "2026/05/22", "2026/05/25", "2026/05/26", "2026/05/27", "2026/05/28", "2026/05/29", "2026/06/01", "2026/06/02", "2026/06/03", "2026/06/04", "2026/06/05", "2026/06/08", "2026/06/09", "2026/06/10", "2026/06/11", "2026/06/12", "2026/06/15", "2026/06/16", "2026/06/17", "2026/06/18", "2026/06/19", "2026/06/22", "2026/06/23", "2026/06/24", "2026/06/25", "2026/06/26", "2026/06/29", "2026/06/30", "2026/07/01", "2026/07/02", "2026/07/03", "2026/07/06", "2026/07/07", "2026/07/08", "2026/07/09", "2026/07/10", "2026/07/13", "2026/07/14", "2026/07/15", "2026/07/16", "2026/07/17", "2026/07/21", "2026/07/22", "2026/07/23", "2026/07/24", "2026/07/27", "2026/07/28", "2026/07/29", "2026/07/30", "2026/07/31", "2026/08/03", "2026/08/04", "2026/08/05", "2026/08/06", "2026/08/07", "2026/08/10", "2026/08/12", "2026/08/13", "2026/08/14", "2026/08/17", "2026/08/18", "2026/08/19", "2026/08/20", "2026/08/21", "2026/08/24", "2026/08/25", "2026/08/26", "2026/08/27", "2026/08/28", "2026/08/31", "2026/09/01", "2026/09/02", "2026/09/03", "2026/09/04", "2026/09/07", "2026/09/08", "2026/09/09", "2026/09/10", "2026/09/11", "2026/09/14", "2026/09/15", "2026/09/16", "2026/09/17", "2026/09/18", "2026/09/24", "2026/09/25", "2026/09/28", "2026/09/29", "2026/09/30", "2026/10/01", "2026/10/02", "2026/10/07", "2026/10/08", "2026/10/09", "2026/10/13", "2026/10/14", "2026/10/15", "2026/10/16", "2026/10/19", "2026/10/20", "2026/10/21", "2026/10/22", "2026/10/23", "2026/10/26", "2026/10/27", "2026/10/28", "2026/10/29", "2026/10/30", "2026/11/02", "2026/11/04", "2026/11/05", "2026/11/06", "2026/11/09", "2026/11/10", "2026/11/11", "2026/11/12", "2026/11/13", "2026/11/16", "2026/11/17", "2026/11/18", "2026/11/19", "2026/11/20", "2026/11/24", "2026/11/25", "2026/11/26", "2026/11/27", "2026/11/30", "2026/12/01", "2026/12/02", "2026/12/03", "2026/12/04", "2026/12/07", "2026/12/08", "2026/12/09", "2026/12/11"], "xl": ["11/27", "11/28", "12/1", "12/2", "12/3", "12/4", "12/5", "12/8", "12/9", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22", "12/23", "12/24", "12/25", "12/26", "12/29", "12/30", "1/5", "1/6", "1/7", "1/8", "1/9", "1/13", "1/14", "1/15", "1/16", "1/19", "1/20", "1/21", "1/22", "1/23", "1/26", "1/27", "1/28", "1/29", "1/30", "2/2", "2/3", "2/4", "2/5", "2/6", "2/9", "2/10", "2/12", "2/13", "2/16", "2/17", "2/18", "2/19", "2/20", "2/24", "2/25", "2/26", "2/27", "3/2", "3/3", "3/4", "3/5", "3/6", "3/9", "3/10", "3/11", "3/12", "3/13", "3/16", "3/17", "3/18", "3/19", "3/23", "3/24", "3/25", "3/26", "3/27", "3/30", "3/31", "4/1", "4/2", "4/3", "4/6", "4/7", "4/8", "4/9", "4/10", "4/13", "4/14", "4/15", "4/16", "4/17", "4/20", "4/21", "4/22", "4/23", "4/24", "4/27", "4/28", "4/30", "5/1", "5/7", "5/8", "5/11", "5/12", "5/13", "5/14", "5/15", "5/18", "5/19", "5/20", "5/21", "5/22", "5/25", "5/26", "5/27", "5/28", "5/29", "6/1", "6/2", "6/3", "6/4", "6/5", "6/8", "6/9", "6/10", "6/11", "6/12", "6/15", "6/16", "6/17", "6/18", "6/19", "6/22", "6/23", "6/24", "6/25", "6/26", "6/29", "6/30", "7/1", "7/2", "7/3", "7/6", "7/7", "7/8", "7/9", "7/10", "7/13", "7/14", "7/15", "7/16", "7/17", "7/21", "7/22", "7/23", "7/24", "7/27", "7/28", "7/29", "7/30", "7/31", "8/3", "8/4", "8/5", "8/6", "8/7", "8/10", "8/12", "8/13", "8/14", "8/17", "8/18", "8/19", "8/20", "8/21", "8/24", "8/25", "8/26", "8/27", "8/28", "8/31", "9/1", "9/2", "9/3", "9/4", "9/7", "9/8", "9/9", "9/10", "9/11", "9/14", "9/15", "9/16", "9/17", "9/18", "9/24", "9/25", "9/28", "9/29", "9/30", "10/1", "10/2", "10/7", "10/8", "10/9", "10/13", "10/14", "10/15", "10/16", "10/19", "10/20", "10/21", "10/22", "10/23", "10/26", "10/27", "10/28", "10/29", "10/30", "11/2", "11/4", "11/5", "11/6", "11/9", "11/10", "11/11", "11/12", "11/13", "11/16", "11/17", "11/18", "11/19", "11/20", "11/24", "11/25", "11/26", "11/27", "11/30", "12/1", "12/2", "12/3", "12/4", "12/7", "12/8", "12/9", "12/11"], "series": [{"name": "75日移動平均", "v": [-7.75, -7.49, -7.26, -7.06, -6.86, -6.65, -6.43, -6.23, -6.04, -5.84, -5.64, -5.42, -5.21, -5.02, -4.82, -4.64, -4.46, -4.25, -4.02, -3.8, -3.57, -3.35, -3.14, -2.95, -2.72, -2.48, -2.27, -2.09, -1.9, -1.65, -1.4, -1.15, -0.92, -0.7, -0.49, -0.29, -0.06, 0.18, 0.41, 0.63, 0.83, 0.98, 1.12, 1.25, 1.42, 1.59, 1.78, 1.96, 2.17, 2.44, 2.67, 2.87, 3.08, 3.29, 3.47, 3.66, 3.81, 3.97, 4.14, 4.33, 4.56, 4.76, 4.92, 5.01, 5.13, 5.25, 5.29, 5.39, 5.52, 5.67, 5.81, 5.91, 6.05, 6.22, 6.33, 6.37, 6.42, 6.54, 6.66, 6.75, 6.79, 6.82, 6.91, 6.97, 7.05, 7.15, 7.23, 7.41, 7.59, 7.8, 8.01, 8.25, 8.47, 8.73, 8.96, 9.2, 9.44, 9.69, 9.94, 10.16, 10.38, 10.61, 10.83, 11.05, 11.31, 11.54, 11.78, 12.02, 12.29, 12.56, 12.8, 13.01, 13.2, 13.4, 13.63, 13.91, 14.24, 14.56, 14.91, 15.18, 15.51, 15.87, 16.21, 16.55, 16.82, 17.07, 17.27, 17.51, 17.73, 17.93, 18.17, 18.52, 18.85, 19.17, 19.51, 19.86, 20.26, 20.63, 21.05, 21.52, 21.89, 22.35, 22.79, 23.22, 23.62, 24.06, 24.5, 24.89, 25.2, 25.58, 26.03, 26.42, 26.79, 27.18, 27.54, 27.86, 28.24, 28.55, 28.91, 29.19, 29.49, 29.71, 29.83, 29.97, 30.15, 30.32, 30.47, 30.66, 30.81, 30.98, 31.18, 31.38, 31.59, 31.83, 32.07, 32.23, 32.36, 32.53, 32.68, 32.73, 32.8, 32.88, 32.95, 33.02, 33.1, 33.2, 33.27, 33.35, 33.47, 33.58, 33.61, 33.58, 33.57, 33.52, 33.48, 33.39, 33.29, 33.2, 33.1, 33.03, 33.0, 33.03, 33.03, 33.09, 33.2, 33.25, 33.26, 33.25, 33.21, 33.12, 33.01, 32.79, 32.66, 32.54, 32.31, 32.18, 32.0, 31.79, 31.56, 31.4, 31.24, 31.09, 30.95, 30.85, 30.71, 30.52, 30.28, 30.05, 29.84, 29.7, 29.61, 29.49, 29.33, 29.15, 29.01, 28.88, 28.73, 28.66, 28.55, 28.37, 28.25, 28.16, 28.01, 27.89, 27.79, 27.62, 27.41, 27.2, 26.97, 26.67], "b": false, "c": "var(--s3)"}, {"name": "200日移動平均", "v": [-18.06, -17.94, -17.84, -17.73, -17.63, -17.5, -17.39, -17.27, -17.16, -17.05, -16.94, -16.82, -16.71, -16.61, -16.5, -16.39, -16.28, -16.16, -16.03, -15.9, -15.77, -15.64, -15.52, -15.38, -15.23, -15.08, -14.93, -14.78, -14.64, -14.47, -14.31, -14.15, -13.98, -13.82, -13.67, -13.53, -13.37, -13.2, -13.03, -12.86, -12.69, -12.5, -12.31, -12.1, -11.89, -11.67, -11.48, -11.27, -11.05, -10.82, -10.59, -10.36, -10.15, -9.93, -9.7, -9.48, -9.26, -9.05, -8.83, -8.6, -8.38, -8.17, -7.98, -7.81, -7.64, -7.46, -7.32, -7.16, -6.99, -6.83, -6.67, -6.51, -6.35, -6.17, -6.01, -5.88, -5.73, -5.58, -5.43, -5.28, -5.13, -5.0, -4.84, -4.69, -4.53, -4.38, -4.23, -4.05, -3.87, -3.68, -3.49, -3.3, -3.11, -2.89, -2.69, -2.49, -2.28, -2.07, -1.88, -1.68, -1.48, -1.28, -1.09, -0.89, -0.66, -0.42, -0.18, 0.05, 0.3, 0.54, 0.76, 0.98, 1.2, 1.41, 1.63, 1.88, 2.12, 2.36, 2.61, 2.85, 3.11, 3.38, 3.65, 3.93, 4.21, 4.48, 4.72, 4.97, 5.2, 5.43, 5.66, 5.94, 6.2, 6.47, 6.76, 7.05, 7.36, 7.64, 7.91, 8.22, 8.5, 8.77, 9.05, 9.34, 9.62, 9.9, 10.18, 10.44, 10.68, 10.92, 11.17, 11.4, 11.63, 11.87, 12.09, 12.28, 12.5, 12.7, 12.91, 13.1, 13.3, 13.47, 13.63, 13.8, 13.99, 14.17, 14.33, 14.51, 14.68, 14.85, 15.04, 15.25, 15.45, 15.65, 15.87, 16.05, 16.2, 16.37, 16.54, 16.69, 16.85, 16.99, 17.14, 17.28, 17.42, 17.58, 17.71, 17.85, 17.99, 18.14, 18.28, 18.41, 18.56, 18.69, 18.84, 18.99, 19.13, 19.28, 19.44, 19.6, 19.76, 19.92, 20.08, 20.26, 20.45, 20.62, 20.82, 21.01, 21.19, 21.37, 21.55, 21.69, 21.84, 22.0, 22.15, 22.3, 22.44, 22.57, 22.69, 22.82, 22.96, 23.1, 23.23, 23.35, 23.46, 23.55, 23.61, 23.68, 23.77, 23.85, 23.92, 23.99, 24.05, 24.1, 24.16, 24.23, 24.26, 24.31, 24.35, 24.4, 24.45, 24.52, 24.59, 24.67, 24.74, 24.8, 24.86, 24.92, 24.95, 24.95], "b": false, "c": "var(--s4)"}, {"name": "25日移動平均", "v": [0.14, 0.21, 0.22, 0.27, 0.22, 0.28, 0.21, 0.15, 0.01, -0.07, -0.08, -0.07, -0.09, -0.21, -0.31, -0.47, -0.61, -0.62, -0.61, -0.49, -0.35, -0.28, -0.13, 0.01, 0.2, 0.39, 0.53, 0.67, 0.89, 1.19, 1.46, 1.76, 2.03, 2.27, 2.47, 2.69, 2.92, 3.21, 3.5, 3.8, 4.14, 4.46, 4.7, 4.88, 5.24, 5.56, 5.82, 6.13, 6.6, 7.07, 7.48, 7.88, 8.34, 8.71, 9.0, 9.24, 9.46, 9.73, 10.13, 10.6, 11.08, 11.43, 11.62, 11.73, 11.89, 12.08, 12.03, 12.1, 12.28, 12.26, 12.21, 12.19, 12.15, 12.06, 11.72, 11.23, 10.86, 10.61, 10.37, 10.07, 9.66, 9.23, 8.97, 8.52, 8.09, 7.69, 7.36, 7.4, 7.56, 7.72, 7.82, 8.26, 8.61, 9.02, 9.38, 9.82, 10.3, 10.81, 11.15, 11.68, 12.44, 13.08, 13.55, 14.05, 14.85, 15.72, 16.64, 17.36, 18.22, 18.99, 19.64, 20.23, 20.58, 20.91, 21.29, 21.83, 22.44, 22.98, 23.42, 23.91, 24.5, 25.11, 25.69, 26.44, 27.07, 27.55, 27.89, 28.38, 28.77, 28.87, 29.14, 29.7, 30.23, 30.77, 31.44, 32.24, 33.18, 33.93, 34.67, 35.53, 36.02, 36.37, 36.79, 37.22, 37.56, 37.85, 38.08, 38.17, 38.02, 38.0, 38.11, 38.3, 38.43, 38.73, 38.88, 38.72, 38.4, 38.07, 37.73, 37.15, 36.58, 35.71, 34.98, 34.33, 33.63, 33.11, 32.6, 32.22, 31.78, 31.47, 31.17, 30.94, 30.91, 31.03, 31.13, 31.03, 30.89, 30.77, 30.55, 30.45, 30.54, 30.55, 30.56, 30.56, 30.69, 30.78, 30.93, 31.15, 31.4, 31.56, 31.69, 31.79, 31.71, 31.57, 31.41, 31.14, 30.86, 30.53, 30.24, 29.95, 29.87, 29.91, 29.88, 29.98, 30.28, 30.5, 30.84, 31.11, 31.36, 31.51, 31.67, 31.74, 31.86, 31.89, 31.74, 31.73, 31.6, 31.43, 31.33, 31.33, 31.39, 31.48, 31.42, 31.29, 31.06, 30.66, 30.05, 29.51, 29.0, 28.39, 27.79, 27.08, 26.33, 25.53, 24.83, 24.17, 23.52, 22.98, 22.35, 21.82, 21.34, 21.09, 20.9, 20.78, 20.64, 20.31, 19.91, 19.66, 19.36, 18.99], "b": false, "c": "var(--s2)"}, {"name": "日経平均（1321）", "v": [0.0, 0.17, -1.61, -1.69, -0.52, 1.71, 0.69, 0.83, 1.02, 0.86, 0.04, 1.44, 0.08, -1.38, -1.19, -2.15, -1.25, 0.44, 0.52, 0.4, 0.52, 1.13, 0.71, 0.56, 3.57, 4.79, 3.69, 2.06, 3.67, 6.94, 8.57, 8.07, 7.75, 7.03, 5.84, 5.32, 7.19, 7.55, 5.67, 6.36, 6.48, 6.55, 6.46, 5.23, 9.26, 8.46, 7.71, 8.38, 12.51, 15.09, 15.15, 13.78, 13.57, 12.8, 14.15, 14.76, 13.55, 14.43, 17.05, 17.43, 17.47, 15.88, 12.34, 8.36, 10.4, 11.15, 5.32, 8.3, 9.65, 8.76, 7.34, 7.17, 7.25, 10.42, 6.52, 2.88, 4.46, 7.36, 6.96, 6.63, 4.38, 2.79, 8.09, 5.59, 6.84, 7.44, 7.53, 13.32, 12.44, 14.4, 13.7, 16.24, 16.97, 19.91, 17.93, 18.26, 19.3, 19.78, 18.91, 19.91, 21.85, 20.41, 19.14, 19.6, 26.62, 26.08, 25.64, 26.06, 27.23, 26.1, 23.54, 22.51, 21.99, 20.55, 24.02, 27.25, 31.33, 30.62, 30.92, 30.0, 33.21, 34.58, 34.21, 37.57, 35.63, 33.96, 28.83, 31.46, 29.29, 29.18, 32.79, 39.57, 39.48, 40.67, 42.96, 43.44, 46.01, 40.59, 39.27, 45.55, 39.46, 39.92, 41.28, 41.65, 38.38, 40.57, 40.27, 36.58, 33.85, 35.08, 36.69, 33.6, 34.63, 36.73, 33.06, 28.69, 31.56, 31.29, 32.04, 28.54, 29.31, 24.1, 22.39, 23.16, 27.93, 26.56, 27.02, 31.75, 30.67, 30.62, 33.23, 34.42, 35.94, 36.65, 37.65, 34.11, 30.08, 31.75, 31.33, 30.35, 31.12, 31.79, 31.48, 31.96, 31.9, 31.62, 27.85, 27.77, 29.41, 32.04, 29.75, 29.44, 29.73, 27.33, 26.58, 26.54, 27.2, 27.71, 29.52, 30.42, 32.1, 31.1, 30.89, 33.81, 38.02, 36.54, 40.25, 38.29, 38.11, 35.71, 35.77, 29.37, 30.91, 30.04, 28.43, 29.43, 26.27, 25.52, 24.62, 26.75, 28.12, 29.21, 26.41, 26.27, 24.58, 22.06, 15.8, 17.43, 21.05, 22.7, 21.78, 22.31, 19.64, 18.07, 18.32, 19.1, 13.28, 17.28, 14.36, 15.11, 17.49, 20.07, 20.76, 21.49, 23.31, 19.91, 19.18, 20.12, 18.84, 15.3], "b": false, "c": "var(--s1)"}], "mode": "pct", "ev": [], "base": null, "duel": false}</script></div><p class='tell'><span>このデータの読み方</span>いまの値動きは、ふだんの約1.6倍の大きさです。ただ、直近3年でいちばん荒かった2024年8月（62%）ほどではありません。</p><div class="chartbox"><div class="ct">日々の値動きの大きさ（直近3年）</div><div class="cs">直近20日の騰落のばらつきを年率に直したもの。点線はふだん（その日までの過去3年の中央値）</div><div class="plot"><div class="tip" hidden></div></div><div class="lg"></div><script type="application/json">{"title": "日々の値動きの大きさ（直近3年）", "dates": ["2023/11/08", "2023/11/09", "2023/11/10", "2023/11/13", "2023/11/14", "2023/11/15", "2023/11/16", "2023/11/17", "2023/11/20", "2023/11/21", "2023/11/22", "2023/11/24", "2023/11/27", "2023/11/28", "2023/11/29", "2023/11/30", "2023/12/01", "2023/12/04", "2023/12/05", "2023/12/06", "2023/12/07", "2023/12/08", "2023/12/11", "2023/12/12", "2023/12/13", "2023/12/14", "2023/12/15", "2023/12/18", "2023/12/19", "2023/12/20", "2023/12/21", "2023/12/22", "2023/12/25", "2023/12/26", "2023/12/27", "2023/12/28", "2023/12/29", "2024/01/04", "2024/01/05", "2024/01/09", "2024/01/10", "2024/01/11", "2024/01/12", "2024/01/15", "2024/01/16", "2024/01/17", "2024/01/18", "2024/01/19", "2024/01/22", "2024/01/23", "2024/01/24", "2024/01/25", "2024/01/26", "2024/01/29", "2024/01/30", "2024/01/31", "2024/02/01", "2024/02/02", "2024/02/05", "2024/02/06", "2024/02/07", "2024/02/08", "2024/02/09", "2024/02/13", "2024/02/14", "2024/02/15", "2024/02/16", "2024/02/19", "2024/02/20", "2024/02/21", "2024/02/22", "2024/02/26", "2024/02/27", "2024/02/28", "2024/02/29", "2024/03/01", "2024/03/04", "2024/03/05", "2024/03/06", "2024/03/07", "2024/03/08", "2024/03/11", "2024/03/12", "2024/03/13", "2024/03/14", "2024/03/15", "2024/03/18", "2024/03/19", "2024/03/21", "2024/03/22", "2024/03/25", "2024/03/26", "2024/03/27", "2024/03/28", "2024/03/29", "2024/04/01", "2024/04/02", "2024/04/03", "2024/04/04", "2024/04/05", "2024/04/08", "2024/04/09", "2024/04/10", "2024/04/11", "2024/04/12", "2024/04/15", "2024/04/16", "2024/04/17", "2024/04/18", "2024/04/19", "2024/04/22", "2024/04/23", "2024/04/24", "2024/04/25", "2024/04/26", "2024/04/30", "2024/05/01", "2024/05/02", "2024/05/07", "2024/05/08", "2024/05/09", "2024/05/10", "2024/05/13", "2024/05/14", "2024/05/15", "2024/05/16", "2024/05/17", "2024/05/20", "2024/05/21", "2024/05/22", "2024/05/23", "2024/05/24", "2024/05/27", "2024/05/28", "2024/05/29", "2024/05/30", "2024/05/31", "2024/06/03", "2024/06/04", "2024/06/05", "2024/06/06", "2024/06/07", "2024/06/10", "2024/06/11", "2024/06/12", "2024/06/13", "2024/06/14", "2024/06/17", "2024/06/18", "2024/06/19", "2024/06/20", "2024/06/21", "2024/06/24", "2024/06/25", "2024/06/26", "2024/06/27", "2024/06/28", "2024/07/01", "2024/07/02", "2024/07/03", "2024/07/04", "2024/07/05", "2024/07/08", "2024/07/09", "2024/07/10", "2024/07/11", "2024/07/12", "2024/07/16", "2024/07/17", "2024/07/18", "2024/07/19", "2024/07/22", "2024/07/23", "2024/07/24", "2024/07/25", "2024/07/26", "2024/07/29", "2024/07/30", "2024/07/31", "2024/08/01", "2024/08/02", "2024/08/05", "2024/08/06", "2024/08/07", "2024/08/08", "2024/08/09", "2024/08/13", "2024/08/14", "2024/08/15", "2024/08/16", "2024/08/19", "2024/08/20", "2024/08/21", "2024/08/22", "2024/08/23", "2024/08/26", "2024/08/27", "2024/08/28", "2024/08/29", "2024/08/30", "2024/09/02", "2024/09/03", "2024/09/04", "2024/09/05", "2024/09/06", "2024/09/09", "2024/09/10", "2024/09/11", "2024/09/12", "2024/09/13", "2024/09/17", "2024/09/18", "2024/09/19", "2024/09/20", "2024/09/24", "2024/09/25", "2024/09/26", "2024/09/27", "2024/09/30", "2024/10/01", "2024/10/02", "2024/10/03", "2024/10/04", "2024/10/07", "2024/10/08", "2024/10/09", "2024/10/10", "2024/10/11", "2024/10/15", "2024/10/16", "2024/10/17", "2024/10/18", "2024/10/21", "2024/10/22", "2024/10/23", "2024/10/24", "2024/10/25", "2024/10/28", "2024/10/29", "2024/10/30", "2024/10/31", "2024/11/01", "2024/11/05", "2024/11/06", "2024/11/07", "2024/11/08", "2024/11/11", "2024/11/12", "2024/11/13", "2024/11/14", "2024/11/15", "2024/11/18", "2024/11/19", "2024/11/20", "2024/11/21", "2024/11/22", "2024/11/25", "2024/11/26", "2024/11/27", "2024/11/28", "2024/11/29", "2024/12/02", "2024/12/03", "2024/12/04", "2024/12/05", "2024/12/06", "2024/12/09", "2024/12/10", "2024/12/11", "2024/12/12", "2024/12/13", "2024/12/16", "2024/12/17", "2024/12/18", "2024/12/19", "2024/12/20", "2024/12/23", "2024/12/24", "2024/12/25", "2024/12/26", "2024/12/27", "2024/12/30", "2025/01/06", "2025/01/07", "2025/01/08", "2025/01/09", "2025/01/10", "2025/01/14", "2025/01/15", "2025/01/16", "2025/01/17", "2025/01/20", "2025/01/21", "2025/01/22", "2025/01/23", "2025/01/24", "2025/01/27", "2025/01/28", "2025/01/29", "2025/01/30", "2025/01/31", "2025/02/03", "2025/02/04", "2025/02/05", "2025/02/06", "2025/02/07", "2025/02/10", "2025/02/12", "2025/02/13", "2025/02/14", "2025/02/17", "2025/02/18", "2025/02/19", "2025/02/20", "2025/02/21", "2025/02/25", "2025/02/26", "2025/02/27", "2025/02/28", "2025/03/03", "2025/03/04", "2025/03/05", "2025/03/06", "2025/03/07", "2025/03/10", "2025/03/11", "2025/03/12", "2025/03/13", "2025/03/14", "2025/03/17", "2025/03/18", "2025/03/19", "2025/03/21", "2025/03/24", "2025/03/25", "2025/03/26", "2025/03/27", "2025/03/28", "2025/03/31", "2025/04/01", "2025/04/02", "2025/04/03", "2025/04/04", "2025/04/07", "2025/04/08", "2025/04/09", "2025/04/10", "2025/04/11", "2025/04/14", "2025/04/15", "2025/04/16", "2025/04/17", "2025/04/18", "2025/04/21", "2025/04/22", "2025/04/23", "2025/04/24", "2025/04/25", "2025/04/28", "2025/04/30", "2025/05/01", "2025/05/02", "2025/05/07", "2025/05/08", "2025/05/09", "2025/05/12", "2025/05/13", "2025/05/14", "2025/05/15", "2025/05/16", "2025/05/19", "2025/05/20", "2025/05/21", "2025/05/22", "2025/05/23", "2025/05/26", "2025/05/27", "2025/05/28", "2025/05/29", "2025/05/30", "2025/06/02", "2025/06/03", "2025/06/04", "2025/06/05", "2025/06/06", "2025/06/09", "2025/06/10", "2025/06/11", "2025/06/12", "2025/06/13", "2025/06/16", "2025/06/17", "2025/06/18", "2025/06/19", "2025/06/20", "2025/06/23", "2025/06/24", "2025/06/25", "2025/06/26", "2025/06/27", "2025/06/30", "2025/07/01", "2025/07/02", "2025/07/03", "2025/07/04", "2025/07/07", "2025/07/08", "2025/07/09", "2025/07/10", "2025/07/11", "2025/07/14", "2025/07/15", "2025/07/16", "2025/07/17", "2025/07/18", "2025/07/22", "2025/07/23", "2025/07/24", "2025/07/25", "2025/07/28", "2025/07/29", "2025/07/30", "2025/07/31", "2025/08/01", "2025/08/04", "2025/08/05", "2025/08/06", "2025/08/07", "2025/08/08", "2025/08/12", "2025/08/13", "2025/08/14", "2025/08/15", "2025/08/18", "2025/08/19", "2025/08/20", "2025/08/21", "2025/08/22", "2025/08/25", "2025/08/26", "2025/08/27", "2025/08/28", "2025/08/29", "2025/09/01", "2025/09/02", "2025/09/03", "2025/09/04", "2025/09/05", "2025/09/08", "2025/09/09", "2025/09/10", "2025/09/11", "2025/09/12", "2025/09/16", "2025/09/17", "2025/09/18", "2025/09/19", "2025/09/22", "2025/09/24", "2025/09/25", "2025/09/26", "2025/09/29", "2025/09/30", "2025/10/01", "2025/10/02", "2025/10/03", "2025/10/06", "2025/10/07", "2025/10/08", "2025/10/09", "2025/10/10", "2025/10/14", "2025/10/15", "2025/10/16", "2025/10/17", "2025/10/20", "2025/10/21", "2025/10/22", "2025/10/23", "2025/10/27", "2025/10/28", "2025/10/29", "2025/10/30", "2025/10/31", "2025/11/04", "2025/11/05", "2025/11/06", "2025/11/07", "2025/11/10", "2025/11/11", "2025/11/12", "2025/11/13", "2025/11/14", "2025/11/17", "2025/11/18", "2025/11/19", "2025/11/20", "2025/11/21", "2025/11/25", "2025/11/26", "2025/11/27", "2025/11/28", "2025/12/01", "2025/12/02", "2025/12/03", "2025/12/04", "2025/12/05", "2025/12/08", "2025/12/09", "2025/12/10", "2025/12/11", "2025/12/12", "2025/12/15", "2025/12/16", "2025/12/17", "2025/12/18", "2025/12/19", "2025/12/22", "2025/12/23", "2025/12/24", "2025/12/25", "2025/12/26", "2025/12/29", "2025/12/30", "2026/01/05", "2026/01/06", "2026/01/07", "2026/01/08", "2026/01/09", "2026/01/13", "2026/01/14", "2026/01/15", "2026/01/16", "2026/01/19", "2026/01/20", "2026/01/21", "2026/01/22", "2026/01/23", "2026/01/26", "2026/01/27", "2026/01/28", "2026/01/29", "2026/01/30", "2026/02/02", "2026/02/03", "2026/02/04", "2026/02/05", "2026/02/06", "2026/02/09", "2026/02/10", "2026/02/12", "2026/02/13", "2026/02/16", "2026/02/17", "2026/02/18", "2026/02/19", "2026/02/20", "2026/02/24", "2026/02/25", "2026/02/26", "2026/02/27", "2026/03/02", "2026/03/03", "2026/03/04", "2026/03/05", "2026/03/06", "2026/03/09", "2026/03/10", "2026/03/11", "2026/03/12", "2026/03/13", "2026/03/16", "2026/03/17", "2026/03/18", "2026/03/19", "2026/03/23", "2026/03/24", "2026/03/25", "2026/03/26", "2026/03/27", "2026/03/30", "2026/03/31", "2026/04/01", "2026/04/02", "2026/04/03", "2026/04/06", "2026/04/07", "2026/04/08", "2026/04/09", "2026/04/10", "2026/04/13", "2026/04/14", "2026/04/15", "2026/04/16", "2026/04/17", "2026/04/20", "2026/04/21", "2026/04/22", "2026/04/23", "2026/04/24", "2026/04/27", "2026/04/28", "2026/04/30", "2026/05/01", "2026/05/07", "2026/05/08", "2026/05/11", "2026/05/12", "2026/05/13", "2026/05/14", "2026/05/15", "2026/05/18", "2026/05/19", "2026/05/20", "2026/05/21", "2026/05/22", "2026/05/25", "2026/05/26", "2026/05/27", "2026/05/28", "2026/05/29", "2026/06/01", "2026/06/02", "2026/06/03", "2026/06/04", "2026/06/05", "2026/06/08", "2026/06/09", "2026/06/10", "2026/06/11", "2026/06/12", "2026/06/15", "2026/06/16", "2026/06/17", "2026/06/18", "2026/06/19", "2026/06/22", "2026/06/23", "2026/06/24", "2026/06/25", "2026/06/26", "2026/06/29", "2026/06/30", "2026/07/01", "2026/07/02", "2026/07/03", "2026/07/06", "2026/07/07", "2026/07/08", "2026/07/09", "2026/07/10", "2026/07/13", "2026/07/14", "2026/07/15", "2026/07/16", "2026/07/17", "2026/07/21", "2026/07/22", "2026/07/23", "2026/07/24", "2026/07/27", "2026/07/28", "2026/07/29", "2026/07/30", "2026/07/31", "2026/08/03", "2026/08/04", "2026/08/05", "2026/08/06", "2026/08/07", "2026/08/10", "2026/08/12", "2026/08/13", "2026/08/14", "2026/08/17", "2026/08/18", "2026/08/19", "2026/08/20", "2026/08/21", "2026/08/24", "2026/08/25", "2026/08/26", "2026/08/27", "2026/08/28", "2026/08/31", "2026/09/01", "2026/09/02", "2026/09/03", "2026/09/04", "2026/09/07", "2026/09/08", "2026/09/09", "2026/09/10", "2026/09/11", "2026/09/14", "2026/09/15", "2026/09/16", "2026/09/17", "2026/09/18", "2026/09/24", "2026/09/25", "2026/09/28", "2026/09/29", "2026/09/30", "2026/10/01", "2026/10/02", "2026/10/07", "2026/10/08", "2026/10/09", "2026/10/13", "2026/10/14", "2026/10/15", "2026/10/16", "2026/10/19", "2026/10/20", "2026/10/21", "2026/10/22", "2026/10/23", "2026/10/26", "2026/10/27", "2026/10/28", "2026/10/29", "2026/10/30", "2026/11/02", "2026/11/04", "2026/11/05", "2026/11/06", "2026/11/09", "2026/11/10", "2026/11/11", "2026/11/12", "2026/11/13", "2026/11/16", "2026/11/17", "2026/11/18", "2026/11/19", "2026/11/20", "2026/11/24", "2026/11/25", "2026/11/26", "2026/11/27", "2026/11/30", "2026/12/01", "2026/12/02", "2026/12/03", "2026/12/04", "2026/12/07", "2026/12/08", "2026/12/09", "2026/12/11"], "xl": ["2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/11", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2023/12", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/1", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/2", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/3", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/4", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/5", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/6", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/7", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/8", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/9", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/10", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/11", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2024/12", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/1", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/2", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/3", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/4", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/5", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/6", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/7", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/8", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/9", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/10", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/11", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2025/12", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/1", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/2", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/3", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/4", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/5", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/6", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/7", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/8", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/9", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/10", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/11", "2026/12", "2026/12", "2026/12", "2026/12", "2026/12", "2026/12", "2026/12", "2026/12"], "series": [{"name": "値動きの大きさ", "v": [21.5, 22.1, 21.4, 21.3, 19.8, 21.1, 21.2, 19.8, 19.8, 19.4, 19.4, 19.4, 17.4, 17.0, 16.4, 16.4, 15.0, 15.0, 13.8, 14.5, 15.8, 16.1, 17.0, 17.0, 17.0, 14.7, 15.0, 15.0, 15.8, 16.7, 17.8, 17.7, 17.6, 17.6, 18.1, 18.0, 18.1, 18.0, 17.4, 16.4, 16.6, 15.6, 15.5, 15.4, 15.5, 15.2, 15.2, 15.2, 15.5, 15.1, 13.7, 13.7, 15.2, 15.2, 15.0, 14.8, 15.3, 15.0, 15.0, 15.3, 13.9, 14.3, 13.7, 16.7, 17.0, 17.0, 17.0, 16.7, 16.0, 16.1, 16.9, 16.9, 15.5, 15.6, 15.6, 16.5, 15.6, 15.7, 15.9, 16.6, 16.6, 17.8, 17.8, 15.0, 14.8, 14.4, 16.7, 16.8, 17.9, 17.8, 17.1, 17.1, 17.2, 17.6, 17.6, 17.2, 17.1, 17.4, 17.7, 18.7, 18.9, 17.6, 17.8, 17.7, 17.7, 18.1, 16.8, 17.0, 14.9, 16.9, 17.5, 17.7, 19.4, 20.3, 20.5, 20.7, 20.7, 20.5, 21.0, 20.3, 20.1, 19.6, 19.6, 19.7, 19.7, 20.2, 19.0, 18.7, 18.8, 16.0, 16.1, 16.9, 15.3, 13.2, 13.4, 13.7, 14.4, 14.9, 14.1, 13.4, 13.5, 13.5, 13.9, 13.8, 14.1, 13.2, 13.2, 14.5, 14.9, 14.6, 13.9, 13.3, 13.3, 13.7, 13.9, 13.4, 12.9, 12.3, 12.7, 12.7, 12.7, 14.0, 13.8, 15.2, 14.9, 14.8, 17.8, 15.9, 16.0, 18.4, 18.5, 19.0, 19.0, 19.1, 20.9, 20.9, 22.4, 22.4, 22.9, 23.7, 30.0, 50.2, 58.4, 58.8, 58.6, 58.5, 59.9, 60.0, 60.2, 61.7, 61.9, 62.4, 62.4, 62.3, 61.4, 61.4, 61.0, 61.0, 60.7, 60.0, 55.9, 31.4, 27.7, 26.9, 26.9, 26.9, 24.6, 24.8, 27.5, 23.9, 23.3, 22.0, 23.5, 24.2, 24.3, 24.1, 25.7, 27.7, 32.6, 33.1, 34.0, 34.7, 30.5, 30.7, 30.9, 30.7, 30.6, 29.9, 28.2, 29.1, 28.9, 28.9, 28.2, 28.5, 28.6, 28.6, 27.2, 25.8, 19.7, 19.1, 17.4, 18.9, 19.4, 20.2, 19.9, 19.7, 19.7, 19.7, 19.9, 18.9, 18.9, 19.3, 19.3, 18.5, 18.5, 18.7, 18.8, 17.8, 17.8, 17.6, 17.6, 15.0, 15.8, 13.0, 13.0, 13.3, 13.3, 13.3, 12.2, 12.5, 13.2, 12.4, 12.5, 12.8, 12.7, 12.5, 12.6, 12.3, 11.8, 12.1, 13.4, 13.8, 13.7, 15.1, 15.1, 15.2, 15.7, 17.1, 17.1, 16.4, 16.1, 16.6, 16.7, 17.4, 17.2, 17.2, 17.1, 17.8, 18.1, 17.8, 16.2, 18.7, 18.2, 16.8, 17.0, 16.9, 16.6, 15.0, 15.6, 15.9, 15.8, 15.5, 15.5, 15.2, 14.8, 15.4, 15.2, 14.7, 17.1, 18.4, 18.8, 16.4, 16.5, 18.1, 18.1, 18.1, 18.1, 18.0, 17.5, 17.8, 18.5, 18.4, 18.4, 17.9, 17.9, 17.6, 17.7, 17.9, 20.2, 19.0, 18.6, 20.4, 21.6, 34.4, 41.1, 41.6, 49.2, 49.8, 49.9, 49.9, 49.6, 50.1, 50.4, 50.5, 50.4, 50.9, 50.9, 51.5, 49.7, 49.7, 49.9, 48.9, 47.6, 35.2, 30.4, 28.3, 17.6, 13.8, 14.7, 14.8, 14.3, 14.0, 14.1, 13.4, 13.3, 12.5, 12.5, 11.0, 12.3, 13.2, 14.1, 13.8, 14.0, 14.0, 13.5, 13.8, 12.9, 13.1, 12.9, 13.3, 13.8, 13.9, 13.9, 13.9, 14.0, 13.6, 13.9, 13.9, 13.7, 13.8, 12.1, 13.5, 13.7, 13.4, 13.4, 16.1, 16.1, 16.0, 15.9, 15.5, 14.8, 14.8, 14.6, 14.3, 14.3, 14.3, 18.9, 19.4, 19.2, 18.9, 18.9, 18.4, 18.7, 18.9, 19.5, 17.5, 17.5, 17.6, 18.4, 19.5, 19.6, 20.7, 21.1, 21.2, 21.3, 22.3, 18.8, 18.2, 17.8, 17.7, 17.2, 17.3, 17.0, 17.6, 16.8, 17.3, 17.9, 18.1, 17.7, 16.3, 15.9, 15.4, 14.6, 14.5, 14.4, 13.4, 13.6, 13.9, 13.9, 13.2, 13.8, 13.9, 13.9, 13.1, 13.3, 13.3, 19.9, 20.0, 20.0, 20.2, 21.0, 23.4, 23.9, 24.1, 24.9, 26.7, 26.4, 26.3, 27.1, 29.8, 29.7, 30.2, 30.2, 30.1, 31.2, 33.1, 29.1, 29.4, 29.5, 29.1, 28.7, 26.6, 27.3, 27.1, 29.0, 26.7, 28.1, 29.2, 28.8, 26.0, 26.3, 24.9, 25.6, 24.0, 24.1, 23.6, 23.6, 23.3, 22.9, 22.9, 23.0, 23.5, 23.1, 23.7, 20.8, 21.1, 19.5, 18.6, 18.6, 17.5, 17.0, 17.1, 15.8, 15.8, 18.4, 17.3, 17.3, 18.4, 19.1, 21.8, 21.8, 21.7, 20.9, 20.1, 20.8, 20.5, 21.0, 20.5, 21.8, 21.8, 21.8, 21.7, 21.6, 22.2, 23.6, 23.6, 23.4, 22.5, 25.3, 24.2, 23.9, 24.3, 24.3, 24.3, 23.9, 23.7, 23.7, 23.8, 23.4, 23.4, 23.5, 24.3, 27.3, 30.2, 27.9, 27.8, 33.9, 35.3, 32.8, 31.7, 31.9, 31.7, 31.7, 33.6, 35.4, 36.9, 37.6, 39.0, 37.8, 37.7, 38.1, 38.1, 41.8, 40.6, 40.3, 40.2, 35.3, 38.6, 38.6, 38.8, 38.5, 39.1, 39.0, 38.7, 36.6, 33.5, 33.4, 32.5, 32.7, 32.5, 31.1, 30.7, 27.0, 24.9, 30.7, 31.0, 31.2, 26.4, 25.9, 26.1, 27.4, 26.9, 26.9, 26.0, 27.0, 28.2, 29.9, 30.1, 29.8, 30.0, 30.6, 30.0, 29.6, 30.3, 24.8, 25.3, 29.3, 30.1, 30.7, 30.5, 30.7, 34.4, 34.3, 33.6, 32.8, 32.1, 31.0, 34.4, 34.7, 37.4, 40.4, 40.3, 40.3, 39.5, 40.1, 40.1, 37.1, 38.1, 38.3, 38.4, 37.4, 33.7, 33.9, 34.3, 34.8, 36.2, 36.6, 34.5, 34.6, 30.8, 27.9, 30.7, 30.2, 30.4, 33.6, 32.9, 33.0, 35.1, 34.5, 34.3, 34.8, 34.0, 34.1, 33.7, 32.3, 31.3, 32.4, 32.7, 32.7, 31.3, 31.3, 27.2, 26.5, 26.5, 23.2, 22.8, 25.3, 21.4, 21.8, 23.0, 22.6, 22.3, 21.8, 22.4, 22.0, 20.5, 17.9, 17.2, 18.1, 18.1, 18.5, 18.6, 18.6, 20.2, 22.9, 23.3, 21.9, 22.8, 22.6, 22.8, 21.7, 28.1, 28.5, 27.7, 28.0, 28.1, 29.5, 29.5, 29.0, 29.7, 29.5, 29.7, 30.6, 29.3, 26.6, 27.1, 29.1, 30.2, 33.1, 33.5, 33.5, 29.6, 29.8, 30.0, 29.9, 29.8, 33.3, 36.2, 37.0, 36.4, 37.1, 38.0, 37.5, 37.6, 37.8, 38.4, 33.3, 33.1, 31.5, 32.6], "b": false, "c": "var(--s1)"}, {"name": "ふだん", "v": [17.3, 17.3, 17.3, 17.3, 17.3, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.5, 17.5, 17.5, 17.5, 17.5, 17.5, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.5, 17.5, 17.5, 17.5, 17.5, 17.5, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.8, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 16.9, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.0, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.1, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.2, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.3, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.4, 17.5, 17.5, 17.5, 17.5, 17.5, 17.5, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.6, 17.7, 17.7, 17.7, 17.7, 17.7, 17.7, 17.7, 17.7, 17.7, 17.7, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.8, 17.9, 17.9, 17.9, 17.9, 17.9, 17.9, 17.9, 18.0, 18.0, 18.0, 18.0, 18.1, 18.1, 18.1, 18.1, 18.1, 18.1, 18.1, 18.1, 18.1, 18.2, 18.2, 18.2, 18.2, 18.2, 18.3, 18.4, 18.4, 18.4, 18.4, 18.4, 18.4, 18.4, 18.5, 18.5, 18.5, 18.5, 18.5, 18.5, 18.5, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.6, 18.7, 18.7, 18.7, 18.7, 18.7, 18.7, 18.7, 18.7, 18.8, 18.8, 18.8, 18.8, 18.8, 18.9, 18.9, 18.9, 18.9, 18.9, 18.9, 18.9, 18.9, 18.9, 18.9, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.0, 19.1, 19.1, 19.2, 19.2, 19.3, 19.3, 19.4, 19.4, 19.4, 19.4, 19.4, 19.4, 19.5, 19.5, 19.5, 19.5, 19.6, 19.6, 19.6, 19.7, 19.7, 19.7, 19.7, 19.7, 19.7, 19.8, 19.8, 19.8, 19.8, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9, 19.9], "b": true, "c": "var(--sb)"}], "mode": "lvl", "ev": [], "base": null, "duel": false}</script></div></section><section class='card'><h2>相場の型</h2><div class='rg'><span>いまの型</span><b>下げ基調・荒い</b><span class='sub'>25営業日つづいています</span></div><p>株価が長い目で見て下向きで、日々の値動きも大きい（急な下げのときに多い）状態です。</p><p class='note'>型の決め方：「流れ」は終値が200日移動平均より上なら上げ基調、下なら下げ基調。「荒さ」は直近20日の値動きの大きさが、その日までの過去3年の中央値より大きければ荒い、そうでなければおだやか。どちらもその日の大引けまでのデータだけで決めています。</p><h3>年ごとの型の日数の割合</h3><p class='tell'><span>このデータの読み方</span>いまと同じ「下げ基調・荒い」の日が多かった年は、2008年（86%）、2022年（58%）、2016年（53%）でした。その年の日経平均はそれぞれ-42.1%、-9.3%、+0.3%です。</p><div class='tbl'><table><tr><th>年</th><th class='c'>日経平均</th><th class='c'>上げ基調・おだやか</th><th class='c'>上げ基調・荒い</th><th class='c'>下げ基調・おだやか</th><th class='c now'>下げ基調・荒い</th></tr><tr><td>2026（12/11まで）</td><td class='c pos'>+14.7%</td><td class='c'>3%</td><td class='c'>86%</td><td class='c'>0%</td><td class='c now'>11%</td></tr><tr><td>2025</td><td class='c pos'>+26.2%</td><td class='c'>36%</td><td class='c'>39%</td><td class='c'>7%</td><td class='c now'>19%</td></tr><tr><td>2024</td><td class='c pos'>+19.6%</td><td class='c'>48%</td><td class='c'>37%</td><td class='c'>0%</td><td class='c now'>15%</td></tr><tr><td>2023</td><td class='c pos'>+28.4%</td><td class='c'>65%</td><td class='c'>28%</td><td class='c'>7%</td><td class='c now'>0%</td></tr><tr><td>2022</td><td class='c neg'>-9.3%</td><td class='c'>19%</td><td class='c'>11%</td><td class='c'>12%</td><td class='c now'>58%</td></tr><tr><td>2021</td><td class='c pos'>+5.0%</td><td class='c'>16%</td><td class='c'>58%</td><td class='c'>11%</td><td class='c now'>15%</td></tr><tr><td>2020</td><td class='c pos'>+16.1%</td><td class='c'>25%</td><td class='c'>50%</td><td class='c'>0%</td><td class='c now'>25%</td></tr><tr><td>2019</td><td class='c pos'>+18.6%</td><td class='c'>29%</td><td class='c'>12%</td><td class='c'>17%</td><td class='c now'>41%</td></tr><tr><td>2018</td><td class='c neg'>-12.1%</td><td class='c'>43%</td><td class='c'>25%</td><td class='c'>8%</td><td class='c now'>25%</td></tr><tr><td>2017</td><td class='c pos'>+19.6%</td><td class='c'>97%</td><td class='c'>0%</td><td class='c'>3%</td><td class='c now'>0%</td></tr><tr><td>2016</td><td class='c pos'>+0.3%</td><td class='c'>16%</td><td class='c'>8%</td><td class='c'>23%</td><td class='c now'>53%</td></tr><tr><td>2015</td><td class='c pos'>+9.4%</td><td class='c'>56%</td><td class='c'>18%</td><td class='c'>8%</td><td class='c now'>18%</td></tr><tr><td>2014</td><td class='c pos'>+7.4%</td><td class='c'>44%</td><td class='c'>36%</td><td class='c'>5%</td><td class='c now'>14%</td></tr><tr><td>2013</td><td class='c pos'>+56.3%</td><td class='c'>9%</td><td class='c'>91%</td><td class='c'>0%</td><td class='c now'>0%</td></tr><tr><td>2012</td><td class='c pos'>+24.0%</td><td class='c'>44%</td><td class='c'>0%</td><td class='c'>53%</td><td class='c now'>3%</td></tr><tr><td>2011</td><td class='c neg'>-16.9%</td><td class='c'>28%</td><td class='c'>1%</td><td class='c'>53%</td><td class='c now'>19%</td></tr><tr><td>2010</td><td class='c neg'>-3.6%</td><td class='c'>42%</td><td class='c'>4%</td><td class='c'>28%</td><td class='c now'>26%</td></tr><tr><td>2009</td><td class='c pos'>+19.0%</td><td class='c'>45%</td><td class='c'>15%</td><td class='c'>1%</td><td class='c now'>39%</td></tr><tr><td>2008</td><td class='c neg'>-42.1%</td><td class='c'>0%</td><td class='c'>0%</td><td class='c'>14%</td><td class='c now'>86%</td></tr></table></div></section><section class='card'><h2>手法と相場の相性</h2><div class='kinds'><div><span class='kd swing'>スイング</span><b>数日〜数週間持つ手法</b><p>大引け後に決めて、次の日の朝に売買します。日足のデータが長くあるので、過去10年で検証しています。</p></div><div><span class='kd day'>デイトレ</span><b>その日のうちに売り買いを終える手法</b><p>5分ごとの値動きで売買し、株を次の日に持ち越しません。5分足は直近60日分しか取れないので、60日で検証しています。</p></div></div><div class="tabs" data-group="fit"><button data-key="swing" class=on>スイング</button><button data-key="day">デイトレ</button></div><div data-pane="fit" data-key="swing"><p class='tell'><span>このデータの読み方</span>いまの型の日に、どの手法が強く、どの手法が弱かったかが分かります。日経225放置（1か月あたり+1.8%）を上回ったのは169手法中30手法だけでした。</p><p>スイングの手法は、過去10年の検証で見ています。相場の型（上の節）ごとに、資産がどれだけ増減したかの平均です。</p><h3>いまの型（下げ基調・荒い）の日に成績がよかった10手法</h3><div class='tbl'><table><tr><th>手法</th><th class='c'>上げ基調・おだやか<br><span class='sub'>955日</span></th><th class='c'>上げ基調・荒い<br><span class='sub'>850日</span></th><th class='c'>下げ基調・おだやか<br><span class='sub'>162日</span></th><th class='c now'>下げ基調・荒い<br>（いま）<br><span class='sub'>489日</span></th></tr><tr><td class='name'><b><a href='m1.html'>日経225放置</a>（基準）</b></td><td class='c pos'>+1.0%</td><td class='c pos'>+0.8%</td><td class='c pos'>+3.0%</td><td class='c now pos'>+1.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m180.html'>3年でいちばん上がった5社を毎月持つ</a></td><td class='c pos'>+1.8%</td><td class='c pos'>+0.4%</td><td class='c pos'>+5.9%</td><td class='c now pos'>+4.1%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m83.html'>6か月でいちばん上がった5社を毎月持つ</a></td><td class='c pos'>+3.4%</td><td class='c pos'>+1.2%</td><td class='c pos'>+4.6%</td><td class='c now pos'>+3.7%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m140.html'>1年でいちばん上がった5社（直近1か月を除く）を毎月持つ</a></td><td class='c pos'>+3.1%</td><td class='c neg'>-0.3%</td><td class='c pos'>+7.2%</td><td class='c now pos'>+3.3%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m39.html'>日経が1年で上なら勢い株・下なら高配当株</a></td><td class='c pos'>+2.8%</td><td class='c pos'>+0.3%</td><td class='c pos'>+6.3%</td><td class='c now pos'>+3.3%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m147.html'>60日の値動きがいちばん大きい5社を毎月持つ</a></td><td class='c pos'>+3.0%</td><td class='c pos'>+1.8%</td><td class='c pos'>+6.9%</td><td class='c now pos'>+3.2%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m89.html'>ROEがいちばん高い5社を毎月持つ</a></td><td class='c pos'>+1.8%</td><td class='c pos'>+0.9%</td><td class='c pos'>+5.2%</td><td class='c now pos'>+3.2%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m156.html'>財産の割によく稼ぐ5社を毎月持つ（ROA）</a></td><td class='c pos'>+2.0%</td><td class='c pos'>+0.9%</td><td class='c pos'>+3.6%</td><td class='c now pos'>+3.0%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m148.html'>売買代金がいちばん多い5社を毎月持つ</a></td><td class='c pos'>+1.1%</td><td class='c pos'>+0.7%</td><td class='c pos'>+3.6%</td><td class='c now pos'>+2.9%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m158.html'>売買が増え始めて株価も上向いたら買う</a></td><td class='c pos'>+1.2%</td><td class='c pos'>+0.1%</td><td class='c pos'>+1.4%</td><td class='c now pos'>+2.9%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m52.html'>先月いちばん下げた5社を毎月持つ</a></td><td class='c pos'>+0.2%</td><td class='c pos'>+0.4%</td><td class='c pos'>+5.1%</td><td class='c now pos'>+2.8%</td></tr></table></div><h3>いまの型（下げ基調・荒い）の日に成績がよくなかった10手法</h3><div class='tbl'><table><tr><th>手法</th><th class='c'>上げ基調・おだやか<br><span class='sub'>955日</span></th><th class='c'>上げ基調・荒い<br><span class='sub'>850日</span></th><th class='c'>下げ基調・おだやか<br><span class='sub'>162日</span></th><th class='c now'>下げ基調・荒い<br>（いま）<br><span class='sub'>489日</span></th></tr><tr><td class='name'><b><a href='m1.html'>日経225放置</a>（基準）</b></td><td class='c pos'>+1.0%</td><td class='c pos'>+0.8%</td><td class='c pos'>+3.0%</td><td class='c now pos'>+1.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m143.html'>上昇中の株が3日続けて下げたら買う</a></td><td class='c pos'>+0.9%</td><td class='c pos'>+0.9%</td><td class='c pos'>+1.9%</td><td class='c now neg'>-1.5%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m157.html'>前日から計算した目安（R1）を超えたら買う</a></td><td class='c neg'>-1.6%</td><td class='c neg'>-0.9%</td><td class='c pos'>+2.0%</td><td class='c now neg'>-1.3%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m142.html'>RCIが-80から上向いたら買う</a></td><td class='c pos'>+0.1%</td><td class='c pos'>+0.5%</td><td class='c pos'>+2.4%</td><td class='c now neg'>-1.0%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m32.html'>55日の最高値を超えたら買う</a></td><td class='c pos'>+1.1%</td><td class='c pos'>+0.8%</td><td class='c pos'>+2.5%</td><td class='c now neg'>-0.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m134.html'>大陰線→小さな足→大陽線の形で買う</a></td><td class='c neg'>-0.5%</td><td class='c pos'>+0.0%</td><td class='c pos'>+1.9%</td><td class='c now neg'>-0.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m96.html'>利益急増・高値近くの成長株（オニール）</a></td><td class='c pos'>+1.0%</td><td class='c pos'>+0.8%</td><td class='c neg'>-0.4%</td><td class='c now neg'>-0.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m25.html'>急に売られた株＋下げ相場は休む</a></td><td class='c pos'>+0.5%</td><td class='c neg'>-0.5%</td><td class='c pos'>+0.3%</td><td class='c now neg'>-0.8%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m70.html'>日経が200日線の上のときだけ持つ</a></td><td class='c pos'>+1.0%</td><td class='c pos'>+0.6%</td><td class='c pos'>+0.2%</td><td class='c now neg'>-0.7%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m64.html'>20日の安値で長い下ひげが出たら買う</a></td><td class='c pos'>+0.0%</td><td class='c neg'>-0.1%</td><td class='c neg'>-0.2%</td><td class='c now neg'>-0.7%</td></tr><tr><td class='name'><span class="kd swing">スイング</span><a href='m65.html'>5日・25日・75日平均が上から並んだら買う</a></td><td class='c pos'>+0.8%</td><td class='c pos'>+0.5%</td><td class='c pos'>+2.7%</td><td class='c now neg'>-0.6%</td></tr></table></div><p class='note'>数字は、過去10年の検証（その時点の日経225の採用銘柄）の資産の日々の増減を、前の日の大引けで決まっていた型で分けて平均し、20営業日（約1か月）あたりに直したものです。その型の日が少ないと、数字はぶれやすくなります。これからも同じになるとは限りません。</p></div><div data-pane="fit" data-key="day" hidden><p class='tell'><span>このデータの読み方</span>この60日は、日経平均が下げた日が29日、上げた日が28日で、通算-11.1%でした。プラスだったのは、空売りの9手法のうち4手法、買いの21手法のうち6手法です。下げで利益が出る空売りのほうが、プラスの割合が高い結果でした。</p><p>デイトレの手法は5分足が直近60日分しか取れないため、この60日（9/11〜12/11）の検証で見ています。この間、日経平均は-11.1%で、上げた日が28日、下げた日が29日でした。</p><div class='tbl'><table><tr><th>手法</th><th class='c'>日経が上げた日の平均</th><th class='c'>日経が下げた日の平均</th><th class='c'>60日の通算</th></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m119.html'>9時15分までの安値を割ったら空売り</a></td><td class='c neg'>-0.56%</td><td class='c pos'>+0.89%</td><td class='c pos'>+12.1%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m127.html'>米国の半導体株が3%下げた朝に半導体株を買う</a></td><td class='c pos'>+0.21%</td><td class='c pos'>+0.11%</td><td class='c pos'>+9.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m105.html'>15時に3%下げている株を買う</a></td><td class='c pos'>+0.02%</td><td class='c pos'>+0.15%</td><td class='c pos'>+4.2%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m126.html'>米国のエネルギー株が下げた朝にINPEX・ENEOSを空売り</a></td><td class='c pos'>+0.03%</td><td class='c pos'>+0.10%</td><td class='c pos'>+3.9%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m109.html'>前日4%下げた株を朝買って夕方売る</a></td><td class='c pos'>+0.42%</td><td class='c neg'>-0.28%</td><td class='c pos'>+2.6%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m120.html'>3%高く始まり伸びない株を空売り</a></td><td class='c neg'>-0.05%</td><td class='c pos'>+0.04%</td><td class='c pos'>+2.5%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m128.html'>銅が大きく上げた朝に資源株8社を買う</a></td><td class='c pos'>+0.06%</td><td class='c '>+0.00%</td><td class='c pos'>+1.7%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m116.html'>7日で最も静かな日の翌日に上抜けを買う</a></td><td class='c pos'>+0.04%</td><td class='c neg'>-0.01%</td><td class='c pos'>+1.3%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m107.html'>午後に午前の高値を超えたら買う</a></td><td class='c pos'>+0.01%</td><td class='c '>+0.00%</td><td class='c pos'>+1.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m123.html'>VWAPまで戻して押し返されたら空売り</a></td><td class='c neg'>-0.05%</td><td class='c pos'>+0.06%</td><td class='c pos'>+0.4%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m125.html'>5分足のRSIが75を超えたら空売り</a></td><td class='c neg'>-0.12%</td><td class='c pos'>+0.18%</td><td class='c neg'>-0.1%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m122.html'>15時に3%上げている株を空売り</a></td><td class='c pos'>+0.01%</td><td class='c neg'>-0.02%</td><td class='c neg'>-0.2%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m19.html'>売買急増で前日高値を超えたら買う</a></td><td class='c pos'>+0.03%</td><td class='c neg'>-0.05%</td><td class='c neg'>-0.4%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m118.html'>平均線・MACD・RCIがそろって上向いたら買う</a></td><td class='c pos'>+0.01%</td><td class='c neg'>-0.02%</td><td class='c neg'>-0.4%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m113.html'>売買が3倍に増えたら買い0.5%上げで売る</a></td><td class='c pos'>+0.03%</td><td class='c neg'>-0.04%</td><td class='c neg'>-0.7%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m110.html'>2%高く始まり崩れない株を朝買う</a></td><td class='c neg'>-0.03%</td><td class='c '>+0.00%</td><td class='c neg'>-0.9%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m18.html'>VWAPまで下げて反発したら買う</a></td><td class='c pos'>+0.04%</td><td class='c neg'>-0.10%</td><td class='c neg'>-1.5%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m129.html'>銅が大きく下げた朝に資源株8社を空売り</a></td><td class='c neg'>-0.11%</td><td class='c neg'>-0.02%</td><td class='c neg'>-3.7%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m106.html'>5分足で5本平均が25本平均を抜けたら買う</a></td><td class='c '>+0.00%</td><td class='c neg'>-0.19%</td><td class='c neg'>-4.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m124.html'>前日4%上げた株を朝空売り</a></td><td class='c neg'>-0.33%</td><td class='c pos'>+0.18%</td><td class='c neg'>-4.9%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m121.html'>朝30分で1%下げた株を15時に空売り</a></td><td class='c neg'>-0.10%</td><td class='c neg'>-0.10%</td><td class='c neg'>-5.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m117.html'>前日の安値を割って戻したら買う</a></td><td class='c pos'>+0.02%</td><td class='c neg'>-0.19%</td><td class='c neg'>-5.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m114.html'>9時5分までに0.5%上げた株を買う</a></td><td class='c neg'>-0.08%</td><td class='c neg'>-0.10%</td><td class='c neg'>-5.2%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m104.html'>朝30分で1%上げた株を15時に買う</a></td><td class='c neg'>-0.16%</td><td class='c neg'>-0.07%</td><td class='c neg'>-6.0%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m20.html'>3%安く始まった株の戻りを買う</a></td><td class='c neg'>-0.03%</td><td class='c neg'>-0.23%</td><td class='c neg'>-6.6%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m108.html'>5分足のRSIが25を割ったら買う</a></td><td class='c neg'>-0.18%</td><td class='c neg'>-0.20%</td><td class='c neg'>-10.4%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m115.html'>始値＋前日値幅の半分を超えたら買う</a></td><td class='c neg'>-0.17%</td><td class='c neg'>-0.37%</td><td class='c neg'>-15.8%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m111.html'>5分で1%下げたら買い0.5%戻りで売る</a></td><td class='c neg'>-0.09%</td><td class='c neg'>-0.56%</td><td class='c neg'>-17.2%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m17.html'>9時15分までの高値を抜けたら買う</a></td><td class='c pos'>+0.05%</td><td class='c neg'>-0.78%</td><td class='c neg'>-19.6%</td></tr><tr><td class='name'><span class="kd day">デイトレ</span><a href='m112.html'>VWAPを抜けたら買い0.4%上げで売る</a></td><td class='c neg'>-0.58%</td><td class='c neg'>-0.62%</td><td class='c neg'>-30.7%</td></tr></table></div><p class='note'>平均は、その日の資産の増減の平均です。60日は短く、下げの多い期間だったので、買いの手法には不利、空売りの手法には有利な期間でした。</p></div></section><section class='card'><h2>市場の広がり</h2><p>日経平均が同じように動いても、たくさんの銘柄がそろって動いているのか、一部の大きな銘柄だけが動いているのかで、中身はちがいます。日経225の225銘柄で数えています。</p><p class='tell'><span>このデータの読み方</span>25日移動平均より上にある銘柄は36%で、1年前の64%から減っています。半分を下回っていて、下げている銘柄のほうが多い状態です。</p><div class='kpis'><div class='kpi'><div class='k'>25日移動平均より上</div><div class='v '>36%</div></div><div class='kpi'><div class='k'>200日移動平均より上</div><div class='v '>44%</div></div><div class='kpi'><div class='k'>騰落レシオ（25日）</div><div class='v '>102</div></div><div class='kpi'><div class='k'>値上がり／値下がり（この日）</div><div class='v '>18／207</div></div><div class='kpi'><div class='k'>1年の高値／安値をつけた銘柄</div><div class='v '>0／4</div></div></div><div class="chartbox"><div class="ct">移動平均より上にある銘柄の割合（直近1年）</div><div class="cs">日経225の銘柄のうち、終値が移動平均より上にある割合</div><div class="plot"><div class="tip" hidden></div></div><div class="lg"></div><script type="application/json">{"title": "移動平均より上にある銘柄の割合（直近1年）", "dates": ["2025/12/02", "2025/12/03", "2025/12/04", "2025/12/05", "2025/12/08", "2025/12/09", "2025/12/10", "2025/12/11", "2025/12/12", "2025/12/15", "2025/12/16", "2025/12/17", "2025/12/18", "2025/12/19", "2025/12/22", "2025/12/23", "2025/12/24", "2025/12/25", "2025/12/26", "2025/12/29", "2025/12/30", "2026/01/05", "2026/01/06", "2026/01/07", "2026/01/08", "2026/01/09", "2026/01/13", "2026/01/14", "2026/01/15", "2026/01/16", "2026/01/19", "2026/01/20", "2026/01/21", "2026/01/22", "2026/01/23", "2026/01/26", "2026/01/27", "2026/01/28", "2026/01/29", "2026/01/30", "2026/02/02", "2026/02/03", "2026/02/04", "2026/02/05", "2026/02/06", "2026/02/09", "2026/02/10", "2026/02/12", "2026/02/13", "2026/02/16", "2026/02/17", "2026/02/18", "2026/02/19", "2026/02/20", "2026/02/24", "2026/02/25", "2026/02/26", "2026/02/27", "2026/03/02", "2026/03/03", "2026/03/04", "2026/03/05", "2026/03/06", "2026/03/09", "2026/03/10", "2026/03/11", "2026/03/12", "2026/03/13", "2026/03/16", "2026/03/17", "2026/03/18", "2026/03/19", "2026/03/23", "2026/03/24", "2026/03/25", "2026/03/26", "2026/03/27", "2026/03/30", "2026/03/31", "2026/04/01", "2026/04/02", "2026/04/03", "2026/04/06", "2026/04/07", "2026/04/08", "2026/04/09", "2026/04/10", "2026/04/13", "2026/04/14", "2026/04/15", "2026/04/16", "2026/04/17", "2026/04/20", "2026/04/21", "2026/04/22", "2026/04/23", "2026/04/24", "2026/04/27", "2026/04/28", "2026/04/30", "2026/05/01", "2026/05/07", "2026/05/08", "2026/05/11", "2026/05/12", "2026/05/13", "2026/05/14", "2026/05/15", "2026/05/18", "2026/05/19", "2026/05/20", "2026/05/21", "2026/05/22", "2026/05/25", "2026/05/26", "2026/05/27", "2026/05/28", "2026/05/29", "2026/06/01", "2026/06/02", "2026/06/03", "2026/06/04", "2026/06/05", "2026/06/08", "2026/06/09", "2026/06/10", "2026/06/11", "2026/06/12", "2026/06/15", "2026/06/16", "2026/06/17", "2026/06/18", "2026/06/19", "2026/06/22", "2026/06/23", "2026/06/24", "2026/06/25", "2026/06/26", "2026/06/29", "2026/06/30", "2026/07/01", "2026/07/02", "2026/07/03", "2026/07/06", "2026/07/07", "2026/07/08", "2026/07/09", "2026/07/10", "2026/07/13", "2026/07/14", "2026/07/15", "2026/07/16", "2026/07/17", "2026/07/21", "2026/07/22", "2026/07/23", "2026/07/24", "2026/07/27", "2026/07/28", "2026/07/29", "2026/07/30", "2026/07/31", "2026/08/03", "2026/08/04", "2026/08/05", "2026/08/06", "2026/08/07", "2026/08/10", "2026/08/12", "2026/08/13", "2026/08/14", "2026/08/17", "2026/08/18", "2026/08/19", "2026/08/20", "2026/08/21", "2026/08/24", "2026/08/25", "2026/08/26", "2026/08/27", "2026/08/28", "2026/08/31", "2026/09/01", "2026/09/02", "2026/09/03", "2026/09/04", "2026/09/07", "2026/09/08", "2026/09/09", "2026/09/10", "2026/09/11", "2026/09/14", "2026/09/15", "2026/09/16", "2026/09/17", "2026/09/18", "2026/09/24", "2026/09/25", "2026/09/28", "2026/09/29", "2026/09/30", "2026/10/01", "2026/10/02", "2026/10/05", "2026/10/06", "2026/10/07", "2026/10/08", "2026/10/09", "2026/10/13", "2026/10/14", "2026/10/15", "2026/10/16", "2026/10/19", "2026/10/20", "2026/10/21", "2026/10/22", "2026/10/23", "2026/10/26", "2026/10/27", "2026/10/28", "2026/10/29", "2026/10/30", "2026/11/02", "2026/11/04", "2026/11/05", "2026/11/06", "2026/11/09", "2026/11/10", "2026/11/11", "2026/11/12", "2026/11/13", "2026/11/16", "2026/11/17", "2026/11/18", "2026/11/19", "2026/11/20", "2026/11/24", "2026/11/25", "2026/11/26", "2026/11/27", "2026/11/30", "2026/12/01", "2026/12/02", "2026/12/03", "2026/12/04", "2026/12/07", "2026/12/08", "2026/12/09", "2026/12/10", "2026/12/11"], "xl": ["12/2", "12/3", "12/4", "12/5", "12/8", "12/9", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22", "12/23", "12/24", "12/25", "12/26", "12/29", "12/30", "1/5", "1/6", "1/7", "1/8", "1/9", "1/13", "1/14", "1/15", "1/16", "1/19", "1/20", "1/21", "1/22", "1/23", "1/26", "1/27", "1/28", "1/29", "1/30", "2/2", "2/3", "2/4", "2/5", "2/6", "2/9", "2/10", "2/12", "2/13", "2/16", "2/17", "2/18", "2/19", "2/20", "2/24", "2/25", "2/26", "2/27", "3/2", "3/3", "3/4", "3/5", "3/6", "3/9", "3/10", "3/11", "3/12", "3/13", "3/16", "3/17", "3/18", "3/19", "3/23", "3/24", "3/25", "3/26", "3/27", "3/30", "3/31", "4/1", "4/2", "4/3", "4/6", "4/7", "4/8", "4/9", "4/10", "4/13", "4/14", "4/15", "4/16", "4/17", "4/20", "4/21", "4/22", "4/23", "4/24", "4/27", "4/28", "4/30", "5/1", "5/7", "5/8", "5/11", "5/12", "5/13", "5/14", "5/15", "5/18", "5/19", "5/20", "5/21", "5/22", "5/25", "5/26", "5/27", "5/28", "5/29", "6/1", "6/2", "6/3", "6/4", "6/5", "6/8", "6/9", "6/10", "6/11", "6/12", "6/15", "6/16", "6/17", "6/18", "6/19", "6/22", "6/23", "6/24", "6/25", "6/26", "6/29", "6/30", "7/1", "7/2", "7/3", "7/6", "7/7", "7/8", "7/9", "7/10", "7/13", "7/14", "7/15", "7/16", "7/17", "7/21", "7/22", "7/23", "7/24", "7/27", "7/28", "7/29", "7/30", "7/31", "8/3", "8/4", "8/5", "8/6", "8/7", "8/10", "8/12", "8/13", "8/14", "8/17", "8/18", "8/19", "8/20", "8/21", "8/24", "8/25", "8/26", "8/27", "8/28", "8/31", "9/1", "9/2", "9/3", "9/4", "9/7", "9/8", "9/9", "9/10", "9/11", "9/14", "9/15", "9/16", "9/17", "9/18", "9/24", "9/25", "9/28", "9/29", "9/30", "10/1", "10/2", "10/5", "10/6", "10/7", "10/8", "10/9", "10/13", "10/14", "10/15", "10/16", "10/19", "10/20", "10/21", "10/22", "10/23", "10/26", "10/27", "10/28", "10/29", "10/30", "11/2", "11/4", "11/5", "11/6", "11/9", "11/10", "11/11", "11/12", "11/13", "11/16", "11/17", "11/18", "11/19", "11/20", "11/24", "11/25", "11/26", "11/27", "11/30", "12/1", "12/2", "12/3", "12/4", "12/7", "12/8", "12/9", "12/10", "12/11"], "series": [{"name": "200日移動平均より上", "v": [83.9, 83.9, 85.7, 81.2, 83.5, 82.6, 83.5, 82.1, 84.8, 84.4, 82.1, 82.6, 83.9, 84.4, 84.4, 86.2, 83.5, 83.5, 83.5, 83.5, 83.5, 84.8, 87.1, 86.2, 84.4, 85.7, 85.8, 86.2, 86.7, 87.1, 86.7, 87.6, 84.4, 85.3, 84.4, 81.8, 80.9, 78.7, 78.2, 80.0, 80.4, 82.2, 81.3, 83.6, 85.3, 84.9, 86.7, 86.2, 85.3, 85.8, 84.9, 86.2, 86.7, 85.3, 84.9, 85.3, 85.8, 86.2, 86.2, 82.7, 77.3, 80.0, 80.4, 76.9, 78.2, 77.8, 76.4, 73.3, 72.9, 73.8, 76.9, 72.4, 64.9, 70.7, 72.9, 73.3, 75.1, 66.7, 65.3, 73.3, 71.1, 72.4, 72.0, 70.2, 75.1, 73.8, 72.9, 72.4, 72.4, 74.2, 75.6, 74.7, 75.6, 73.8, 70.2, 67.6, 65.8, 64.4, 66.2, 65.8, 65.8, 66.7, 65.8, 64.4, 65.3, 68.4, 67.6, 67.6, 64.9, 64.9, 65.8, 65.3, 63.1, 66.2, 64.9, 65.8, 65.8, 66.7, 61.8, 58.7, 61.3, 60.0, 60.9, 59.1, 61.8, 60.9, 59.6, 61.3, 65.8, 63.1, 63.1, 63.1, 61.3, 62.2, 60.0, 59.1, 59.6, 60.4, 60.9, 58.7, 57.8, 62.2, 67.1, 72.0, 68.9, 66.7, 63.6, 62.2, 62.7, 64.4, 65.3, 65.3, 64.4, 68.9, 70.7, 71.1, 66.7, 79.1, 74.2, 78.2, 77.3, 70.7, 65.3, 62.7, 65.3, 69.8, 72.0, 72.4, 72.0, 72.9, 75.6, 74.7, 70.7, 62.2, 68.9, 67.6, 68.9, 68.9, 68.9, 70.2, 69.8, 71.1, 76.0, 68.0, 68.4, 67.6, 65.3, 61.8, 62.2, 63.1, 60.4, 62.2, 61.8, 64.4, 68.4, 67.1, 67.1, 69.8, 66.7, 58.7, 63.1, 63.1, 59.6, 62.2, 63.6, 62.7, 59.1, 58.2, 60.4, 60.0, 54.2, 55.6, 56.4, 53.3, 53.8, 52.4, 48.9, 51.1, 54.7, 51.1, 52.4, 49.8, 48.9, 48.0, 55.6, 38.7, 45.3, 49.3, 47.6, 50.7, 50.7, 51.6, 48.4, 46.7, 43.6, 36.4, 39.1, 43.1, 43.1, 45.3, 46.7, 49.8, 48.9, 52.0, 46.7, 46.2, 47.1, 46.2, 46.7, 44.4], "b": false, "c": "var(--s2)"}, {"name": "25日移動平均より上", "v": [64.4, 64.9, 72.4, 60.4, 71.1, 68.0, 71.6, 61.3, 73.3, 73.3, 64.4, 59.6, 60.9, 64.4, 69.8, 72.0, 65.3, 68.9, 66.2, 63.1, 58.7, 74.7, 82.2, 79.1, 75.6, 79.1, 84.9, 84.4, 83.1, 79.6, 78.7, 78.7, 70.2, 73.8, 72.9, 59.6, 56.9, 47.6, 44.9, 52.0, 48.0, 71.6, 70.7, 72.4, 73.3, 77.8, 82.2, 82.2, 80.0, 79.1, 76.9, 79.6, 81.8, 79.6, 77.8, 76.9, 83.6, 88.0, 79.1, 58.2, 28.9, 36.9, 40.0, 18.7, 26.7, 31.1, 19.6, 20.0, 17.3, 18.2, 30.2, 16.0, 10.2, 13.3, 21.8, 22.2, 29.3, 20.4, 17.3, 41.8, 38.2, 44.0, 48.9, 52.4, 84.4, 76.0, 67.1, 64.9, 65.3, 66.2, 69.8, 63.6, 67.1, 59.6, 45.8, 41.8, 37.3, 35.6, 47.6, 36.9, 36.0, 48.4, 42.7, 48.0, 50.2, 55.1, 51.6, 51.6, 45.8, 55.6, 46.7, 48.4, 48.9, 54.7, 51.6, 54.2, 52.9, 57.8, 55.1, 52.0, 60.0, 53.3, 53.3, 44.9, 44.4, 46.2, 41.8, 48.0, 61.8, 58.7, 63.1, 64.4, 60.0, 57.8, 47.6, 44.0, 49.3, 50.2, 57.8, 55.6, 50.7, 64.9, 75.6, 81.8, 76.4, 66.7, 67.6, 64.9, 59.6, 65.8, 67.6, 66.2, 54.7, 64.9, 62.7, 62.7, 60.4, 69.8, 64.4, 63.1, 58.2, 56.4, 45.3, 39.6, 48.0, 53.8, 59.6, 54.2, 60.9, 65.3, 67.1, 62.2, 57.8, 36.9, 51.6, 56.9, 56.9, 57.3, 59.6, 60.9, 64.9, 62.2, 72.0, 51.6, 54.7, 50.2, 44.0, 32.9, 29.8, 29.8, 28.0, 36.0, 31.1, 38.7, 54.2, 44.4, 39.1, 50.7, 42.2, 24.0, 39.1, 39.1, 32.0, 38.7, 47.1, 44.0, 36.4, 42.2, 42.2, 41.3, 35.6, 46.2, 45.8, 40.0, 42.2, 42.2, 40.9, 47.1, 48.0, 36.4, 39.1, 44.4, 41.8, 39.1, 54.2, 31.6, 40.4, 45.8, 48.9, 53.3, 56.9, 55.1, 48.9, 40.0, 36.4, 28.0, 28.0, 36.4, 35.1, 38.2, 50.7, 56.4, 59.6, 73.8, 57.8, 53.3, 55.1, 55.6, 63.1, 36.4], "b": false, "c": "var(--s1)"}], "mode": "lvl", "ev": [], "base": null, "duel": false}</script></div><p class='tell'><span>このデータの読み方</span>騰落レシオは102で、100より上です。直近25日は、値上がりした銘柄のほうが多かったことを表します。</p><div class="chartbox"><div class="ct">騰落レシオ（25日、直近1年）</div><div class="cs">直近25日の値上がり銘柄の数の合計÷値下がり銘柄の数の合計×100。100で同じ数</div><div class="plot"><div class="tip" hidden></div></div><div class="lg"></div><script type="application/json">{"title": "騰落レシオ（25日、直近1年）", "dates": ["2025/12/02", "2025/12/03", "2025/12/04", "2025/12/05", "2025/12/08", "2025/12/09", "2025/12/10", "2025/12/11", "2025/12/12", "2025/12/15", "2025/12/16", "2025/12/17", "2025/12/18", "2025/12/19", "2025/12/22", "2025/12/23", "2025/12/24", "2025/12/25", "2025/12/26", "2025/12/29", "2025/12/30", "2026/01/05", "2026/01/06", "2026/01/07", "2026/01/08", "2026/01/09", "2026/01/13", "2026/01/14", "2026/01/15", "2026/01/16", "2026/01/19", "2026/01/20", "2026/01/21", "2026/01/22", "2026/01/23", "2026/01/26", "2026/01/27", "2026/01/28", "2026/01/29", "2026/01/30", "2026/02/02", "2026/02/03", "2026/02/04", "2026/02/05", "2026/02/06", "2026/02/09", "2026/02/10", "2026/02/12", "2026/02/13", "2026/02/16", "2026/02/17", "2026/02/18", "2026/02/19", "2026/02/20", "2026/02/24", "2026/02/25", "2026/02/26", "2026/02/27", "2026/03/02", "2026/03/03", "2026/03/04", "2026/03/05", "2026/03/06", "2026/03/09", "2026/03/10", "2026/03/11", "2026/03/12", "2026/03/13", "2026/03/16", "2026/03/17", "2026/03/18", "2026/03/19", "2026/03/23", "2026/03/24", "2026/03/25", "2026/03/26", "2026/03/27", "2026/03/30", "2026/03/31", "2026/04/01", "2026/04/02", "2026/04/03", "2026/04/06", "2026/04/07", "2026/04/08", "2026/04/09", "2026/04/10", "2026/04/13", "2026/04/14", "2026/04/15", "2026/04/16", "2026/04/17", "2026/04/20", "2026/04/21", "2026/04/22", "2026/04/23", "2026/04/24", "2026/04/27", "2026/04/28", "2026/04/30", "2026/05/01", "2026/05/07", "2026/05/08", "2026/05/11", "2026/05/12", "2026/05/13", "2026/05/14", "2026/05/15", "2026/05/18", "2026/05/19", "2026/05/20", "2026/05/21", "2026/05/22", "2026/05/25", "2026/05/26", "2026/05/27", "2026/05/28", "2026/05/29", "2026/06/01", "2026/06/02", "2026/06/03", "2026/06/04", "2026/06/05", "2026/06/08", "2026/06/09", "2026/06/10", "2026/06/11", "2026/06/12", "2026/06/15", "2026/06/16", "2026/06/17", "2026/06/18", "2026/06/19", "2026/06/22", "2026/06/23", "2026/06/24", "2026/06/25", "2026/06/26", "2026/06/29", "2026/06/30", "2026/07/01", "2026/07/02", "2026/07/03", "2026/07/06", "2026/07/07", "2026/07/08", "2026/07/09", "2026/07/10", "2026/07/13", "2026/07/14", "2026/07/15", "2026/07/16", "2026/07/17", "2026/07/21", "2026/07/22", "2026/07/23", "2026/07/24", "2026/07/27", "2026/07/28", "2026/07/29", "2026/07/30", "2026/07/31", "2026/08/03", "2026/08/04", "2026/08/05", "2026/08/06", "2026/08/07", "2026/08/10", "2026/08/12", "2026/08/13", "2026/08/14", "2026/08/17", "2026/08/18", "2026/08/19", "2026/08/20", "2026/08/21", "2026/08/24", "2026/08/25", "2026/08/26", "2026/08/27", "2026/08/28", "2026/08/31", "2026/09/01", "2026/09/02", "2026/09/03", "2026/09/04", "2026/09/07", "2026/09/08", "2026/09/09", "2026/09/10", "2026/09/11", "2026/09/14", "2026/09/15", "2026/09/16", "2026/09/17", "2026/09/18", "2026/09/24", "2026/09/25", "2026/09/28", "2026/09/29", "2026/09/30", "2026/10/01", "2026/10/02", "2026/10/05", "2026/10/06", "2026/10/07", "2026/10/08", "2026/10/09", "2026/10/13", "2026/10/14", "2026/10/15", "2026/10/16", "2026/10/19", "2026/10/20", "2026/10/21", "2026/10/22", "2026/10/23", "2026/10/26", "2026/10/27", "2026/10/28", "2026/10/29", "2026/10/30", "2026/11/02", "2026/11/04", "2026/11/05", "2026/11/06", "2026/11/09", "2026/11/10", "2026/11/11", "2026/11/12", "2026/11/13", "2026/11/16", "2026/11/17", "2026/11/18", "2026/11/19", "2026/11/20", "2026/11/24", "2026/11/25", "2026/11/26", "2026/11/27", "2026/11/30", "2026/12/01", "2026/12/02", "2026/12/03", "2026/12/04", "2026/12/07", "2026/12/08", "2026/12/09", "2026/12/10", "2026/12/11"], "xl": ["12/2", "12/3", "12/4", "12/5", "12/8", "12/9", "12/10", "12/11", "12/12", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22", "12/23", "12/24", "12/25", "12/26", "12/29", "12/30", "1/5", "1/6", "1/7", "1/8", "1/9", "1/13", "1/14", "1/15", "1/16", "1/19", "1/20", "1/21", "1/22", "1/23", "1/26", "1/27", "1/28", "1/29", "1/30", "2/2", "2/3", "2/4", "2/5", "2/6", "2/9", "2/10", "2/12", "2/13", "2/16", "2/17", "2/18", "2/19", "2/20", "2/24", "2/25", "2/26", "2/27", "3/2", "3/3", "3/4", "3/5", "3/6", "3/9", "3/10", "3/11", "3/12", "3/13", "3/16", "3/17", "3/18", "3/19", "3/23", "3/24", "3/25", "3/26", "3/27", "3/30", "3/31", "4/1", "4/2", "4/3", "4/6", "4/7", "4/8", "4/9", "4/10", "4/13", "4/14", "4/15", "4/16", "4/17", "4/20", "4/21", "4/22", "4/23", "4/24", "4/27", "4/28", "4/30", "5/1", "5/7", "5/8", "5/11", "5/12", "5/13", "5/14", "5/15", "5/18", "5/19", "5/20", "5/21", "5/22", "5/25", "5/26", "5/27", "5/28", "5/29", "6/1", "6/2", "6/3", "6/4", "6/5", "6/8", "6/9", "6/10", "6/11", "6/12", "6/15", "6/16", "6/17", "6/18", "6/19", "6/22", "6/23", "6/24", "6/25", "6/26", "6/29", "6/30", "7/1", "7/2", "7/3", "7/6", "7/7", "7/8", "7/9", "7/10", "7/13", "7/14", "7/15", "7/16", "7/17", "7/21", "7/22", "7/23", "7/24", "7/27", "7/28", "7/29", "7/30", "7/31", "8/3", "8/4", "8/5", "8/6", "8/7", "8/10", "8/12", "8/13", "8/14", "8/17", "8/18", "8/19", "8/20", "8/21", "8/24", "8/25", "8/26", "8/27", "8/28", "8/31", "9/1", "9/2", "9/3", "9/4", "9/7", "9/8", "9/9", "9/10", "9/11", "9/14", "9/15", "9/16", "9/17", "9/18", "9/24", "9/25", "9/28", "9/29", "9/30", "10/1", "10/2", "10/5", "10/6", "10/7", "10/8", "10/9", "10/13", "10/14", "10/15", "10/16", "10/19", "10/20", "10/21", "10/22", "10/23", "10/26", "10/27", "10/28", "10/29", "10/30", "11/2", "11/4", "11/5", "11/6", "11/9", "11/10", "11/11", "11/12", "11/13", "11/16", "11/17", "11/18", "11/19", "11/20", "11/24", "11/25", "11/26", "11/27", "11/30", "12/1", "12/2", "12/3", "12/4", "12/7", "12/8", "12/9", "12/10", "12/11"], "series": [{"name": "騰落レシオ", "v": [120.6, 110.9, 124.4, 124.3, 124.6, 123.6, 126.7, 124.7, 129.1, 129.8, 117.8, 116.5, 112.1, 112.0, 112.2, 118.9, 124.9, 127.9, 120.9, 117.6, 112.4, 110.7, 116.1, 112.0, 114.5, 119.2, 127.9, 127.3, 137.2, 131.0, 129.1, 122.5, 122.6, 117.7, 118.3, 118.1, 120.5, 114.3, 113.6, 116.7, 110.7, 120.7, 122.1, 124.5, 128.3, 140.7, 139.8, 134.9, 132.5, 133.3, 126.5, 125.9, 124.2, 116.7, 117.7, 122.0, 128.5, 142.7, 134.9, 122.8, 121.6, 126.8, 136.1, 125.3, 128.6, 135.3, 119.4, 112.1, 106.9, 107.1, 108.4, 95.9, 87.1, 96.2, 104.7, 105.3, 103.3, 93.1, 94.9, 101.7, 94.7, 97.2, 91.1, 96.4, 110.5, 113.4, 105.8, 100.6, 109.1, 103.8, 103.9, 104.5, 108.4, 109.1, 99.9, 89.3, 95.1, 101.3, 99.6, 90.4, 90.2, 92.0, 97.6, 100.8, 93.9, 101.9, 95.4, 94.8, 89.4, 86.7, 85.9, 89.9, 93.5, 93.8, 91.8, 88.0, 91.1, 93.7, 93.0, 95.4, 103.7, 101.2, 103.6, 95.0, 99.3, 99.1, 92.8, 96.4, 99.2, 96.2, 94.8, 98.1, 95.9, 101.3, 93.4, 96.7, 97.3, 97.0, 97.4, 97.7, 97.2, 102.8, 104.5, 112.7, 114.0, 105.2, 106.9, 104.3, 106.3, 110.1, 114.5, 114.7, 108.2, 109.3, 112.4, 111.3, 107.5, 117.6, 113.1, 121.7, 119.0, 114.4, 109.5, 105.5, 109.1, 114.7, 112.9, 107.7, 104.7, 107.6, 113.8, 113.7, 112.6, 109.3, 109.7, 108.2, 111.3, 117.0, 112.1, 111.1, 113.2, 116.4, 114.4, 108.8, 108.5, 110.8, 111.6, 112.1, 113.6, 110.2, 104.6, 105.3, 101.3, 102.3, 105.9, 100.9, 102.1, 109.1, 109.5, 98.7, 103.8, 102.6, 96.2, 98.3, 102.6, 98.3, 93.4, 92.1, 102.0, 99.1, 99.0, 105.5, 109.5, 106.8, 110.1, 109.2, 103.4, 109.8, 107.7, 100.6, 105.6, 106.4, 100.2, 101.8, 111.2, 96.2, 103.2, 111.7, 110.3, 109.2, 112.6, 115.8, 106.7, 101.0, 100.8, 95.3, 93.5, 94.4, 96.6, 97.1, 102.7, 109.1, 106.8, 111.3, 108.5, 104.6, 104.4, 105.7, 113.1, 102.1], "b": false, "c": "var(--s1)"}], "mode": "num", "ev": [], "base": 100, "duel": false}</script></div><p class='note'>騰落レシオは、120以上や70以下が「行き過ぎ」の目安としてよく使われますが、そこから向きが変わるとは限りません。いまの採用銘柄だけで数えているため、銘柄の入れ替えがあった昔の日ほど実際とずれます（そのため直近1年だけ出しています）。</p></section><section class='card'><h2>業種</h2><p class='tell'><span>このデータの読み方</span>この1か月の下げは、「金融」、「素材」、「技術」、「資本財・その他」、「運輸・公共」が引っぱっています。一方で「情報通信」、「消費」は上げていて、業種によって動きが大きくちがいます。</p><p>日経225の銘柄を7つのまとまりに分けた平均です（銘柄の大きさで重みを付けない単純平均）。1か月の成績の順に並べています。</p><div class='tbl'><table><tr><th>まとまり</th><th class='c'>1週間</th><th class='c'>1か月</th><th class='c'>3か月</th><th>1か月</th><th class='c'>25日線より上</th></tr><tr><td class='name'>情報通信 <span class='sub'>15銘柄</span></td><td class='c pos'>+0.8%</td><td class='c pos'>+4.7%</td><td class='c pos'>+10.7%</td><td style='min-width:110px'><div class="bar"><span class="pos" style="left:50%;width:18.9%"></span></div></td><td class='c'>93%</td></tr><tr><td class='name'>消費 <span class='sub'>40銘柄</span></td><td class='c neg'>-1.8%</td><td class='c pos'>+0.3%</td><td class='c pos'>+9.8%</td><td style='min-width:110px'><div class="bar"><span class="pos" style="left:50%;width:1.3%"></span></div></td><td class='c'>40%</td></tr><tr><td class='name'>運輸・公共 <span class='sub'>20銘柄</span></td><td class='c neg'>-1.4%</td><td class='c neg'>-1.3%</td><td class='c pos'>+1.5%</td><td style='min-width:110px'><div class="bar"><span class="neg" style="left:44.6%;width:5.4%"></span></div></td><td class='c'>35%</td></tr><tr><td class='name'>資本財・その他 <span class='sub'>34銘柄</span></td><td class='c neg'>-0.4%</td><td class='c neg'>-3.1%</td><td class='c neg'>-5.4%</td><td style='min-width:110px'><div class="bar"><span class="neg" style="left:37.2%;width:12.8%"></span></div></td><td class='c'>59%</td></tr><tr><td class='name'>技術 <span class='sub'>47銘柄</span></td><td class='c neg'>-3.7%</td><td class='c neg'>-4.3%</td><td class='c neg'>-12.2%</td><td style='min-width:110px'><div class="bar"><span class="neg" style="left:32.4%;width:17.6%"></span></div></td><td class='c'>34%</td></tr><tr><td class='name'>素材 <span class='sub'>49銘柄</span></td><td class='c neg'>-4.1%</td><td class='c neg'>-7.4%</td><td class='c neg'>-12.3%</td><td style='min-width:110px'><div class="bar"><span class="neg" style="left:19.8%;width:30.2%"></span></div></td><td class='c'>14%</td></tr><tr><td class='name'>金融 <span class='sub'>20銘柄</span></td><td class='c neg'>-5.1%</td><td class='c neg'>-7.6%</td><td class='c neg'>-10.3%</td><td style='min-width:110px'><div class="bar"><span class="neg" style="left:19.3%;width:30.7%"></span></div></td><td class='c'>10%</td></tr></table></div><div class='two'><div><h3>この1か月で上げた業種（2銘柄以上）</h3><ol><li>情報通信（15銘柄） <b class='pos'>+4.7%</b></li><li>ガス（2銘柄） <b class='pos'>+4.2%</b></li><li>食品（10銘柄） <b class='pos'>+2.7%</b></li><li>医薬品（9銘柄） <b class='pos'>+2.4%</b></li><li>その他金融（3銘柄） <b class='pos'>+1.8%</b></li></ol></div><div><h3>この1か月で下げた業種（2銘柄以上）</h3><ol><li>非鉄・金属（9銘柄） <b class='neg'>-17.6%</b></li><li>銀行（10銘柄） <b class='neg'>-11.9%</b></li><li>石油（2銘柄） <b class='neg'>-11.3%</b></li><li>証券（2銘柄） <b class='neg'>-10.1%</b></li><li>商社（7銘柄） <b class='neg'>-8.8%</b></li></ol></div></div></section></div><section class='card'><h2>これまでのレポート</h2><ul><li><a href='market_2026-12-04.html'>12月4日までの相場</a></li><li><a href='market_2026-11-27.html'>11月27日までの相場</a></li></ul></section>
+<footer><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p></footer>
+</div><nav class="tabbar"><a href="ai.html"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg>AI運用</a><a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg>順位</a><a href="zukan.html"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>図鑑</a><a href="market.html" class=on><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>相場</a><a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>ルール</a></nav>
+<script>
+document.querySelectorAll('.tabs,.seg').forEach(function(t){
+  var group=t.dataset.group, isSeg=t.classList.contains('seg');
+  t.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(ev){
+      t.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+      document.querySelectorAll('[data-pane="'+group+'"]').forEach(function(p){p.hidden=p.dataset.key!==b.dataset.key});
+      if(isSeg && ev.isTrusted){
+        try{history.replaceState(null,'','#'+b.dataset.key)}catch(e){}
+        var y=t.getBoundingClientRect().top+window.scrollY-60;
+        if(window.scrollY>y) window.scrollTo(0,y);
+      }
+    });
+  });
+});
+(function(){var h=location.hash.slice(1);if(!h)return;
+  var b=document.querySelector('.seg button[data-key="'+h+'"]');if(b)b.click();})();
+document.querySelectorAll('.filters').forEach(function(f){
+  f.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){
+      f.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+      var v=b.dataset.f;
+      document.querySelectorAll(f.dataset.target).forEach(function(el){
+        var k=el.dataset.kind;el.hidden=!(v==='all'||k===v||k==='bench');});
+    });
+  });
+});
+</script>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+function nice(r){var p=Math.pow(10,Math.floor(Math.log10(r))),f=r/p;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p;}
+function fv(d,v){if(v==null)return '-';if(d.mode==='log'||d.mode==='yen')return Math.round(v).toLocaleString()+'万円';
+  if(d.mode==='lvl')return Math.round(v)+'%';if(d.mode==='num')return v.toFixed(0);
+  return (v>0?'+':v<0?'-':'')+Math.abs(v).toFixed(1)+'%';}
+function draw(box){
+  var d=box._d,plot=box.querySelector('.plot'),W=plot.clientWidth;if(!W||box._w===W)return;box._w=W;
+  var old=plot.querySelector('svg');if(old)old.remove();
+  var H=W<520?230:290,m={l:W<520?46:54,r:10,t:8,b:24},n=d.dates.length,log=d.mode==='log';
+  var all=[];d.series.forEach(function(s){s.v.forEach(function(v){if(v!=null)all.push(v)})});
+  var lo=Math.min.apply(null,all),hi=Math.max.apply(null,all),ticks=[];
+  if(log){lo*=0.85;hi*=1.15;[10,20,50,100,200,500,1000,2000,5000,10000,20000].forEach(function(t){if(t>=lo&&t<=hi)ticks.push(t)});}
+  else if(d.mode==='lvl'){lo=0;hi=100;ticks=[0,25,50,75,100];}
+  else if(d.mode==='yen'){var st=nice(hi/4||1);lo=0;hi=Math.ceil(hi/st)*st;for(var t=0;t<=hi+1e-9;t+=st)ticks.push(Math.round(t));}
+  else if(d.mode==='num'){var st=nice((hi-lo)/4||1);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
+    for(var t=lo;t<=hi+1e-9;t+=st)ticks.push(Math.round(t*100)/100);}
+  else{lo=Math.min(lo,0);hi=Math.max(hi,0);var st=nice((hi-lo)/4||1);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
+    for(var t=lo;t<=hi+1e-9;t+=st)ticks.push(Math.round(t*100)/100);}
+  var f=log?Math.log:function(v){return v};
+  var x=function(i){return m.l+(W-m.l-m.r)*(n<2?0:i/(n-1))};
+  var y=function(v){return m.t+(H-m.t-m.b)*(1-(f(v)-f(lo))/(f(hi)-f(lo)))};
+  var svg=el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,'class':'lc',role:'img','aria-label':d.title});
+  plot.insertBefore(svg,plot.firstChild);
+  var yen=d.mode==='yen';
+  var base=log?100:yen?0:d.mode==='lvl'?50:d.mode==='num'?(d.base==null?null:d.base):0;
+  ticks.forEach(function(t){var yy=y(t);
+    el('line',{x1:m.l,x2:W-m.r,y1:yy,y2:yy,'class':t===base?'g0':'g'},svg);
+    var tx=el('text',{x:m.l-8,y:yy+4,'text-anchor':'end'},svg);
+    tx.textContent=(log||yen)?(t>=10000?(t/10000)+'億':t===0?'0':t.toLocaleString()+'万'):d.mode==='lvl'?t+'%':d.mode==='num'?t:(t>0?'+':'')+t+'%';});
+  var k=Math.min(n,W<520?4:6),seen={};
+  if(log||yen){var yb=[];for(var i=1;i<n;i++)if(d.xl[i]!==d.xl[i-1])yb.push(i);var stp=Math.ceil(yb.length/(W<520?5:10))||1;
+    yb.forEach(function(i,q){if(q%stp)return;var xx=x(i);el('line',{x1:xx,x2:xx,y1:H-m.b,y2:H-m.b+4,'class':'g0'},svg);
+      var tx=el('text',{x:xx,y:H-6,'text-anchor':'middle'},svg);tx.textContent=d.xl[i];});k=0;}
+  for(var j=0;j<k;j++){var i=Math.round(j*(n-1)/Math.max(k-1,1));if(seen[d.xl[i]])continue;seen[d.xl[i]]=1;
+    var tx=el('text',{x:x(i),y:H-6,'text-anchor':j===0?'start':j===k-1?'end':'middle'},svg);tx.textContent=d.xl[i];}
+  var evs=d.ev||[];
+  evs.forEach(function(e,k){var xx=x(e.i);el('line',{x1:xx,x2:xx,y1:m.t+16,y2:H-m.b,'class':'evl'},svg);
+    el('circle',{cx:xx,cy:m.t+8,r:8,'class':'evc'},svg);var tx=el('text',{x:xx,y:m.t+11.5,'text-anchor':'middle','class':'evn'},svg);tx.textContent=k+1;});
+  if(d.duel&&d.series.length===2){var sm=d.series[0].b?d.series[1]:d.series[0],sb=d.series[0].b?d.series[0]:d.series[1],run=[],sg=0;
+    var flush=function(){if(run.length>1){var p='M'+run.map(function(i){return x(i).toFixed(1)+','+y(sm.v[i]).toFixed(1)}).join('L')
+      +'L'+run.slice().reverse().map(function(i){return x(i).toFixed(1)+','+y(sb.v[i]).toFixed(1)}).join('L')+'Z';
+      el('path',{d:p,'class':'duel '+(sg>0?'up':'dn')},svg);}run=[];};
+    for(var i=0;i<n;i++){var a=sm.v[i],b=sb.v[i];if(a==null||b==null){flush();sg=0;continue}
+      var g=a>=b?1:-1;if(g!==sg&&run.length){var last=run[run.length-1];flush();run=[last];}sg=g;run.push(i);}flush();}
+  var paths=[];
+  d.series.forEach(function(s,si){var p='',pen=false;
+    s.v.forEach(function(v,i){if(v==null){pen=false;return}p+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1);pen=true;});
+    var e=el('path',{d:p,'class':'s'+(s.b?' b':'')},svg);e.style.stroke=s.c;e.dataset.i=si;paths.push(e);});
+  paths.forEach(function(p){if(d.series[p.dataset.i].b)svg.appendChild(p)});
+  var xh=el('line',{y1:m.t,y2:H-m.b,'class':'xh',visibility:'hidden'},svg),dots=[];
+  d.series.forEach(function(s){var c=el('circle',{r:4.5,'class':'d',visibility:'hidden'},svg);c.style.fill=s.c;dots.push(c)});
+  var tip=box.querySelector('.tip');
+  function show(px){var i=Math.max(0,Math.min(n-1,Math.round((px-m.l)/(W-m.l-m.r)*(n-1))));
+    var xx=x(i);xh.setAttribute('x1',xx);xh.setAttribute('x2',xx);xh.setAttribute('visibility','visible');
+    d.series.forEach(function(s,si){var v=s.v[i];if(v==null){dots[si].setAttribute('visibility','hidden');return}
+      dots[si].setAttribute('cx',xx);dots[si].setAttribute('cy',y(v));dots[si].setAttribute('visibility','visible');});
+    tip.textContent='';var h=document.createElement('div');h.className='h';h.textContent=d.dates[i];tip.appendChild(h);
+    var near=null,nd=1e9;evs.forEach(function(e,k){var dd=Math.abs(x(e.i)-xx);if(dd<=10&&dd<nd){nd=dd;near=[e,k]}});
+    if(near){var ee=document.createElement('div');ee.className='ev';ee.textContent=(near[1]+1)+'. '+near[0].t;tip.appendChild(ee);}
+    d.series.map(function(s,si){return [s.v[i],si]}).filter(function(a){return a[0]!=null})
+     .sort(function(a,b){return b[0]-a[0]}).forEach(function(a){var s=d.series[a[1]];
+      var r=document.createElement('div');r.className='r';var ic=document.createElement('i');if(s.b)ic.className='b';
+      ic.style.borderTopColor=s.c;var b=document.createElement('b');b.textContent=fv(d,a[0]);
+      var sp=document.createElement('span');sp.textContent=s.name;r.appendChild(ic);r.appendChild(b);r.appendChild(sp);tip.appendChild(r);});
+    tip.hidden=false;var tw=tip.offsetWidth;tip.style.left=(xx+14+tw>W?Math.max(0,xx-14-tw):xx+14)+'px';}
+  function hide(){xh.setAttribute('visibility','hidden');dots.forEach(function(c){c.setAttribute('visibility','hidden')});tip.hidden=true;}
+  var hit=el('rect',{x:m.l,y:0,width:W-m.l-m.r,height:H,fill:'transparent'},svg);
+  hit.addEventListener('pointermove',function(e){var r=svg.getBoundingClientRect();show(e.clientX-r.left)});
+  hit.addEventListener('pointerdown',function(e){var r=svg.getBoundingClientRect();show(e.clientX-r.left)});
+  hit.addEventListener('pointerleave',hide);
+  box._paths=paths;box._svg=svg;applyHl(box);
+}
+function applyHl(box){var h=box._hl;if(!box._svg)return;box._svg.classList.toggle('hl',h!=null);
+  box._paths.forEach(function(p){p.classList.toggle('on',String(h)===p.dataset.i)});
+  box.querySelectorAll('.lg button').forEach(function(b){b.classList.toggle('on',String(h)===b.dataset.i)});}
+document.querySelectorAll('.chartbox').forEach(function(box){
+  box._d=JSON.parse(box.querySelector('script[type="application/json"]').textContent);box._hl=null;box._lock=null;
+  var lg=box.querySelector('.lg'),d=box._d;
+  d.series.forEach(function(s,si){var b=document.createElement('button');b.type='button';b.dataset.i=si;
+    var ic=document.createElement('i');if(s.b)ic.className='b';ic.style.borderTopColor=s.c;
+    var nm=document.createElement('span');nm.textContent=s.name;var v=document.createElement('b');
+    var last=null;for(var i=s.v.length-1;i>=0;i--){if(s.v[i]!=null){last=s.v[i];break}}v.textContent=fv(d,last);
+    b.appendChild(ic);b.appendChild(nm);b.appendChild(v);
+    b.addEventListener('mouseenter',function(){if(box._lock==null){box._hl=si;applyHl(box)}});
+    b.addEventListener('mouseleave',function(){if(box._lock==null){box._hl=null;applyHl(box)}});
+    b.addEventListener('click',function(){box._lock=box._lock===si?null:si;box._hl=box._lock;applyHl(box)});
+    lg.appendChild(b);});
+  if(window.ResizeObserver)new ResizeObserver(function(){draw(box)}).observe(box.querySelector('.plot'));
+  draw(box);
+});
+})();
+</script>
+<script>(function(){
+document.querySelectorAll('.row .rk').forEach(function(e){if(['1','2','3'].indexOf(e.textContent.trim())>=0)e.classList.add('top')});
+if(document.querySelector('.seg,.zk-grid'))return;
+var w=document.querySelector('.wrap');if(!w)return;
+var hs=[].slice.call(w.querySelectorAll('h2')).filter(function(h){return !h.closest('details,.row,.toc')&&h.offsetParent!==null&&!h.classList.contains('mk-more')});
+if(hs.length<4)return;
+var t=document.createElement('nav');t.className='toc';t.setAttribute('aria-label','このページの目次');
+hs.forEach(function(h,i){h.id=h.id||('s'+i);var a=document.createElement('a');a.href='#'+h.id;
+a.textContent=h.textContent.replace(/[（(].*$/,'').trim().slice(0,14);t.appendChild(a)});
+var first=w.querySelector('.zk-head,.mk h1,h1');var anchor=first&&first.closest('.mk')?first.parentNode.querySelector('p.lead')||first:first;
+if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(t,anchor.nextSibling);else w.insertBefore(t,w.firstChild);
+var hd=document.querySelector('header.site');function top(){t.style.top=(hd&&getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px'}
+top();addEventListener('resize',top);
+var links=t.querySelectorAll('a');
+function on(){var y=(hd?hd.offsetHeight:0)+t.offsetHeight+30,k=0;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<y)k=i});
+links.forEach(function(a,i){var o=i===k;if(o!==a.classList.contains('on')){a.classList.toggle('on',o);if(o)t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2}})}
+addEventListener('scroll',on,{passive:true});on();
+})();</script><script>(function(){var els=document.querySelectorAll('[data-to]');if(!els.length)return;
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+els.forEach(function(el){var to=+el.getAttribute('data-to');if(rm||!(to>0))return;var t0=null,d=1400,fr=+(el.getAttribute('data-from')||0),dl=+(el.getAttribute('data-delay')||0);
+function f(t){if(!t0)t0=t;var q=Math.min(1,(t-t0)/d);q=1-Math.pow(1-q,3);el.textContent=Math.round(fr+(to-fr)*q).toLocaleString();
+if(q<1)requestAnimationFrame(f)}el.textContent=fr.toLocaleString();setTimeout(function(){requestAnimationFrame(f)},dl)})})();</script></body></html>
