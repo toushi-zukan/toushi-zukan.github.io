@@ -601,6 +601,11 @@ body{background:var(--bg)}
 /* 2026-12-11 ユーザー「サイトも囲いわかりやすくして」：囲いの線を太く・明るく、カードの上に少し光 */
 :root[data-theme="dark"] .card,:root[data-theme="dark"] .fc,:root[data-theme="dark"] .rg-c,:root[data-theme="dark"] .hero,:root[data-theme="dark"] [class*="zk-card"],:root[data-theme="dark"] .aitop{border:1.5px solid var(--line)!important;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 6px 18px rgba(0,0,0,.35)}
 :root[data-theme="dark"] .rg-c{border-color:#3a4352!important}
+/* 2026-12-11 ユーザー「日経平均の予想も色かえて」：値幅の予想の枠を青系にして、ほかの枠と見分けやすく */
+:root[data-theme="dark"] #rg{background:linear-gradient(180deg,#0f1c30,#0c1522)!important;border-color:#3d6fb5!important}
+:root[data-theme="dark"] #rg .fc-t{color:#8fc1ff}
+:root[data-theme="dark"] #rg .rg-c{background:#132439!important;border-color:#2c4f80!important}
+:root[data-theme="dark"] #rg .rg-v em{color:#8fc1ff}
 
 header.site{background:#ffb000;border-bottom:0}
 header.site .logo,header.site .logo:hover{color:#000;font-family:ui-monospace,Consolas,"Noto Sans JP",monospace;letter-spacing:.06em}
