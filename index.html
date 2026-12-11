@@ -628,7 +628,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Noto Sans JP",monospace}
 <div class="hero-go"><a class="p" href="zukan.html#find">3つの質問で手法をさがす</a><a href="zukan.html">図鑑で全手法を見る</a></div>
 <a class='hero-today' href='#rank'><span>今日いちばん増えた手法</span><b>No.120 3%高く始まり伸びない株を空売り</b><em class='pos'>+3.5%</em></a>
 </div></section>
-<div class='rp-col'><section class='fc'><div class='fc-h'><span class='fc-t'>今朝の手法予想 12/11</span><span class='fc-m'>通算正答率 52.1%（25/48）</span></div><p class='fc-c'>前の夜：米国株 -2.9%・半導体 -4.7%・ドル円 +0.5%</p><p class='fc-cf'><b class='cf-h'>正答理論値 79.4%</b></p><div class='fc-g'><div><span class='k'>強そうな手法</span><a href='m5.html'><span>ボリンジャーバンドの下限割れを買う</span></a><a href='m169.html'><span>安値の近くで十字線が出たら買う</span></a><a href='m192.html'><span>13週平均が26週平均を上に抜けたら買う</span></a></div><div><span class='k'>弱そうな手法</span><a href='m52.html'><span>先月いちばん下げた5社を毎月持つ</span></a><a href='m63.html'><span>陽線が3本続いたら買う</span></a><a href='m146.html'><span>3か月でいちばん下げた5社を毎月持つ</span></a></div></div><div class='fc-ans'><span class='fc-ak'>今日の結果</span><b class='fc-v wait'>夕方に出ます</b></div><div class='fc-hist'><span class='fc-ak'>これまで</span><div><span class='fc-d hit' title='2026-12-01'>12/1<i>5/6</i></span><span class='fc-d miss' title='2026-12-02'>12/2<i>2/6</i></span><span class='fc-d miss' title='2026-12-03'>12/3<i>1/6</i></span><span class='fc-d miss' title='2026-12-04'>12/4<i>0/6</i></span><span class='fc-d hit' title='2026-12-07'>12/7<i>5/6</i></span><span class='fc-d miss' title='2026-12-08'>12/8<i>1/6</i></span><span class='fc-d hit' title='2026-12-09'>12/9<i>6/6</i></span><span class='fc-d hit' title='2026-12-10'>12/10<i>5/6</i></span></div></div><a class='fc-more' href='#fp'>これまでの予想</a><p class='fc-n'>手法についての予想で、売買のすすめではありません。</p></section></div></div>
+<div class='rp-col'><section class='fc' id='rg'><div class='fc-h'><span class='fc-t'>日経平均 値幅の予想（12/11の大引けから）</span><span class='fc-m'>12月11日から記録</span></div><p class='fc-cf'><b class='cf-m'>荒れやすい</b>今の値動きの荒さは、過去5年で上から11%のところ（12/11の大引け 57,565円）</p><div class='fc-g'><div><span class='k'>次の営業日（12/14の大引け）</span><a><span>55,998〜59,132円</span><b>±2.7%</b></a></div><div><span class='k'>1週間後（12/18の大引け）</span><a><span>54,061〜61,068円</span><b>±6.1%</b></a></div></div><div class='fc-ans'><span class='fc-ak'>答え合わせ</span><b class='fc-v wait'>12/14の大引けのあと</b></div><details class='intro'><summary>どうやって出す？</summary><ul><li>上がる・下がるではなく、<b>80%の確率で大引けが入る範囲</b>を出します。10回に2回は外れる前提の幅です。</li><li>日経平均の毎日の動きの大きさを、新しい日ほど重く平均して出します（大引けまでの値だけを使います）。</li><li>過去の試し算では、範囲に入った割合は2010〜2022年 80.1%、2023年以降 80.1%（1週間は80.2%・81.3%）でした。</li><li>「荒れやすい」と出た日（上位2割）の実際の動きは平均1.39%、「静か」（下位2割）は0.67%でした。</li><li>毎日の予想は上書きせずに記録し、その日の大引けで答え合わせします。</li></ul></details><a class='fc-more' href='#fp'>前の手法予想の記録（12/11で終了）</a><p class='fc-n'>どれくらい動くかの目安で、上がる・下がるの予想や売買のすすめではありません。</p></section></div></div>
 
 <details class="intro"><summary>はじめての方へ：このサイトについて</summary>
 <p>ネットや本でよく見る日本株の投資手法を、<b>同じ条件・仮想資金100万円ずつ</b>で毎日動かしています。
@@ -664,8 +664,11 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Noto Sans JP",monospace}
 .fp-cell th{font-size:12px;color:var(--sub);font-weight:500}.fp-cell .l{text-align:left}
 </style>
 
-<h2 id="fp">手法予想の記録</h2>
-<p class="lead">毎朝の予想を上書きせずにためて、大引けのあとに結果を出しています。</p>
+<h2 id="fp">手法予想の記録（2026年12月11日で終了）</h2>
+<p class="lead">毎朝の予想を上書きせずにためて、大引けのあとに結果を出していました。記録はそのまま残しています。</p>
+<p class="note"><b>終えた理由</b>：当たりの多くは、夜のあいだの米国株や先物の動きを読んだ分で、その分は寄り付きの値段にもう出ています。
+過去の試し算で「寄り付きから大引け」を当てると約50%（でたらめと同じ）で、朝に知っても乗れない予想でした。
+12月12日からは、上がる・下がるではなく「どれくらい動くか」を予想する<a href="#rg">値幅の予想</a>に置きかえました。</p>
 <div class='fp-sum'><div><span class='k'>予想した日（いまのやり方）</span><b>8<small> 日</small></b><small>結果が出た日</small></div><div><span class='k'>当たった手法</span><b>25<small> / 48</small></b><small>1日6手法</small></div><div><span class='k'>通算正答率</span><b>52%</b><small>第4版の過去の確かめでは64.9%</small></div><div><span class='k'>実際と正答理論値（8日）</span><b>52.1%<small> / 正答理論値 80.3%</small></b><small>12月7日までは、同じ式をあとから当てはめた参考の値</small></div></div>
 <details class="intro"><summary>予想の決め方</summary>
 <ul><li>前の日の大引けで各手法が持っている株と、その金額の割合を使います（株を持っていない手法は外します）。</li>
