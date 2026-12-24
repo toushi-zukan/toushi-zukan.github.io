@@ -684,7 +684,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <h1>ルールと記録</h1>
 <p class="lead">「投資手法の格付け機関」として、煽らず、ごまかさず、勝ちも負けも全部公開することを決まりにしています。</p>
 <a class="wkb" href="records.html"><span class="wkb-k">全取引の記録</span><span class="wkb-t">仮想資金で売買した取引を、勝ちも負けも全部</span><span class="wkb-go">見る ›</span></a>
-<h2>共通の条件</h2>
+<style>h2[id]{scroll-margin-top:76px}.toc{margin:18px 0;border:1px solid var(--line);border-radius:12px;padding:12px 16px 6px}.toc b{font-size:14px;color:var(--sub)}.toc a{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--line);line-height:1.5;text-decoration:none}.toc b+a{border-top:0}@media(min-width:820px){.toc div{columns:2;column-gap:28px}.toc a{break-inside:avoid}}</style><nav class='toc' aria-label='このページの中'><b>このページの中</b><div><a href='#s1'>共通の条件<span aria-hidden='true'>↓</span></a><a href='#s2'>順位と格付けの決め方<span aria-hidden='true'>↓</span></a><a href='#s3'>過去の検証について<span aria-hidden='true'>↓</span></a><a href='#s4'>広告とお金<span aria-hidden='true'>↓</span></a><a href='#naoshi'>まちがいと、直した記録<span aria-hidden='true'>↓</span></a><a href='#s6'>判断はすべてルールで決まります<span aria-hidden='true'>↓</span></a><a href='#s7'>この検証で扱っていないもの<span aria-hidden='true'>↓</span></a><a href='#s8'>データの限界<span aria-hidden='true'>↓</span></a><a href='#s9'>注意<span aria-hidden='true'>↓</span></a><a href='#s10'>用語集<span aria-hidden='true'>↓</span></a></div></nav><h2 id='s1'>共通の条件</h2>
 <div class="card"><ul>
 <li>各手法に仮想資金100万円。実際の注文は一切出していません（証券会社にはつないでいません）</li>
 <li>対象は日経225の採用銘柄。現物の買いのみ。ただしデイトレは空売り（株を借りて先に売り、その日のうちに買い戻す）も使う。空売りでも1銘柄は資金の1/5まで、合計は資金の範囲までで、借りたお金で金額を増やすことはしない</li>
@@ -696,7 +696,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <li>配当は受け取る。株式分割は株数と値段を調整する</li>
 <li>日経225放置は、受け取った配当を現金で置いておく（買い増さない）。買い増した場合は10年で約397万円（2016年11月〜2026年11月6日）</li>
 </ul></div>
-<h2>順位と格付けの決め方</h2>
+<h2 id='s2'>順位と格付けの決め方</h2>
 <div class="card"><ul>
 <li>点数＝リターン÷最大下落。大きく増えても途中で大きく減る手法は点数が下がります（下落は最低1%として計算）</li>
 <li>リターンがマイナスのときは、下落が大きいほど点数が低くなるように計算します</li>
@@ -704,14 +704,14 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <li>期間は「直近1か月」と「通算」の2つ</li>
 <li>成績が悪くても手法は外しません。全部の手法を毎日記録し続けます。新しい手法は不定期に加えます</li>
 </ul></div>
-<h2>過去の検証について</h2>
+<h2 id='s3'>過去の検証について</h2>
 <div class="card"><ul>
 <li>過去10年を、前半7年（ルールの確認用）と後半3年（答え合わせ用）に分けています</li>
 <li>銘柄は「その時点で日経225に採用されていた銘柄」。日経の公表資料から入れ替えの履歴をさかのぼって作りました</li>
 <li>上場廃止になった一部の銘柄は株価が手に入らず、生存者バイアス（成績がよく見える偏り）は完全には除けていません</li>
 <li>デイトレは5分足が直近60日分しか手に入らないため、その期間だけの参考値です</li>
 </ul></div>
-<h2>広告とお金</h2>
+<h2 id='s4'>広告とお金</h2>
 <div class="card"><p>広告・紹介リンク（クリックや口座開設でお金が入るリンク）は、1つものせていません。</p></div>
 <h2 id="naoshi">まちがいと、直した記録</h2>
 <div class="card"><p>数字のまちがいを見つけたら、直して、ここに残します。</p><ul>
@@ -721,7 +721,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <li><b>2026年12月22日</b>　積立の試算：2019年5月の1週間分が抜けていました。約3,700万円→約3,500万円。</li>
 <li><b>2026年12月22日</b>　順位表の「日経225との差」：手法を始めた日より前から数えていました。20の手法で、勝ち負けが逆になっていました。</li>
 </ul></div>
-<h2>判断はすべてルールで決まります</h2>
+<h2 id='s6'>判断はすべてルールで決まります</h2>
 <div class="card"><p>どの手法も、売り買いの判断は100%ルール（プログラム）で決まり、人が途中で手を加えることはありません。
 同じデータを使えば、だれが何度やっても同じ判断になります。</p>
 <p>ただし、もとの手法の説明があいまいなところは、検証を始める前に次のように<b>定義を補いました</b>。
@@ -744,7 +744,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <tr><td class=l>途中から加えた手法</td><td class=l>-</td><td class=l>加えた日から100万円で始める。「日経225との差」は加えた日からの日経225と比べる</td></tr>
 <tr><td class=l>全手法共通</td><td class=l>-</td><td class=l>1銘柄は資産の1/5まで／買いの合図が多い日は売買代金の大きい順／同じ日に損切りと利確の両方に届いたら損切りが先</td></tr>
 </table></div></div>
-<h2>この検証で扱っていないもの</h2>
+<h2 id='s7'>この検証で扱っていないもの</h2>
 <div class="card"><p>ルールにできないものは扱っていません。つまり、この格付けは「<b>その手法をルールどおり機械的に続けたらどうなるか</b>」の記録です。
 同じ名前の手法でも、経験のある人が自分の判断を加えて使った場合の成績とは別物です。</p><ul>
 <li>ニュースや材料の中身（決算の良し悪しは、値動きと出来高で代わりに判断しています）</li>
@@ -752,15 +752,15 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <li>板（買い注文・売り注文の並び）や歩み値</li>
 <li>「今日は見送る」といった、その場の判断</li>
 </ul></div>
-<h2>データの限界</h2>
+<h2 id='s8'>データの限界</h2>
 <div class="card"><ul>
 <li>株価は無料で手に入るデータを使っています。まれに誤った値があり、前後と比べて極端にずれた日は除いています</li>
 <li>デイトレは5分足で計算するため、5分の中でどちらが先に動いたかは分かりません。損切りと利確の両方に届いた足は、損切りが先とみなします</li>
 </ul></div>
-<h2>注意</h2>
+<h2 id='s9'>注意</h2>
 <div class="note">仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。
 このサイトは投資助言を行うものではありません。投資の判断はご自身の責任でお願いします。</div>
-<h2>用語集</h2>
+<h2 id='s10'>用語集</h2>
 <dl class="gl"><dt>最大下落</dt><dd>途中で一番減ったときの幅。初心者はまずここを見よう</dd><dt>勝率</dt><dd>利益で終わった取引の割合。勝率が低くても、勝ちが大きければ資産は増える</dd><dt>プロフィットファクター</dt><dd>利益の合計÷損失の合計。1を超えると、ここまでは利益が多い</dd><dt>損切り</dt><dd>損が広がる前に決めた値で売ること。どの手法も1回の損は資金の1%までに決めている</dd><dt>スリッページ</dt><dd>注文した値と実際の約定値のずれ。この検証では片道0.1%を差し引いている</dd><dt>移動平均線</dt><dd>過去N日の終値の平均をつないだ線。5日線は短期、25日線は中期の流れを表す</dd><dt>ゴールデンクロス</dt><dd>短い移動平均線が長い線を下から上に抜けること</dd><dt>RSI</dt><dd>上げ下げの勢いを0〜100で表す指標。低いほど売られすぎとされる</dd><dt>ボリンジャーバンド</dt><dd>平均からのばらつき（σ）で描く帯。-2σの外に出るのは珍しい動き</dd><dt>ATR</dt><dd>1日の値動きの平均的な大きさ。損切りの幅を決めるのに使う</dd><dt>一目均衡表</dt><dd>転換線・基準線・雲などで相場の状態を見る日本生まれの指標</dd><dt>出来高</dt><dd>その日に売買された株数。急に増えるのは注目が集まったサイン</dd><dt>窓（ギャップ）</dt><dd>前日の値幅から離れて始まり、チャートに空白ができること</dd><dt>モメンタム</dt><dd>最近よく上がった銘柄がしばらく上がり続けやすい、という考え方</dd><dt>ベンチマーク</dt><dd>比べる基準。ここでは日経225を買って放っておいた場合</dd><dt>フォワードテスト</dt><dd>未来の値を知らない状態で、毎日その場で判断を記録していく検証</dd><dt>生存者バイアス</dt><dd>今残っている銘柄だけで過去を調べると、成績がよく見えてしまう偏り</dd><dt>VWAP</dt><dd>その日の出来高で重みを付けた平均の約定値。デイトレの目安に使われる</dd><dt>ドローダウン</dt><dd>資産が直前の最高値からどれだけ減ったか</dd><dt>寄り付き</dt><dd>その日の最初の取引。この検証ではシグナルの翌営業日の寄り付きで約定する</dd></dl>
 
 <footer><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p>見た人の数を知るために、Cloudflare Web Analytics を使っています（Cookieは使いません）。</p></footer><script>(function(){var k='nocount',q=new URLSearchParams(location.search).get(k),m='';
