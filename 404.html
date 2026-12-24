@@ -816,9 +816,11 @@ if(document.querySelector('.seg,.zk-grid'))return;
 var w=document.querySelector('.wrap');if(!w)return;
 var hs=[].slice.call(w.querySelectorAll('h2')).filter(function(h){return !h.closest('details,.row,.toc')&&h.offsetParent!==null&&!h.classList.contains('mk-more')});
 if(hs.length<4)return;
+// 目次の短い名前（2026-12-25。前は14字で切れて、途中までしか読めなかった）
+var S={"判断はすべてルールで決まります": "判断はルールだけ", "5年持った時、何社で落ち着く？": "何社で落ち着く？", "日経平均は上がったのに、自分の株は下がった": "自分の株だけ下がった", "株でよく聞く話10個、確かめた結果": "よく聞く話10個", "「年末は、サンタが来て株が上がる」": "年末のサンタ", "「窓は埋まる」": "窓は埋まる", "「−2σを下回ったら買って、3〜5日後に売れば勝率8割」": "−2σで買う", "「決算前に上がった株は、材料出尽くしで下がる」": "決算の前に上がった株", "「何日も続けて下げたら、そろそろ反発する」": "続けて下げたら反発", "「暴落した日は、すぐ売ったほうが安全」": "暴落の日に売る", "「大きく上がる日だけ、持っていればいい」": "上がる日だけ持つ", "「ストップ高の次の日は上がる」": "ストップ高の次の日", "「配当の多い株は、暴落に強い」": "配当の多い株と暴落", "「権利落ちのあとは、配当より大きく下がる」": "権利落ちのあと", "「下ヒゲが長いと、買いのサイン」": "下ヒゲ", "「9月は株が下がりやすい」": "9月は下がる", "あなたが始めた年なら？": "始めた年ごと", "いちばん上がった10日だけ、持っていなかったら？": "上がった10日を逃すと", "上げ下げが同じで、順番だけ逆だったら？": "順番が逆なら", "米国株の10倍、円安の分はどれくらい？": "円安の分は？", "日経平均が上がったのは、昼と夜のどっち？": "昼と夜どっち？", "積立の日は、何日がいい？": "積立は何日？", "NISAの1800万円、5年で入れる？20年で入れる？": "NISAは5年か20年か"};
 var t=document.createElement('nav');t.className='toc';t.setAttribute('aria-label','このページの目次');
 hs.forEach(function(h,i){h.id=h.id||('s'+i);var a=document.createElement('a');a.href='#'+h.id;
-a.textContent=h.textContent.replace(/[（(].*$/,'').trim().slice(0,14);t.appendChild(a)});
+var x=h.textContent.trim(),y=x.replace(/[（(].*$/,'').trim();a.textContent=S[x]||(y.length>18?y.slice(0,17)+'…':y);t.appendChild(a)});
 var first=w.querySelector('.zk-head,.mk h1,h1');var anchor=first&&first.closest('.mk')?first.parentNode.querySelector('p.lead')||first:first;
 if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(t,anchor.nextSibling);else w.insertBefore(t,w.firstChild);
 var hd=document.querySelector('header.site');function top(){t.style.top=(hd&&getComputedStyle(hd).position==='sticky'?hd.offsetHeight:0)+'px'}
