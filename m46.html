@@ -85,7 +85,7 @@ svg.spark .ln{fill:none;stroke-width:1.6}svg.spark .ln.pos{stroke:var(--pos)}svg
 .gb div{background:var(--chip);border-radius:8px;padding:6px 10px}.gb .k{display:block;font-size:12.5px;color:var(--sub)}
 .spk{margin:8px 0}.spk .k{font-size:12.5px;color:var(--sub)}
 /* ---- アプリ風の見た目 ---- */
-html,body{overflow-x:hidden}
+html{overflow-x:hidden}body{overflow-x:hidden;overflow-x:clip}  /* 2026-12-25 両方hiddenだと、上の帯と目次がついて来ない */
 header.site{position:sticky;top:0;z-index:20;background:var(--bg);margin:0 -16px 12px;padding:12px 16px;
 align-items:center}
 .tabbar{display:none}
@@ -580,7 +580,8 @@ margin:0 -16px 12px;padding:8px 16px;border-bottom:1px solid var(--line)}
 .toc a{flex:none;font-size:13px;color:var(--sub);text-decoration:none;background:var(--card);border:1px solid var(--line);
 border-radius:999px;padding:4px 12px;white-space:nowrap}
 .toc a.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-h2[id],section[id]{scroll-margin-top:76px}
+h2[id],section[id]{scroll-margin-top:122px}
+@media(max-width:640px){header.site{position:static!important}.seg{top:0!important}h2[id],section[id]{scroll-margin-top:66px}}
 .in-top{padding:20px 2px 6px}.in-top h1{font-size:27px;line-height:1.45;margin:0;letter-spacing:.01em;word-break:keep-all;overflow-wrap:anywhere}
 .d3{margin:14px 0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:14px 16px}
 .d3-h{font-weight:800;font-size:17px;margin-bottom:8px}.d3 ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
