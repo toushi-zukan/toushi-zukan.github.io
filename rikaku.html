@@ -702,7 +702,7 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <div class="card"><h2>くらべていないこと</h2><p>毎年売る人が、下がる前に売れたかどうかは入れていません。どちらもずっと株を持ち続けた場合の、税金だけの差です。</p></div>
 <p class="note">数字は、始める月を1か月ずつずらした結果の真ん中。税率は20.315%、損は3年くりこし、最後は両方とも売った計算です。期間が重なっているので、別々の証拠ではありません。米国株はドルで計算し、配当の税金は引いていません。手数料なし。過去の結果で、売買のすすめではありません。</p>
 <p><a href="nanpin.html">ナンピンの計算</a>　<a href="tsumitate.html">毎月いくら積み立てたら？</a>　<a href="zukan.html">図鑑で見る</a></p>
-<style>.fe{display:block;font-size:14px;line-height:1.5;color:var(--neg);margin-top:4px;white-space:normal}.fe:empty{display:none}input[aria-invalid=true]{border:2px solid var(--neg)!important}</style>
+<style>label span.fe{display:block;font-weight:700;font-size:14px;line-height:1.5;color:var(--neg);margin-top:4px;white-space:normal}label span.fe:empty{display:none}input[aria-invalid=true]{border:2px solid var(--neg)!important}</style>
 <script>function FE(pre,R){var ok=true;Object.keys(R).forEach(function(k){var e=document.getElementById(pre+k),r=R[k],v=e.value.trim(),x=+v,m='';
 if(v==='')m=e.validity&&e.validity.badInput?'半角の数字で':'数字を入れてください';else if(!(x>=r[0]))m=r[0]>0&&r[0]<1?'0より大きい数で':r[0].toLocaleString()+'以上で';else if(x>r[1])m=r[1].toLocaleString()+'以下で';
 var id=pre+k+'-e',q=document.getElementById(id);if(!q){q=document.createElement('span');q.id=id;q.className='fe';q.setAttribute('role','status');e.parentNode.parentNode.appendChild(q);e.setAttribute('aria-describedby',id)}
