@@ -283,6 +283,8 @@ border-radius:10px;padding:8px 10px;font-size:12px;box-shadow:0 6px 20px rgba(16
 background:transparent;color:var(--ink);border-radius:8px;padding:3px 8px;cursor:pointer}
 .chartbox .lg button:hover,.chartbox .lg button.on{border-color:var(--line);background:var(--chip)}
 .chartbox .lg button b{font-weight:600;font-variant-numeric:tabular-nums}
+.chartbox .sw{min-height:44px;display:flex;gap:8px;margin:0 0 10px}.chartbox .sw button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.chartbox .sw button[aria-pressed=true]{background:var(--ink);color:var(--card);font-weight:700}.chartbox .swn{font-size:13px;line-height:1.6;color:var(--sub);margin:0 0 10px}
 
 .wkb{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;background:var(--card);border:1px solid var(--line);
  border-left:4px solid var(--accent);border-radius:12px;padding:12px 16px;margin:16px 0;color:var(--ink);text-decoration:none}
@@ -747,13 +749,14 @@ function draw(box){
     for(var t=lo;t<=hi+1e-9;t+=st)ticks.push(Math.round(t*100)/100);}
   else{lo=Math.min(lo,0);hi=Math.max(hi,0);var st=nice((hi-lo)/4||1);lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;
     for(var t=lo;t<=hi+1e-9;t+=st)ticks.push(Math.round(t*100)/100);}
+  if(d.lg&&!log&&ticks.indexOf(100)<0&&100/hi>0.07&&ticks.every(function(t){return Math.abs(t-100)/hi>0.07}))ticks.push(100);
   var f=log?Math.log:function(v){return v};
   var x=function(i){return m.l+(W-m.l-m.r)*(n<2?0:i/(n-1))};
   var y=function(v){return m.t+(H-m.t-m.b)*(1-(f(v)-f(lo))/(f(hi)-f(lo)))};
   var svg=el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,'class':'lc',role:'img','aria-label':d.title});
   plot.insertBefore(svg,plot.firstChild);
   var yen=d.mode==='yen';
-  var base=log?100:yen?0:d.mode==='lvl'?50:d.mode==='num'?(d.base==null?null:d.base):0;
+  var base=log||d.lg?100:yen?0:d.mode==='lvl'?50:d.mode==='num'?(d.base==null?null:d.base):0;
   ticks.forEach(function(t){var yy=y(t);
     el('line',{x1:m.l,x2:W-m.r,y1:yy,y2:yy,'class':t===base?'g0':'g'},svg);
     var tx=el('text',{x:m.l-8,y:yy+4,'text-anchor':'end'},svg);
@@ -807,6 +810,12 @@ function applyHl(box){var h=box._hl;if(!box._svg)return;box._svg.classList.toggl
 document.querySelectorAll('.chartbox').forEach(function(box){
   box._d=JSON.parse(box.querySelector('script[type="application/json"]').textContent);box._hl=null;box._lock=null;
   var lg=box.querySelector('.lg'),d=box._d;
+  if(d.mode==='log'){d.lg=1;d.mode='yen';var sw=box.querySelector('.sw');
+    [['yen','金額で見る'],['log','何倍で見る']].forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q[1];b.setAttribute('aria-pressed',String(q[0]===d.mode));
+      b.addEventListener('click',function(){d.mode=q[0];sw.querySelectorAll('button').forEach(function(z){z.setAttribute('aria-pressed',String(z===b))});
+        nt.hidden=d.mode!=='log';box._w=0;draw(box);});sw.appendChild(b);});
+    var nt=document.createElement('div');nt.className='swn';nt.hidden=true;nt.textContent='同じ高さは、同じ倍率です。10万→20万と、100万→200万が同じ高さに見えます。昔の下げは見やすくなりますが、金額の差は小さく見えます。';
+    sw.after(nt);}
   d.series.forEach(function(s,si){var b=document.createElement('button');b.type='button';b.dataset.i=si;
     var ic=document.createElement('i');if(s.b)ic.className='b';ic.style.borderTopColor=s.c;
     var nm=document.createElement('span');nm.textContent=s.name;var v=document.createElement('b');
