@@ -859,6 +859,8 @@ document.getElementById('fd-again').onclick=function(){ans={};qs.forEach(functio
  function apply(keep){if(!keep)lim=20;var n=0;g.querySelectorAll('.zk').forEach(function(c){
    var ok=((st==='all'||(st==='both'?c.dataset.b==='1':c.dataset.st===st))&&(kd==='all'||c.dataset.kind===kd||c.dataset.kind==='bench')&&(!kq||c.dataset.kind===kq)&&q.every(function(w){return (c.dataset.q||'').indexOf(w)>=0}));
    if(ok)n++;c.hidden=!ok||n>lim});
+   cn=null;if(!n&&qi&&qi.value.trim()){var v=qn(qi.value);for(var i=0;i<C.length;i++)if(C[i][0].test(v)){cn=C[i];break}
+     if(cn&&cn[2].length)g.querySelectorAll('.zk').forEach(function(c){var m=/m([0-9]+)[.]html/.exec(c.getAttribute('href')||'');if(m&&cn[2].indexOf(+m[1])>=0){n++;c.hidden=false}})}
    if(mb){mb.hidden=n<=lim;mb.textContent='あと'+(n-lim)+'この手法を見る'}
    var e=document.getElementById('zk-n');if(e)e.textContent=n;ans(n);}
  /* 手法でない言葉（積立・NISA・優待など）には、答えのあるページを入力欄のすぐ下に出す（2026-12-25。0件の知らせが623px下にあって見えなかった） */
@@ -867,11 +869,39 @@ document.getElementById('fd-again').onclick=function(){ans={};qs.forEach(functio
   ['ipo.html','上場した日に買ったら？','ipo 新規上場 上場'],['bunsan.html','株は、何社に分ければいい？','分散 分散投資 何社 銘柄数 集中投資'],['nanpin.html','ナンピンしたら、平均の買値はいくら？','なんぴん 買い増し 平均取得単価 平均単価 塩漬け'],
   ['rikaku.html','利益は毎年確定する？放っておく？','利確 利益確定 税金 税 損出し 損益通算 特定口座 りばらんす'],['hiyou.html','投信の費用で、いくら変わる？','投信 投資信託 信託報酬 費用 手数料 経費率 おるかん 全世界株 s&p500'],
   ['seiseki.html','今年の成績を計算する','成績 損益 年間収支 振り返り'],['market.html','今週の日本株の相場','相場 日経平均 半導体 銀行 商社 業種 せくたー 日銀 金利'],['weekly.html','手法の1週間の成績','今週 週間 成績'],['m1.html','日経225を買って、何もしなかったら？','初心者 放置 ほったらかし 長期 長期保有 日経平均 暴落 底値']];
- var AL={'でいとれ':'kd:day','でいとれーど':'kd:day','すいんぐ':'kd:swing','暴落':'急落','ごーるど':' ','金':' '};
+ var AL={'でいとれ':'kd:day','でいとれーど':'kd:day','すいんぐ':'kd:swing','暴落':'急落','ごーるど':' ','金':' ','ぷろ':' '};
+ /* ふだんの言葉で打って0件だった時だけ、近い手法を出す（2026-12-26。「安い株を買う」など84語で試すと61語が0件だった） */
+ var C=[[/上がったら売|もうかったら売|利益が出たら売/,0,[],[['rikaku.html','利益は毎年確定する？放っておく？']]],
+  [/損したら|負けたら|損が出たら|損した/,'下げたら売る決まりがある手法',[2,3,7,10]],
+  [/少しずつ|すこしずつ|毎月買|こつこつ|定期的|お金がない|少額|[0-9]円|[0-9]万円|月1回/,0,[],[['tsumitate.html','毎月いくら積み立てたら？']]],
+  [/1日で|一日で|日帰り|その日のうち|当日/,'その日のうちに売る手法',[17,18,107,109]],
+  [/ずっと|持ちっぱなし|持ち続け|放っ|ほっと|忘れ|何もしない|なにもしない/,'買ったまま持つ',[1]],
+  [/正月|くりすます|年末|年始|12月/,'年末年始の手法',[49,44,55]],
+  [/安い株|安く買|割安|割高|高い株|お買い得|高すぎ|ばーげん|せーる/,'利益や財産のわりに安い株の手法',[87,88,91,152,153]],
+  [/赤字|倒産|つぶれ|借金/,'借金の少なさや財務を見る手法',[151,94,92]],
+  [/業績|黒字|決算|もうけ|利益|伸びる|将来|成長/,'会社の利益を見る手法',[90,46,14,154,102]],
+  [/配当|不労所得/,'配当を見る手法',[29,46,97,98]],
+  [/原油|石油|資源|銅/,'資源の値段を見る手法',[126,128,129]],
+  [/外国|海外|米国|あめりか|なすだっく|中国|いんど/,'海外の動きを見て日本の株を買う手法',[27,126,127]],
+  [/食品|薬|電力|自動車|車|げーむ|業種|防衛/,0,[],[['market.html','業種ごとの、今週の動き']]],
+  [/小さい会社|小さな会社|中小/,'小さめの会社の手法',[100]],
+  [/有名|大企業|大手|大きな会社/,'大きい会社の手法',[101,148]],
+  [/人気|売買が多|注目/,'よく売買されている株の手法',[148,176,12]],
+  [/曜/,'曜日で決める手法',[47]],
+  [/危な|安全|りすく|こわい|怖い|不安|安定|損しない|負けない|動かない|静か/,'値動きが小さい株・荒れたら休む手法（損をしないという意味ではありません）',[28,40,66,35,85]],
+  [/さぽーと|支持線|ぼっくす|抵抗線/,'前の高値や安値を目安にする手法',[7,32,187,194]],
+  [/ちゃーと|三角|ろうそく|だまし|形/,'グラフの形を見る手法',[133,134,194,64,117]],
+  [/激しい|荒い|よく動く/,'値動きが大きい株の手法',[147,67]],
+  [/朝だけ|朝いち/,'朝に買う手法',[17,109,110]],
+  [/機関投資家|外国人/,'海外の投資家の売り買いを見る手法',[27]],
+  [/底|下が|下げ|さがっ|売られ|売って|半分|落ち/,'下げた株を買う手法',[10,53,143,191,146]],
+  [/上が|上げ|あがっ|上昇|連騰|続伸|強い/,'上がっている株を買う手法',[15,83,140,16,190]],
+  [/勝率|勝て|もうか|儲か|おすすめ|最強|一番|簡単|増え/,0,[],[['ranking.html','仮想資金で動かした手法の順位']]]],cn=null;
  function ans(n){var x=document.getElementById('zk-ans');if(!x||!qi)return;var v=qn(qi.value).trim(),o=[];if(v)A.forEach(function(a){if(a[2].split(' ').some(function(w){w=qn(w);return w===v||(v.length>1&&w.indexOf(v)===0)||(w.length>1&&v.indexOf(w)>=0)}))o.push(a)});
-  var hb=x.nextElementSibling;if(hb&&hb.tagName!=='A')hb.hidden=!!v&&(n>0||o.length>0);x.textContent='';x.hidden=!v||(n>0&&!o.length);if(x.hidden)return;
-  if(!n){var p=document.createElement('p');p.textContent='「'+qi.value.trim()+'」の手法は、この図鑑にありません。'+(o.length?'近い話はこちら。':'ほかの言葉では：');x.appendChild(p)}
-  if(!n&&!o.length){['高配当','移動平均','逆張り','割安'].forEach(function(w){var b=document.createElement('button');b.type='button';b.textContent=w;b.onclick=function(){qi.value=w;qi.dispatchEvent(new Event('input'))};x.appendChild(b)})}
+  var hb=x.nextElementSibling;if(hb&&hb.tagName!=='A')hb.hidden=!!v&&(n>0||o.length>0);x.textContent='';if(cn&&cn[3])cn[3].forEach(function(a){if(!o.some(function(b){return b[0]===a[0]}))o.push(a)});if(hb&&hb.tagName!=='A')hb.hidden=!!v&&(n>0||o.length>0);x.hidden=!v||(n>0&&!o.length&&!cn);if(x.hidden)return;
+  if(n&&cn){var s=document.createElement('p');s.textContent='近いのは、'+cn[1];x.appendChild(s)}
+  if(!n){var p=document.createElement('p');p.textContent='「'+qi.value.trim()+'」の手法は、この図鑑にありません。'+(o.length?'近い話はこちら。':'この中に近いものはありますか？');x.appendChild(p)}
+  if(!n&&!o.length){['下げた株を買う','上がっている株を買う','安い株を買う','配当をもらう','1日で売る','ずっと持つ'].forEach(function(w){var b=document.createElement('button');b.type='button';b.textContent=w;b.onclick=function(){qi.value=w;qi.dispatchEvent(new Event('input'))};x.appendChild(b)})}
   o.slice(0,3).forEach(function(a){var l=document.createElement('a');l.href=a[0];l.textContent=a[1];x.appendChild(l)})}
  if(mb)mb.onclick=function(){lim=1e9;apply(1)};apply();
  if(qi){var go=function(){q=qn(qi.value).split(/\s+/).map(function(w){return w.replace(/[・、。（）()]/g,'')}).filter(Boolean);kq='';q=q.map(function(w){var a=AL[w];if(a&&a.indexOf('kd:')===0){kq=a.slice(3);return ''}return a||w}).filter(Boolean);apply()};
