@@ -911,6 +911,12 @@ document.getElementById('fd-again').onclick=function(){ans={};qs.forEach(functio
      if(f.dataset.k==='st')st=b.dataset.f;else kd=b.dataset.f;apply();
      try{history.replaceState(null,'','#'+(st==='all'?'':st))}catch(e){}});});});
  var h=location.hash.slice(1);if(h){var b=document.querySelector('.zk-f[data-k="st"] button[data-f="'+h+'"]')||document.querySelector('.zk-f[data-k="kd"] button[data-f="'+h+'"]');if(b)b.click();}
+ /* 手法を開いて「戻る」で帰った時、検索・しぼりこみ・見ていた場所を元に戻す（2026-12-26。スマホが前の画面を捨てていた時だけ働く） */
+ try{var K='zk-back';addEventListener('pagehide',function(){try{sessionStorage.setItem(K,JSON.stringify({q:qi?qi.value:'',st:st,kd:kd,lim:lim,y:Math.round(scrollY)}))}catch(e){}});
+  var nv=performance.getEntriesByType('navigation')[0],o=nv&&nv.type==='back_forward'?JSON.parse(sessionStorage.getItem(K)||'null'):null;
+  if(o){[['st',o.st],['kd',o.kd]].forEach(function(r){var b=document.querySelector('.zk-f[data-k="'+r[0]+'"] button[data-f="'+r[1]+'"]');if(b&&!b.classList.contains('on'))b.click()});
+   if(qi&&o.q){qi.value=o.q;qi.dispatchEvent(new Event('input'))}if(o.lim>lim){lim=o.lim;apply(1)}
+   var ty=function(){scrollTo(0,o.y)};ty();addEventListener('load',function(){setTimeout(ty,60)})}}catch(e){}
 })();
 </script>
 
