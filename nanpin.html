@@ -702,8 +702,13 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <p class="note">2015年2月から、その時に日経平均に入っていた会社を毎月末に買ったとして、2年以内に買値から20%下がった次の朝に買い足した計算。同じ日の同じ株は1回と数えました。日経平均の会社ぜんぶは、同じ額ずつ分けた場合です。</p>
 <p class="note">今は値が取れない19社は入っていないので、同じ株に足した結果は実際より少しよく出ています。上がりやすい時期の記録です。配当は足し、手数料と税金は入れていません。過去の結果で、売買のすすめではありません。</p>
 <p><a href="bunsan.html">株は、何社に分ければいい？</a>　<a href="tsumitate.html">毎月いくら積み立てたら？</a>　<a href="zukan.html">図鑑で見る</a></p>
+<style>.fe{display:block;font-size:14px;line-height:1.5;color:var(--neg);margin-top:4px;white-space:normal}.fe:empty{display:none}input[aria-invalid=true]{border:2px solid var(--neg)!important}</style>
+<script>function FE(pre,R){var ok=true;Object.keys(R).forEach(function(k){var e=document.getElementById(pre+k),r=R[k],v=e.value.trim(),x=+v,m='';
+if(v==='')m=e.validity&&e.validity.badInput?'半角の数字で':'数字を入れてください';else if(!(x>=r[0]))m=r[0]>0&&r[0]<1?'0より大きい数で':r[0].toLocaleString()+'以上で';else if(x>r[1])m=r[1].toLocaleString()+'以下で';
+var id=pre+k+'-e',q=document.getElementById(id);if(!q){q=document.createElement('span');q.id=id;q.className='fe';q.setAttribute('role','status');e.parentNode.parentNode.appendChild(q);e.setAttribute('aria-describedby',id)}
+if(q.textContent!==m)q.textContent=m;if(m){e.setAttribute('aria-invalid','true');ok=false}else e.removeAttribute('aria-invalid')});return ok}</script>
 <script>(function(){var $=function(i){return document.getElementById('np-'+i)},Y=function(x){return x>=1e4?(x/1e4).toLocaleString('ja-JP',{maximumFractionDigits:1})+'万円':Math.round(x).toLocaleString('ja-JP')+'円'},P=function(x){return (Math.round(x*1000)/10)+'%'};
-function go(){var p=+$('p').value,n=+$('n').value,q=+$('q').value,m=+$('m').value;if(!(p>0&&n>0&&q>0&&m>=0)){$('a').textContent='—';$('b').textContent='数字を入れてください';$('c').textContent=$('d').textContent='';return}
+function go(){var p=+$('p').value,n=+$('n').value,q=+$('q').value,m=+$('m').value;if(!FE('np-',{p:[.01,1e8],n:[.0001,1e9],q:[.01,1e8],m:[0,1e9]})){$('a').textContent='—';$('b').textContent='上の赤い所を直してください';$('c').textContent=$('d').textContent='';return}
 var c=p*n+q*m,a=c/(n+m),up=a/q-1,u0=p/q-1,l1=c-q*.8*(n+m),l0=p*n-q*.8*n;$('a').textContent=a.toLocaleString('ja-JP',{maximumFractionDigits:1})+'円';
 $('b').textContent=up>0?'あと'+P(up)+'上がると、損がなくなる\n（買い足さないと'+P(u0)+'）':'いまは、損が出ていません';$('c').textContent='入れたお金は'+Y(p*n)+' → '+Y(c);
 $('d').textContent=l1>0?'ここからさらに20%下がると、損は'+Y(l1)+(l0>0?'\n（買い足さないと'+Y(l0)+'）':''):'ここから20%下がっても、まだ損は出ません'}
