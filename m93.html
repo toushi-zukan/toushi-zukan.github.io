@@ -561,12 +561,14 @@ opacity:0;animation:hfade .5s ease 2.1s forwards}
 
 .zk-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px 16px;margin:0 0 14px;
 box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.zk-sec>h2,.mk .card>h2,.wrap>h2,.wrap>section>h2{display:flex;align-items:center;gap:10px;text-align:left!important}
-.zk-sec>h2::before,.mk .card>h2::before,.wrap>h2::before,.wrap>section>h2::before{content:"";flex:none;width:4px;height:1.05em;
+.zk-sec>h2,.mk .card>h2,main.m>h2,main.m>section>h2{display:flex;align-items:center;gap:10px;text-align:left!important}
+.zk-sec>h2::before,.mk .card>h2::before,main.m>h2::before,main.m>section>h2::before{content:"";flex:none;width:4px;height:1.05em;
 border-radius:2px;background:var(--accent)}
 .zk-sec p,.zk-sec li,.zk-sec dd,.mk .tell,.mk .card>p,.zk-lead{max-width:40em}
+/* 12/25 勉強：読み上げで見る人のため、本文へ飛べるリンク（Tabを押した時だけ見える） */
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;z-index:99;background:#ffb000;color:#000;padding:8px 14px;border-radius:8px}
 /* 12/25 勉強：1行は40字くらいまで（W3C 1.4.8）。パソコンで60〜72字になっていた */
-p,p.note,.lead,.hint,.sub,.disc,ul.note>li,ol>li,.card li,footer p,.disclaim,.about .note{max-width:40em}.rk-h{padding-left:1.2em;margin-top:4px}.rk-h li{margin:4px 0}
+p,p.note,.lead,.hint,.sub,.disc,ul.note>li,ol>li,.card li,footer p,div.note{max-width:40em}.rk-h{padding-left:1.2em;margin-top:4px}.rk-h li{margin:4px 0}
 .zk-sec .note{margin-top:14px}
 .zk-video{max-width:260px}
 .zk-keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:14px 0 2px;
@@ -683,9 +685,10 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 .aitop .ai-c .r.up{color:#3ddc84}.aitop .ai-c .r.dn{color:#ff5c5c}
 .aitop .ai-btn{background:#ffb000;color:#000;border-radius:3px}
 .zk-rel .r span{display:inline;margin:0}@media(max-width:640px){.zk-sec .tbl td.l,.zk-sec .tbl th.l{white-space:normal;min-width:6.5em}.zk-sec .tbl td,.zk-sec .tbl th{padding-left:4px;padding-right:4px}}.tbl.tall{max-height:76vh;overflow:auto;border-bottom:1px solid var(--line)}.tbl.tall tr:first-child th{position:sticky;top:0;z-index:2;background:var(--card)}@media(max-width:640px){.tbl table:not(.mini):not(.easy) td:first-child,.tbl table:not(.mini):not(.easy) th:first-child{position:sticky;left:0;z-index:1;background:var(--card)}.tbl.tall tr:first-child th:first-child{z-index:3}.tbl th{white-space:normal}.tbl.wrapt td.l,.tbl.wrapt th.l{white-space:normal;min-width:5.5em;vertical-align:top}.tbl.tall th:not(:first-child){white-space:nowrap}.tbl.tall td.name{min-width:7.5em;max-width:8.5em}.tbl.trade td:first-child{white-space:normal;min-width:6.4em;width:6.4em}.tbl td.name{min-width:8em}.tbl td,.tbl th{padding-left:7px;padding-right:7px}.mk .tbl th.c{white-space:normal;min-width:3.7em;padding-left:4px;padding-right:4px}.mk .tbl td.c{padding-left:4px;padding-right:4px}.mk .tbl td:first-child{white-space:normal;min-width:4.2em}.mk .tbl td.name{min-width:6.6em}}@media(max-width:640px){.filters button,.tabs button,.chartbox .lg button,.zk-f button{min-height:44px}.filters button,.tabs button{min-width:44px}.filters{gap:4px 16px}.toc{padding-top:4px;padding-bottom:4px}.toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px}.zk-pager a{display:inline-flex;align-items:center;min-height:44px}summary{min-height:44px;padding-top:10px;padding-bottom:10px;box-sizing:border-box}p a,li a,.note a,.zk-crumb a{padding-top:6px;padding-bottom:6px}}</style></head>
-<body><div class="wrap">
+<body><a class="skip" href="#main">本文へ</a><div class="wrap">
 <header class="site"><a class="logo" href="index.html">投資手法図鑑</a>
-<span class="tag">日本株の投資手法を仮想資金で毎日検証。勝ちも負けも全部記録</span><nav><a href="ai.html">独自AI運用</a><a href="index.html">今日の順位</a><a href="zukan.html" class=on>図鑑</a><a href="market.html">週刊レポート</a><a href="about.html">ルールと記録</a></nav></header>
+<span class="tag">日本株の投資手法を仮想資金で毎日検証。勝ちも負けも全部記録</span><nav aria-label="メニュー"><a href="ai.html">独自AI運用</a><a href="index.html">今日の順位</a><a href="zukan.html" class=on aria-current=page>図鑑</a><a href="market.html">週刊レポート</a><a href="about.html">ルールと記録</a></nav></header>
+<main class="m" id="main">
 
 <p class="zk-crumb"><a href="zukan.html">投資手法図鑑</a> › <a href="zukan.html#swing">スイング</a> › No.93</p>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"投資手法図鑑","item":"https://toushi-zukan.github.io/zukan.html"},{"@type":"ListItem","position":2,"name":"スイング","item":"https://toushi-zukan.github.io/zukan.html#swing"},{"@type":"ListItem","position":3,"name":"No.93"}]}</script>
@@ -712,12 +715,13 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <div class='zk-sec'><h2>あわせて見たい手法</h2><div class='zk-rel'><div class='zk-rc'><a href='m94.html'><small>値動きが似た手法</small><span>No.94 自己資本比率60%以上でPBRが低い5社</span><em>借金が少なく、割安な5銘柄を持つ</em><span class='r'><span class='mk mk-plus' title='10年でプラス（日経225には届かず）'>○</span> 10年 100万→<b class='pos'>263万円</b></span></a></div><div class='zk-rc'><a href='m100.html'><small>値動きが似た手法</small><span>No.100 日経225の中の小さい会社を持つ</span><em>日経225の中で、いちばん小さい5社を持つ</em></a></div><div class='zk-rc'><a href='m181.html'><small>値動きが似た手法</small><span>No.181 売買代金がいちばん少ない5社を毎月持つ</span><em>売買代金がいちばん少ない（人気のない）5社を毎月持つ</em><span class='r'><span class='mk mk-plus' title='10年でプラス（日経225には届かず）'>○</span> 10年 100万→<b class='pos'>177万円</b></span></a></div></div></div>
 <div class='zk-pager'><a href='m92.html'>‹ No.92 財務の点数が高い割安5社（ピオトロスキー）</a><a href='zukan.html'>図鑑のトップ</a><a href='m94.html'>No.94 自己資本比率60%以上でPBRが低い5社 ›</a></div>
 
+</main>
 <footer><nav class='ft' aria-label='計算と調べもの'><a href='tsumitate.html'>積み立ての結果</a><a href='torikuzushi.html'>引き出しながら何年もつ</a><a href='hiyou.html'>投信の費用</a><a href='seiseki.html'>今年の成績の計算</a><a href='nanpin.html'>ナンピンの平均の買値</a><a href='rikaku.html'>利益の確定と税金</a><a href='bunsan.html'>何社に分けるか</a><a href='yutai.html'>優待の権利日のあと</a><a href='ipo.html'>上場した日に買った結果</a><a href='weekly.html'>1週間の成績のまとめ</a></nav><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p>見た人の数を知るために、Cloudflare Web Analytics を使っています（Cookieは使いません）。</p></footer><script>(function(){var k='nocount',q=new URLSearchParams(location.search).get(k),m='';
 try{if(q==='1'){localStorage.setItem(k,'1');m='この端末のこのブラウザは、人数に数えません'}if(q==='0'){localStorage.removeItem(k);m='この端末のこのブラウザも、人数に数えます'}}catch(e){if(q)m='設定を保存できませんでした。ふつうのタブで開いてください'}
 if(m){var d=document.createElement('div');d.textContent=m;d.setAttribute('role','status');d.style.cssText='position:fixed;left:12px;right:12px;top:12px;z-index:9999;padding:16px;border-radius:12px;background:#ffe14d;color:#111;font-weight:700;text-align:center';document.body.appendChild(d)}
 var off=false;try{off=localStorage.getItem(k)==='1'}catch(e){}if(off)return;
 var s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "a7218834c6c34fa7abdbd1ec363ca999"}');document.body.appendChild(s)})();</script>
-</div><nav class="tabbar"><a href="ai.html"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg>AI運用</a><a href="index.html"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg>順位</a><a href="zukan.html" class=on><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>図鑑</a><a href="market.html"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>相場</a><a href="about.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>ルール</a></nav>
+</div><nav class="tabbar" aria-label="下のメニュー"><a href="ai.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg>AI運用</a><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg>順位</a><a href="zukan.html" class=on aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>図鑑</a><a href="market.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>相場</a><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>ルール</a></nav><script>(function(){function s(){document.querySelectorAll('.filters button,.tabs button').forEach(function(b){b.setAttribute('aria-pressed',b.classList.contains('on'))})}s();document.addEventListener('click',function(e){if(e.target.closest('.filters,.tabs'))setTimeout(s,0)})})()</script>
 <script>
 document.querySelectorAll('.tabs,.seg').forEach(function(t){
   var group=t.dataset.group, isSeg=t.classList.contains('seg');
