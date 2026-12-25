@@ -665,6 +665,7 @@ a{color:#ffd27a}
 nav.tabbar{background:#0c1016;border-top:1px solid var(--line)}
 nav.tabbar a.on{color:#ffb000}
 footer p{color:var(--sub)}
+footer .ft{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:0 14px;margin:0 0 14px}footer .ft a{display:flex;align-items:center;min-height:44px;font-size:14px;line-height:1.35}
 /* トップの独自AI運用の枠もターミナル風に（2026-12-10 ユーザー「aiも」） */
 .aitop{background:#0b0e13!important;border:1px solid #2a2f38!important;border-radius:6px!important;color:#e8e8e8;
 font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP",monospace}
@@ -702,7 +703,7 @@ var b=s+(i-o)/2;if(s<0||e<0||i<0||o<0||!(b>0)){$('d').textContent='この数字�
 var w=e-s-i+o,r=w/b*100,t='今年の'+(w<0?'損':'もうけ')+'は約'+Math.abs(w).toLocaleString('ja-JP',{maximumFractionDigits:1})+'万円。';$('rr').textContent=P(r);
 if(!isNaN(g)){var d=Math.round((g-r)*10)/10;t+=Math.abs(d)<1?'ほぼ思い出した通りでした':'思い出した数字は、計算より'+Math.abs(d).toFixed(1)+'ポイント'+(d>0?'高め':'低め')+'でした'}$('d').textContent=t}
 ['g','s','e','i','o'].forEach(function(k){$(k).addEventListener('input',go)});go()})();</script>
-<footer><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p>見た人の数を知るために、Cloudflare Web Analytics を使っています（Cookieは使いません）。</p></footer><script>(function(){var k='nocount',q=new URLSearchParams(location.search).get(k),m='';
+<footer><nav class='ft' aria-label='計算と調べもの'><a href='tsumitate.html'>積み立ての結果</a><a href='torikuzushi.html'>引き出しながら何年もつ</a><a href='hiyou.html'>投信の費用</a><a href='nanpin.html'>ナンピンの平均の買値</a><a href='rikaku.html'>利益の確定と税金</a><a href='bunsan.html'>何社に分けるか</a><a href='yutai.html'>優待の権利日のあと</a><a href='ipo.html'>上場した日に買った結果</a></nav><p>仮想資金（各手法100万円）での検証記録です。実際の売買は一切していません。特定の銘柄や手法の売買をすすめるものではありません。過去の成績は将来の成績を約束しません。</p><p>見た人の数を知るために、Cloudflare Web Analytics を使っています（Cookieは使いません）。</p></footer><script>(function(){var k='nocount',q=new URLSearchParams(location.search).get(k),m='';
 try{if(q==='1'){localStorage.setItem(k,'1');m='この端末のこのブラウザは、人数に数えません'}if(q==='0'){localStorage.removeItem(k);m='この端末のこのブラウザも、人数に数えます'}}catch(e){if(q)m='設定を保存できませんでした。ふつうのタブで開いてください'}
 if(m){var d=document.createElement('div');d.textContent=m;d.setAttribute('role','status');d.style.cssText='position:fixed;left:12px;right:12px;top:12px;z-index:9999;padding:16px;border-radius:12px;background:#ffe14d;color:#111;font-weight:700;text-align:center';document.body.appendChild(d)}
 var off=false;try{off=localStorage.getItem(k)==='1'}catch(e){}if(off)return;
