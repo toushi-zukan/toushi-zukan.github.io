@@ -2,9 +2,9 @@
 <html lang="ja" data-theme="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ナンピンの計算：平均の買値と、買い足した結果｜投資手法図鑑</title>
-<meta name="description" content="ナンピン（買い足し）したあとの平均の買値と、あと何%で損がなくなるかを計算。日経平均の会社で5,819回ためすと、2年後に損をしたのは同じ株に足して28%、全部に分けて14%。">
+<meta name="description" content="ナンピン（買い足し）したあとの平均の買値と、あと何%で損がなくなるかを計算。日経平均の会社で5,843回ためすと、2年後に損をしたのは同じ株に足して28%、全部に分けて14%。">
 <meta property="og:title" content="ナンピンの計算：平均の買値と、買い足した結果｜投資手法図鑑">
-<meta property="og:description" content="ナンピン（買い足し）したあとの平均の買値と、あと何%で損がなくなるかを計算。日経平均の会社で5,819回ためすと、2年後に損をしたのは同じ株に足して28%、全部に分けて14%。">
+<meta property="og:description" content="ナンピン（買い足し）したあとの平均の買値と、あと何%で損がなくなるかを計算。日経平均の会社で5,843回ためすと、2年後に損をしたのは同じ株に足して28%、全部に分けて14%。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toushi-zukan.github.io/nanpin.html">
 <link rel="canonical" href="https://toushi-zukan.github.io/nanpin.html">
@@ -694,16 +694,16 @@ font-family:ui-monospace,"SFMono-Regular",Consolas,"Hiragino Sans","Yu Gothic UI
 <style>.np-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}.np-i span{display:block;font-size:14px;color:var(--sub)}.np-i .np-u{display:flex;align-items:center;gap:6px;color:var(--ink);font-size:16px;margin-top:4px}.np-i input{width:100%;min-width:0;min-height:48px;font-size:19px;font-weight:700;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);box-sizing:border-box}
 .np-r{text-align:center;padding-top:18px}.np-r b.big{display:block;font-size:44px;line-height:1.25;font-variant-numeric:tabular-nums}.np-r p{margin:8px 0;white-space:pre-line}@media(max-width:640px){.ts td,.ts th{padding-left:4px;padding-right:4px;font-size:14px}}</style>
 <h1>ナンピンすると、平均はいくら？</h1>
-<p class="lead">下がった株を買い足すと、平均の買値は下がります。では、結果はよくなるのか。計算と、本物の株5,819回分で確かめました。</p>
+<p class="lead">下がった株を買い足すと、平均の買値は下がります。では、結果はよくなるのか。計算と、本物の株5,843回分で確かめました。</p>
 <div class="card"><h2>計算する</h2><div class="np-g"><label class='np-i'><span>買った値段</span><span class='np-u'><input id='np-p' type='number' inputmode='decimal' min='0' step='any' value='1000'>円</span></label><label class='np-i'><span>持っている株数</span><span class='np-u'><input id='np-n' type='number' inputmode='decimal' min='0' step='any' value='100'>株</span></label><label class='np-i'><span>いまの値段</span><span class='np-u'><input id='np-q' type='number' inputmode='decimal' min='0' step='any' value='800'>円</span></label><label class='np-i'><span>買い足す株数</span><span class='np-u'><input id='np-m' type='number' inputmode='decimal' min='0' step='any' value='100'>株</span></label></div>
 <div class="np-r" aria-live="polite"><p>平均の買値</p><b class="big" id="np-a">900円</b><p id="np-b">あと12.5%上がると、損がなくなる<br>（買い足さないと25%）</p><p id="np-c">入れたお金は10万円 → 18万円</p><p id="np-d">ここからさらに20%下がると、損は5.2万円<br>（買い足さないと3.6万円）</p></div></div>
 <div class="card"><h2>20%下がった株、買い足して2年後は？</h2><p>足すお金を「同じ株」に入れた人と、「日経平均の会社ぜんぶ」に分けて入れた人をくらべました。足したお金だけの結果です。</p>
-<div class="tbl ts"><table><tr><th class="l">2年後</th><th>同じ株に<br>足した</th><th>ぜんぶに<br>分けた</th></tr><tr><td class='l'>平均</td><td><b>1.40倍</b></td><td><b>1.37倍</b></td></tr><tr><td class='l'>真ん中</td><td><b>1.23倍</b></td><td><b>1.39倍</b></td></tr><tr><td class='l'>損をした割合</td><td><b>28%</b></td><td><b>14%</b></td></tr><tr><td class='l'>3割以上の損</td><td><b>8%</b></td><td><b>0%</b></td></tr><tr><td class='l'>2倍以上になった</td><td><b>12%</b></td><td><b>0%</b></td></tr></table></div>
-<p>平均はほとんど同じ。ちがうのは散らばりで、同じ株に足すと損をする割合は約2倍でした。同じ株が勝ったのは<b>39%</b>です。30%下がってから足しても42%、3年後に見ても37%でした。</p></div>
-<div class="card"><h2>「ナンピンで助かった」と感じやすいわけ</h2><p>2年のあいだに一度でも戻った割合は、はじめの買値までなら<b>68%</b>、下げた平均の買値までなら<b>89%</b>。株の動きは同じでも、ゴールが近くなるので、戻ったと感じる回数がふえます。</p></div>
+<div class="tbl ts"><table><tr><th class="l">2年後</th><th>同じ株に<br>足した</th><th>ぜんぶに<br>分けた</th></tr><tr><td class='l'>平均</td><td><b>1.39倍</b></td><td><b>1.37倍</b></td></tr><tr><td class='l'>真ん中</td><td><b>1.23倍</b></td><td><b>1.39倍</b></td></tr><tr><td class='l'>損をした割合</td><td><b>28%</b></td><td><b>14%</b></td></tr><tr><td class='l'>3割以上の損</td><td><b>8%</b></td><td><b>0%</b></td></tr><tr><td class='l'>2倍以上になった</td><td><b>12%</b></td><td><b>0%</b></td></tr></table></div>
+<p>平均はほとんど同じ。ちがうのは散らばりで、同じ株に足すと損をする割合は約2倍でした。同じ株が勝ったのは<b>39%</b>です。30%下がってから足しても41%、3年後に見ても37%でした。</p></div>
+<div class="card"><h2>「ナンピンで助かった」と感じやすいわけ</h2><p>2年のあいだに一度でも戻った割合は、はじめの買値までなら<b>69%</b>、下げた平均の買値までなら<b>89%</b>。株の動きは同じでも、ゴールが近くなるので、戻ったと感じる回数がふえます。</p></div>
 <div class="card"><h2>「買値まで戻ったら売る」は、いい合図？</h2><p>2割下がった株が買値まで戻ったのは、1年以内で<b>48%</b>、5年以内で<b>78%</b>でした。戻ってからの1年は、ほかの会社のまん中より上が<b>49%</b>。ほぼコイン投げで、買値は合図になりませんでした。</p></div>
 <details class='zk-more'><summary>今は値が取れない会社があり、少しよく出ています</summary><p class="note">2015年2月から、その時に日経平均に入っていた会社を毎月末に買ったとして、2年以内に買値から20%下がった次の朝に買い足した計算。同じ日の同じ株は1回と数えました。日経平均の会社ぜんぶは、同じ額ずつ分けた場合です。</p>
-<p class="note">今は値が取れない19社は入っていないので、同じ株に足した結果は実際より少しよく出ています。上がりやすい時期の記録です。配当は足し、手数料と税金は入れていません。過去の結果で、売買のすすめではありません。</p><p class="note">「買値まで戻ったら売る」は、2007年からの230社で、毎月の最初の日に買った計算です。戻った割合は15,894回、戻ったあとは12,158回。期間は重なっています。配当・手数料・税金は入れていません。</p></details>
+<p class="note">今は値が取れない19社は入っていないので、同じ株に足した結果は実際より少しよく出ています。上がりやすい時期の記録です。配当は足し、手数料と税金は入れていません。過去の結果で、売買のすすめではありません。</p><p class="note">「買値まで戻ったら売る」は、2007年からの230社で、毎月の最初の日に買った計算です。戻った割合は15,976回、戻ったあとは12,189回。期間は重なっています。配当・手数料・税金は入れていません。</p></details>
 <div class="card"><h2>この株を1株も持っていなかったら、いま買う？</h2><p>作っている飛行機より、速くて安い物を他社が先に売り出した、という話です。「もう9割できている。残りのお金を使って完成させる？」では48人のうち<b>41人</b>が「はい」。「まだ1つも作っていない。同じ額でこれから作る？」では60人のうち<b>10人</b>でした。</p><p>先に入れたお金があるだけで、答えが変わります。</p><p class="note">1985年に発表された、アメリカの大学生のアンケート実験（<a href="https://doi.org/10.1016/0749-5978(85)90049-4">Arkes・Blumer</a>）。株の話での実験ではありません。</p></div>
 <p class='lk'><a href="bunsan.html">株は、何社に分ければいい？</a><a href="tsumitate.html">毎月いくら積み立てたら？</a><a href="zukan.html">図鑑で見る</a></p>
 <style>label span.fe{display:block;font-weight:700;font-size:14px;line-height:1.5;color:var(--neg);margin-top:4px;white-space:normal}label span.fe:empty{display:none}input[aria-invalid=true]{border:2px solid var(--neg)!important}</style>
